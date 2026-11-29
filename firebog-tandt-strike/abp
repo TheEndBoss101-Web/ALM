@@ -428431,10 +428431,12 @@
 ||100028400.collect.igodigital.com^$all
 ||100028779.collect.igodigital.com^$all
 ||100028781.collect.igodigital.com^$all
+||100030851.collect.igodigital.com^$all
 ||100037529.collect.igodigital.com^$all
 ||100038566.collect.igodigital.com^$all
 ||100039654.collect.igodigital.com^$all
 ||10012725.collect.igodigital.com^$all
+||100.c-ko.imedia.cz^$all
 ||100.c-ng.imedia.cz^$all
 ||100.c-oa.imedia.cz^$all
 ||10180.redirect.appmetrica.yandex.com^$all
@@ -428469,7 +428471,6 @@
 ||112686412066259.wt-eu02.net^$all
 ||1128956adcfdf220aadffce3f73a851d1ed698c6.cws.conviva.com^$all
 ||11b115.rufio.hls.live-video.net^$all
-||11.c-ko.imedia.cz^$all
 ||11.c-ng.imedia.cz^$all
 ||11.c-oa.imedia.cz^$all
 ||123p.boltbeat.com^$all
@@ -428477,9 +428478,7 @@
 ||12.c-ko.imedia.cz^$all
 ||12.c-ng.imedia.cz^$all
 ||12.c-oa.imedia.cz^$all
-||1303591.collect.igodigital.com^$all
 ||1338814.collect.igodigital.com^$all
-||1389598.redirect.appmetrica.yandex.com^$all
 ||13.c-ko.imedia.cz^$all
 ||13.c-ng.imedia.cz^$all
 ||13.c-oa.imedia.cz^$all
@@ -428503,6 +428502,7 @@
 ||179ab9.rufio.hls.live-video.net^$all
 ||17.c-ko.imedia.cz^$all
 ||17.c-ng.imedia.cz^$all
+||17.c-oa.imedia.cz^$all
 ||17fu5k1n8tpgcgaj3l8b3ppgu.litix.io^$all
 ||18.c-ko.imedia.cz^$all
 ||18.c-ng.imedia.cz^$all
@@ -428520,6 +428520,7 @@
 ||1.c-oa.imedia.cz^$all
 ||1ef80c94c65fbc10d54a7ca3c.litix.io^$all
 ||1ei965u9fpdb61fpmb3rtas34.litix.io^$all
+||1ff98d3f0df77fc9fdedf4209cc4db4cc1844a69.ipv4.cws.conviva.com^$all
 ||1ff98d3f0df77fc9fdedf4209cc4db4cc1844a69.ipv6.cws.conviva.com^$all
 ||1fw35mn5y7h-default-sea.rum.aliyuncs.com^$all
 ||1hlahoc4rpc-default-sea.rum.aliyuncs.com^$all
@@ -428540,7 +428541,6 @@
 ||22.c-ko.imedia.cz^$all
 ||22.c-ng.imedia.cz^$all
 ||22.c-oa.imedia.cz^$all
-||2322d5.rufio.hls.live-video.net^$all
 ||236d04f8pd.wl.trovo-tag.com^$all
 ||23.c-ko.imedia.cz^$all
 ||23.c-ng.imedia.cz^$all
@@ -428569,13 +428569,11 @@
 ||28554.redirect.appmetrica.yandex.com^$all
 ||28.c-ko.imedia.cz^$all
 ||28.c-ng.imedia.cz^$all
-||28.c-oa.imedia.cz^$all
 ||29733.redirect.appmetrica.yandex.com^$all
 ||29.c-ko.imedia.cz^$all
 ||29.c-ng.imedia.cz^$all
 ||29.c-oa.imedia.cz^$all
 ||2.brinkshome.com^$all
-||2c1676ea83dca6b38ce8bbb4c245172172f19363.cws.conviva.com^$all
 ||2c1676ea83dca6b38ce8bbb4c245172172f19363.ipv4.cws.conviva.com^$all
 ||2c1676ea83dca6b38ce8bbb4c245172172f19363.ipv6.cws.conviva.com^$all
 ||2cf5b2b8c94de80fb97ac8193be2ce770c8ccc95.cws.conviva.com^$all
@@ -428592,7 +428590,6 @@
 ||2.worktango.io^$all
 ||302631813489498.wt-eu02.net^$all
 ||30488.redirect.appmetrica.yandex.com^$all
-||3054662674.loopearplugs.com^$all
 ||306f15.rufio.hls.live-video.net^$all
 ||307902509027183.wt-eu02.net^$all
 ||30.c-ko.imedia.cz^$all
@@ -428608,6 +428605,8 @@
 ||31.c-oa.imedia.cz^$all
 ||32.c-ko.imedia.cz^$all
 ||32.c-ng.imedia.cz^$all
+||32.c-oa.imedia.cz^$all
+||3329338157.lanius.com^$all
 ||3347.wolf-gordon.com^$all
 ||33490a8068184d69ac8e8a04a88c384b7ee3a9f7.cws.conviva.com^$all
 ||33490a8068184d69ac8e8a04a88c384b7ee3a9f7.ipv4.cws.conviva.com^$all
@@ -428622,6 +428621,7 @@
 ||346715981768881.wt-eu02.net^$all
 ||34.c-ko.imedia.cz^$all
 ||34.c-ng.imedia.cz^$all
+||34.c-oa.imedia.cz^$all
 ||3546759936.vitapur.rs^$all
 ||35.c-ko.imedia.cz^$all
 ||35.c-ng.imedia.cz^$all
@@ -428642,6 +428642,7 @@
 ||3913126b7b3784208d3afd3efc647951fd9ae72e.ipv6.cws.conviva.com^$all
 ||39.c-ko.imedia.cz^$all
 ||39.c-ng.imedia.cz^$all
+||39.c-oa.imedia.cz^$all
 ||3bf5df.rufio.hls.live-video.net^$all
 ||3bmeteoitalia01.wt-eu02.net^$all
 ||3cdbe1a360524032029bc2cc1a5e131836ad48de.cws.conviva.com^$all
@@ -428664,7 +428665,6 @@
 ||4237138.redirect.appmetrica.yandex.com^$all
 ||427813503923049.wt-eu02.net^$all
 ||427a67.rufio.hls.live-video.net^$all
-||42989.redirect.appmetrica.yandex.com^$all
 ||42.c-ko.imedia.cz^$all
 ||42.c-ng.imedia.cz^$all
 ||42.c-oa.imedia.cz^$all
@@ -428683,9 +428683,8 @@
 ||46.c-ko.imedia.cz^$all
 ||46.c-ng.imedia.cz^$all
 ||46.c-oa.imedia.cz^$all
-||4711.vivaz.com^$all
+||4711.lineadirecta.com^$all
 ||473c8b.rufio.hls.live-video.net^$all
-||47.c-ko.imedia.cz^$all
 ||47.c-ng.imedia.cz^$all
 ||47.c-oa.imedia.cz^$all
 ||47e224be59415ec068b94bca857581bd7dde7fb6.cws.conviva.com^$all
@@ -428704,6 +428703,7 @@
 ||4a5deb67533522cb37f398b3813a7bf20c2ddd86.ipv6.cws.conviva.com^$all
 ||4ac1dd56e493354be504f063e4ae3440a13c6776.cws.conviva.com^$all
 ||4ae1981d8d1a370d08bf3d24f50f5baf47ef1b62.cws.conviva.com^$all
+||4ae1981d8d1a370d08bf3d24f50f5baf47ef1b62.ipv4.cws.conviva.com^$all
 ||4ae1981d8d1a370d08bf3d24f50f5baf47ef1b62.ipv6.cws.conviva.com^$all
 ||4cac35af27856042182d4b583614edf2aea81124.cws.conviva.com^$all
 ||4.c-ko.imedia.cz^$all
@@ -428715,6 +428715,7 @@
 ||4g1csfd6d0egt72a3mo5kgi77.litix.io^$all
 ||4.redirect.appmetrica.yandex.com^$all
 ||4ubnvic71itvn18c30tks77rm.litix.io^$all
+||500008661.collect.igodigital.com^$all
 ||50.c-ko.imedia.cz^$all
 ||50.c-ng.imedia.cz^$all
 ||50.c-oa.imedia.cz^$all
@@ -428731,6 +428732,7 @@
 ||510008805.collect.igodigital.com^$all
 ||514001447.collect.igodigital.com^$all
 ||514002401.collect.igodigital.com^$all
+||514002780.collect.igodigital.com^$all
 ||514003095.collect.igodigital.com^$all
 ||514004470.collect.igodigital.com^$all
 ||514004639.collect.igodigital.com^$all
@@ -428752,6 +428754,7 @@
 ||514035675.collect.igodigital.com^$all
 ||514036173.collect.igodigital.com^$all
 ||514036490.collect.igodigital.com^$all
+||515005883.collect.igodigital.com^$all
 ||515008387.collect.igodigital.com^$all
 ||515008751.collect.igodigital.com^$all
 ||515009049.collect.igodigital.com^$all
@@ -428766,10 +428769,10 @@
 ||51.c-oa.imedia.cz^$all
 ||520000945.collect.igodigital.com^$all
 ||520001250.collect.igodigital.com^$all
-||520001354.collect.igodigital.com^$all
 ||520002549.collect.igodigital.com^$all
 ||520002804.collect.igodigital.com^$all
 ||520003039.collect.igodigital.com^$all
+||523000091.collect.igodigital.com^$all
 ||524000163.collect.igodigital.com^$all
 ||524001859.collect.igodigital.com^$all
 ||524002769.collect.igodigital.com^$all
@@ -428778,7 +428781,6 @@
 ||524656123914087.wt-eu02.net^$all
 ||526000944.collect.igodigital.com^$all
 ||526001770.collect.igodigital.com^$all
-||526002109.collect.igodigital.com^$all
 ||526002982.collect.igodigital.com^$all
 ||526003201.collect.igodigital.com^$all
 ||526003456.collect.igodigital.com^$all
@@ -428812,8 +428814,6 @@
 ||534007122.collect.igodigital.com^$all
 ||534007295.collect.igodigital.com^$all
 ||534009064.collect.igodigital.com^$all
-||534018137.collect.igodigital.com^$all
-||536001645.collect.igodigital.com^$all
 ||536004373.collect.igodigital.com^$all
 ||536006306.collect.igodigital.com^$all
 ||5363316.marketing.numi.com^$all
@@ -428824,7 +428824,6 @@
 ||541111.ms.dzen.ru^$all
 ||541121.ms.dzen.ru^$all
 ||541211.ms.dzen.ru^$all
-||541311.ms.dzen.ru^$all
 ||541431.ms.dzen.ru^$all
 ||541511.ms.dzen.ru^$all
 ||542411.ms.dzen.ru^$all
@@ -428835,9 +428834,9 @@
 ||546008639.collect.igodigital.com^$all
 ||546010826.collect.igodigital.com^$all
 ||546012788.collect.igodigital.com^$all
-||546013694.collect.igodigital.com^$all
 ||546015170.collect.igodigital.com^$all
 ||546015171.collect.igodigital.com^$all
+||54.c-ko.imedia.cz^$all
 ||54.c-ng.imedia.cz^$all
 ||54.c-oa.imedia.cz^$all
 ||54ldtktjsc6fk3fhafcel9c2b.litix.io^$all
@@ -428850,6 +428849,7 @@
 ||552121.ms.dzen.ru^$all
 ||552411.ms.dzen.ru^$all
 ||552431.ms.dzen.ru^$all
+||55.c-ko.imedia.cz^$all
 ||55.c-ng.imedia.cz^$all
 ||55.c-oa.imedia.cz^$all
 ||56.c-ko.imedia.cz^$all
@@ -428889,11 +428889,13 @@
 ||626892113650542.wt-eu02.net^$all
 ||6286457.collect.igodigital.com^$all
 ||6286463.collect.igodigital.com^$all
+||6286464.collect.igodigital.com^$all
 ||62.c-ko.imedia.cz^$all
 ||62.c-ng.imedia.cz^$all
 ||62.c-oa.imedia.cz^$all
 ||6301357.collect.igodigital.com^$all
 ||6327gbrtf6qvc0sr3gdtlj74f.litix.io^$all
+||63555c0ebccc7bc236ef5fa230102972d6c3dfe8.cws.conviva.com^$all
 ||637394170883823.wt-eu02.net^$all
 ||63a35e2353520d9ece8be0682494a3f55771e2a3.ipv4.cws.conviva.com^$all
 ||63a35e2353520d9ece8be0682494a3f55771e2a3.ipv6.cws.conviva.com^$all
@@ -428903,7 +428905,7 @@
 ||64.c-ko.imedia.cz^$all
 ||64.c-ng.imedia.cz^$all
 ||64.c-oa.imedia.cz^$all
-||65acb3.rufio.hls.live-video.net^$all
+||65.c-ko.imedia.cz^$all
 ||65.c-ng.imedia.cz^$all
 ||65.c-oa.imedia.cz^$all
 ||669154114435717.wt-eu02.net^$all
@@ -428925,6 +428927,7 @@
 ||6aba3675120fea138d5ddb968236d008c4ad7dda.ipv4.cws.conviva.com^$all
 ||6aba3675120fea138d5ddb968236d008c4ad7dda.ipv6.cws.conviva.com^$all
 ||6bd2vfnoeu37hseqk0lqtuhim.litix.io^$all
+||6c9a92986c255696daeee2004b3beccfb4ff96b0.ipv6.cws.conviva.com^$all
 ||6.c-ko.imedia.cz^$all
 ||6.c-ng.imedia.cz^$all
 ||6.c-oa.imedia.cz^$all
@@ -428945,12 +428948,15 @@
 ||71.c-oa.imedia.cz^$all
 ||7201046.collect.igodigital.com^$all
 ||7201180.collect.igodigital.com^$all
+||7202504.collect.igodigital.com^$all
+||7227272.collect.igodigital.com^$all
 ||7229266.collect.igodigital.com^$all
 ||723003.redirect.appmetrica.yandex.com^$all
 ||723009.redirect.appmetrica.yandex.com^$all
 ||7233063.collect.igodigital.com^$all
 ||7277425.collect.igodigital.com^$all
 ||729347163621496.wt-eu02.net^$all
+||7296517.collect.igodigital.com^$all
 ||7296810.collect.igodigital.com^$all
 ||7298383.collect.igodigital.com^$all
 ||72.c-ko.imedia.cz^$all
@@ -428965,7 +428971,6 @@
 ||73b0342ea56a55e24231ecd101ad3d2e32a9840a.cws.conviva.com^$all
 ||73b0342ea56a55e24231ecd101ad3d2e32a9840a.ipv4.cws.conviva.com^$all
 ||73b0342ea56a55e24231ecd101ad3d2e32a9840a.ipv6.cws.conviva.com^$all
-||73.c-ko.imedia.cz^$all
 ||73.c-ng.imedia.cz^$all
 ||73.c-oa.imedia.cz^$all
 ||74.c-ko.imedia.cz^$all
@@ -428982,9 +428987,7 @@
 ||76.c-ng.imedia.cz^$all
 ||76.c-oa.imedia.cz^$all
 ||7701534.emails.tntdrama.com^$all
-||778835614863159.wt-eu02.net^$all
 ||77.c-ko.imedia.cz^$all
-||77.c-ng.imedia.cz^$all
 ||77.c-oa.imedia.cz^$all
 ||78.c-ko.imedia.cz^$all
 ||78.c-ng.imedia.cz^$all
@@ -429033,6 +429036,7 @@
 ||849036415619964.wt-eu02.net^$all
 ||84.c-ko.imedia.cz^$all
 ||84.c-ng.imedia.cz^$all
+||84.c-oa.imedia.cz^$all
 ||85.c-ko.imedia.cz^$all
 ||85.c-ng.imedia.cz^$all
 ||85.c-oa.imedia.cz^$all
@@ -429041,8 +429045,6 @@
 ||869af9d497b529c6a654b524d48ac3909c4d2fc3.cws.conviva.com^$all
 ||86.c-ko.imedia.cz^$all
 ||86.c-ng.imedia.cz^$all
-||86.c-oa.imedia.cz^$all
-||87a6b28bc7823e67a5bb2a0a6728c702afcae78d.cws.conviva.com^$all
 ||87.c-ko.imedia.cz^$all
 ||87.c-ng.imedia.cz^$all
 ||87.c-oa.imedia.cz^$all
@@ -429055,6 +429057,7 @@
 ||8b32f9655e8cb16b9a0a3a02871869983a1944c2.ipv4.cws.conviva.com^$all
 ||8b32f9655e8cb16b9a0a3a02871869983a1944c2.ipv6.cws.conviva.com^$all
 ||8cb691e535702e64106a3948d54b901798889ee3.cws.conviva.com^$all
+||8cb691e535702e64106a3948d54b901798889ee3.ipv4.cws.conviva.com^$all
 ||8cb691e535702e64106a3948d54b901798889ee3.ipv6.cws.conviva.com^$all
 ||8.c-ko.imedia.cz^$all
 ||8.c-ng.imedia.cz^$all
@@ -429062,7 +429065,6 @@
 ||8d6d7f.rufio.hls.live-video.net^$all
 ||8df2acd922706fafc5e4a509c9dffc73d87744e5.cws.conviva.com^$all
 ||8df2acd922706fafc5e4a509c9dffc73d87744e5.ipv4.cws.conviva.com^$all
-||8df2acd922706fafc5e4a509c9dffc73d87744e5.ipv6.cws.conviva.com^$all
 ||8en65dyqxzsp.customer.permutive.app^$all
 ||8g33p6ofr1jkm5limv4vcb5dt.litix.io^$all
 ||906297087410bae5305ca60bb41b8dfe2d618585.cws.conviva.com^$all
@@ -429121,9 +429123,12 @@
 ||99.c-ng.imedia.cz^$all
 ||99.c-oa.imedia.cz^$all
 ||9a9tvn6snqnhpn07b9o796an3.litix.io^$all
+||9c1665.rufio.hls.live-video.net^$all
+||9.c-ko.imedia.cz^$all
 ||9.c-ng.imedia.cz^$all
 ||9.c-oa.imedia.cz^$all
 ||9fbdeg.customdomains.litix.io^$all
+||9kj2ge.starface.world^$all
 ||a01c577f030301e2fe14246aab14483c41077a99.cws.conviva.com^$all
 ||a0.top.list.ru^$all
 ||a0.top.mail.ru^$all
@@ -429156,8 +429161,8 @@
 ||a18387.actonsoftware.com^$all
 ||a18569.actonsoftware.com^$all
 ||a18955.actonsoftware.com^$all
+||a19137.actonsoftware.com^$all
 ||a19145.actonsoftware.com^$all
-||a19460.actonsoftware.com^$all
 ||a1.api.bbc.com^$all
 ||a1.top.list.ru^$all
 ||a1.top.mail.ru^$all
@@ -429195,14 +429200,12 @@
 ||a29565.actonservice.com^$all
 ||a29798.actonservice.com^$all
 ||a29868.actonservice.com^$all
-||a2.top.mail.ru^$all
 ||a30331.actonsoftware.com^$all
 ||a30667.actonservice.com^$all
 ||a30668.actonservice.com^$all
 ||a31027.actonsoftware.com^$all
 ||a31973.actonservice.com^$all
 ||a32124.actonsoftware.com^$all
-||a32276.actonsoftware.com^$all
 ||a32609.actonsoftware.com^$all
 ||a33366.actonsoftware.com^$all
 ||a33748.actonsoftware.com^$all
@@ -429211,10 +429214,10 @@
 ||a34436.actonservice.com^$all
 ||a34520.actonsoftware.com^$all
 ||a34938.actonservice.com^$all
+||a352.sandiegouniontribune.com^$all
 ||a35353.actonsoftware.com^$all
 ||a35415.actonservice.com^$all
 ||a35434.actonsoftware.com^$all
-||a35736.actonsoftware.com^$all
 ||a35827.actonservice.com^$all
 ||a35940.actonsoftware.com^$all
 ||a3662.actonsoftware.com^$all
@@ -429227,6 +429230,7 @@
 ||a39176.actonservice.com^$all
 ||a39204.actonsoftware.com^$all
 ||a3e7afbd71517e1455baaa99fc034c47330df7b6.cws.conviva.com^$all
+||a3f68b.rufio.hls.live-video.net^$all
 ||a40428.actonsoftware.com^$all
 ||a40587.actonservice.com^$all
 ||a40856.actonsoftware.com^$all
@@ -429246,6 +429250,7 @@
 ||a6bb19002f25b55b978f6b2a9de5440c290a838c.cws.conviva.com^$all
 ||a856e4fc.eulerian.io^$all
 ||a863.actonsoftware.com^$all
+||a8642.actonsoftware.com^$all
 ||a869.mercurynews.com^$all
 ||a8ht.hipp.fr^$all
 ||a9643.actonservice.com^$all
@@ -429258,7 +429263,6 @@
 ||aa.grainger.com^$all
 ||aaid.umeng.com^$all
 ||aa-metrics.beauty.hotpepper.jp^$all
-||aa-metrics.hotpepper.jp^$all
 ||aa-metrics.jalan.net^$all
 ||aamt.nbcnews.com^$all
 ||aamt.newsapp.telemundo.com^$all
@@ -429268,7 +429272,6 @@
 ||aa.philippineairlines.com^$all
 ||aa.postbank.de^$all
 ||aaqrvt.thefryecompany.com^$all
-||aarpgli.newyorklife.com^$all
 ||aas.visitsaudi.com^$all
 ||aatbs.com.102.122.2o7.net^$all
 ||aaucna.casasbahia.com.br^$all
@@ -429276,7 +429279,6 @@
 ||ab694b2a78d37c1cb329b46d7b5d71d15cd78e07.cws.conviva.com^$all
 ||abalorios01.wt-eu02.net^$all
 ||abbinformationsystem.tt.omtrdc.net^$all
-||abercrombie.tt.omtrdc.net^$all
 ||a.bigtennetwork.com^$all
 ||ablink.1954.bk.com^$all
 ||ablink.account.etsy.com^$all
@@ -429301,6 +429303,7 @@
 ||ablink.m.sofi.org^$all
 ||ablink.my.zip.co^$all
 ||ablink.news.forhers.com^$all
+||ablink.news.kfc.co.za^$all
 ||ablink.offers.checkout51.com^$all
 ||ablink.o.sofi.org^$all
 ||ablink.pomelofashion.com^$all
@@ -429345,6 +429348,7 @@
 ||acf663e584d0f7df29930324d2444b695b4990f2.ipv6.cws.conviva.com^$all
 ||acl.wowma.jp^$all
 ||acmeelectricmotorinc.demdex.net^$all
+||acmilanitalia01.wt-eu02.net^$all
 ||acnt.services.tvn.pl^$all
 ||acoor-environnement.com^$all
 ||acsweb-3dr1.dnp-cdms.jp^$all
@@ -429383,6 +429387,7 @@
 ||adashx.ut.fliggy.com^$all
 ||adashx.ut.hzshudian.com^$all
 ||adashx.ut.shuqi.com^$all
+||adat.freemail.hu^$all
 ||adat.nemzetisport.hu^$all
 ||adat.origo.hu^$all
 ||adat.videa.hu^$all
@@ -429390,11 +429395,12 @@
 ||adb-secured.kijk.nl^$all
 ||adbsmetrics.hyundai.com^$all
 ||adb.wp.pl^$all
-||adclear.baur.de^$all
 ||ad-clientlog.cn-shanghai.log.aliyuncs.com^$all
+||adc.nine.com.au^$all
 ||adcs.basspro.ca^$all
 ||adcs.basspro.com^$all
 ||adcs.cabelas.com^$all
+||adc.xxxlshop.de^$all
 ||ad.danawa.com^$all
 ||add.barkleyus.com^$all
 ||ad-events-bom11.g.flashtalking.com^$all
@@ -429419,14 +429425,14 @@
 ||adobe-ep.healthcare.gov^$all
 ||adobe-ep.medicare.gov^$all
 ||adobemetrics.auth0.com^$all
+||adobemetrics.okta.com^$all
 ||adobe-metrics.zionsbank.com^$all
 ||adobes.pmi.org^$all
-||adobetarget.data.adobedc.net^$all
 ||ads.adoffice.11st.co.kr^$all
 ||adservice.hani.co.kr^$all
 ||ads.genieessp.com^$all
+||ads.imbc.com^$all
 ||ads.mtgroup.kr^$all
-||ads.spacenine.biz^$all
 ||adtarget.fcbarcelona.com^$all
 ||adt.com.102.112.2o7.net^$all
 ||adtd.douglas.de^$all
@@ -429446,6 +429452,7 @@
 ||ae01.eulerian.com^$all
 ||ae01.eulerian.fr^$all
 ||ae01.eulerian.net^$all
+||ae02.eulerian.com^$all
 ||ae02.eulerian.fr^$all
 ||ae02.eulerian.net^$all
 ||ae03.eulerian.com^$all
@@ -429459,14 +429466,13 @@
 ||ae.eulerian.com^$all
 ||ae.eulerian.eu^$all
 ||ae.eulerian.fr^$all
-||ae.eulerian.net^$all
 ||aef42.gmf.fr^$all
 ||aegon-es.eulerian.net^$all
 ||aem.dickssportinggoods.com^$all
-||aem.golfgalaxy.com^$all
 ||aentcj.kingarthurflour.com^$all
 ||aep.att.com^$all
 ||aepxlg.adobe.com^$all
+||aerewardsae.com^$all
 ||a.evergage.com^$all
 ||af94f5.rufio.hls.live-video.net^$all
 ||a-fds.hubbl.com.au^$all
@@ -429498,6 +429504,7 @@
 ||aim.eulerian.com^$all
 ||aim.eulerian.eu^$all
 ||aim.eulerian.fr^$all
+||aim.eurelian.com^$all
 ||aip.actonservice.com^$all
 ||ai-pilot.cn-shanghai.log.aliyuncs.com^$all
 ||airasia.ck123.io^$all
@@ -429520,13 +429527,14 @@
 ||aleloinst.tt.omtrdc.net^$all
 ||alerts.act-on.com^$all
 ||alg25-eu.googleanalytics2.com^$all
-||ali-ctf-req.cn-hangzhou.dualstack.log.aliyuncs.com^$all
+||ali-ctf-req.cn-hangzhou.log.aliyuncs.com^$all
 ||alilang-unify-struct-log.cn-hangzhou.log.aliyuncs.com^$all
 ||alivc-aio.cn-hangzhou.dualstack.log.aliyuncs.com^$all
 ||alivc-aio.cn-hangzhou.log.aliyuncs.com^$all
 ||aliyun-raidho-cn-hangzhou.cn-hangzhou.log.aliyuncs.com^$all
 ||allfootballapp.umeng.com^$all
 ||allfootballapp.umeng.com.gds.alibabadns.com^$all
+||allinde01.wt-eu02.net^$all
 ||alogs.umengcloud.com^$all
 ||alogs.umengcloud.com.gds.alibabadns.com^$all
 ||alogs.umeng.com^$all
@@ -429536,8 +429544,8 @@
 ||alog.umeng.com^$all
 ||alog.umeng.com.gds.alibabadns.com^$all
 ||al.resulticks.com^$all
-||al-smetrics.vizio.com^$all
 ||alt-cloud.radar.imgsmail.ru^$all
+||alterra-old.demdex.net^$all
 ||alt-xray.imgsmail.ru^$all
 ||alzns.carters.com^$all
 ||amazonflex.demdex.net^$all
@@ -429558,6 +429566,7 @@
 ||an2k8brpvpadqvbrkfm5sm0d9.litix.io^$all
 ||analytic.ae.com^$all
 ||analytics.1800contacts.com^$all
+||analytics1.dillards.com^$all
 ||analytics.airindia.com^$all
 ||analytics.americanfunds.com^$all
 ||analytics-api.musicmagpie.co.uk^$all
@@ -429601,7 +429610,6 @@
 ||analytics.tbs.com^$all
 ||analytics.tcm.com^$all
 ||analytics.trutv.com^$all
-||analytics.ubs.com^$all
 ||analytics.uhhospitals.org^$all
 ||analytics.underarmour.com^$all
 ||analytic.surfline.com^$all
@@ -429636,6 +429644,7 @@
 ||aom.smartbrief.com^$all
 ||aon.smartbrief.com^$all
 ||ao.redtri.com^$all
+||ap0m7ekq1k4486mo4vh9fsktk.litix.io^$all
 ||ap1-esp.wacom.com^$all
 ||apachecorporation.demdex.net^$all
 ||a.parfumsclub.de^$all
@@ -429671,6 +429680,7 @@
 ||api.ea.eulerian.eu^$all
 ||api.ea.eulerian.fr^$all
 ||api.ea.eulerian.net^$all
+||api.e.boohoo.com^$all
 ||api.e.karenmillen.com^$all
 ||api.email.debenhams.co.uk^$all
 ||api.e.next.co.uk^$all
@@ -429698,6 +429708,7 @@
 ||api.mythad.com^$all
 ||api.omni.coop.dk^$all
 ||api.region.mythad.com.akadns.net^$all
+||api.relevantonline.eu^$all
 ||api-sec.mossturbo.com^$all
 ||api.us.hp.contentsquare.net^$all
 ||api-us-was.bidmachine.io^$all
@@ -429715,6 +429726,7 @@
 ||appartements-vacances.eulerian.net^$all
 ||app.dickssportinggoods.com^$all
 ||appemail.wespire.com^$all
+||app.golfgalaxy.com^$all
 ||app.info.coopenae.fi.cr^$all
 ||app.inmobi.com^$all
 ||app.insight.heidrick.com^$all
@@ -429733,11 +429745,10 @@
 ||app.travellead.pl^$all
 ||app.uob.com.sg^$all
 ||app.updates.digicert.com^$all
+||apsara-video-client.cn-shanghai.log.aliyuncs.com^$all
 ||apus.edu.102.122.2o7.net^$all
 ||apzce.pcrichard.com^$all
 ||ar.atelier-romeo.com^$all
-||area.amdc.m.taobao.com^$all
-||area.amdc.m.taobao.com.gds.alibabadns.com^$all
 ||arg.mail.haircode.com^$all
 ||arg.mail.pampers.com^$all
 ||arg.mail.pantene.com^$all
@@ -429751,7 +429762,6 @@
 ||arm.tt.omtrdc.net^$all
 ||a.rohde-schwarz.com^$all
 ||artannnov01.wt-eu02.net^$all
-||artvergnuegen01.wt-eu02.net^$all
 ||as2.saiglobal.com^$all
 ||asanalytics.booking.com^$all
 ||as.autobild.de^$all
@@ -429763,7 +429773,6 @@
 ||as-group.cn-hangzhou.log.aliyuncs.com^$all
 ||asideasiconistshop01.wt-eu02.net^$all
 ||asi.demdex.net^$all
-||askul-evt.mcm-api.moloco.com^$all
 ||as.myhomebook.de^$all
 ||asnio.dior.com^$all
 ||aspect-upush.umeng.com^$all
@@ -429773,6 +429782,7 @@
 ||as.rollingstone.de^$all
 ||as.saiglobal.com^$all
 ||assetmanagement.att.com^$all
+||asset.nomura.co.jp^$all
 ||assets.werally.co^$all
 ||association.locktonaffinity.net^$all
 ||as.stylebook.de^$all
@@ -429825,7 +429835,6 @@
 ||australiasoutheast-0.in.ai.monitor.azure.com^$all
 ||australiasoutheast-0.in.applicationinsights.azure.com^$all
 ||auth-staging.actonsoftware.com^$all
-||auto.goengineer.com^$all
 ||auto.radar.imgsmail.ru^$all
 ||autotouch.radar.imgsmail.ru^$all
 ||autovision01.webtrekk.net^$all
@@ -429866,7 +429875,6 @@
 ||axp.ksn.com^$all
 ||axp.ktla.com^$all
 ||axp.kxan.com^$all
-||axp.myfox8.com^$all
 ||axp.nbc4i.com^$all
 ||axp.news10.com^$all
 ||axp.newsnationnow.com^$all
@@ -429893,16 +429901,19 @@
 ||b0.a1.top.list.ru^$all
 ||b0.a1.top.mail.ru^$all
 ||b0.a2.top.mail.ru^$all
+||b1.a0.top.list.ru^$all
 ||b1.a0.top.mail.ru^$all
 ||b1.a1.top.list.ru^$all
 ||b1.a1.top.mail.ru^$all
 ||b1.a2.top.mail.ru^$all
 ||b2.a1.top.list.ru^$all
 ||b2.a1.top.mail.ru^$all
+||b2.a2.top.mail.ru^$all
 ||b2b.angieslist.com^$all
 ||b2b.automotive-mediaventions.nl^$all
 ||b2b.autotrack.nl^$all
 ||b2b.careerbuilder.com^$all
+||b2binfo.canon-europe.com^$all
 ||b2b.intrum.lt^$all
 ||b3.a0.top.mail.ru^$all
 ||b3.a1.top.list.ru^$all
@@ -429912,7 +429923,6 @@
 ||b4.a0.top.mail.ru^$all
 ||b4.a1.top.list.ru^$all
 ||b5.a0.top.list.ru^$all
-||b5.a0.top.mail.ru^$all
 ||b5.a1.top.list.ru^$all
 ||b5.a1.top.mail.ru^$all
 ||b68f56edeceb6d2e33ce6c5eafcdd3d62fdb0e25.cws.conviva.com^$all
@@ -429970,6 +429980,7 @@
 ||bd.a0.top.mail.ru^$all
 ||bd.a1.top.mail.ru^$all
 ||b.da1.us.criteo.com^$all
+||bdaqs.soma.com^$all
 ||b.dl.redcrossblood.org^$all
 ||be43a77aab46b08d647243e0ade3d4ba6506d488.cws.conviva.com^$all
 ||be43a77aab46b08d647243e0ade3d4ba6506d488.ipv4.cws.conviva.com^$all
@@ -430000,7 +430011,6 @@
 ||bf.a0.top.list.ru^$all
 ||bf.a0.top.mail.ru^$all
 ||bf.a1.top.mail.ru^$all
-||b.fox.com^$all
 ||b.foxsports.com^$all
 ||b.fr3.eu.criteo.com^$all
 ||bft5.destinia.fr^$all
@@ -430009,6 +430019,7 @@
 ||bgznm.fab-art.co^$all
 ||bhawtp.vitacost.com^$all
 ||bhxemw.charleskeith.com^$all
+||bi.avalere.com^$all
 ||bidder.as.criteo.com^$all
 ||bidder.eu.criteo.com^$all
 ||bigtime.floridacitrussports.com^$all
@@ -430029,7 +430040,6 @@
 ||bja2.destinia.cz^$all
 ||bjc.hrm.healthgrades.com^$all
 ||b.jp2.as.criteo.com^$all
-||bjs.demdex.net^$all
 ||bjsrestaurants.demdex.net^$all
 ||bjsrestaurants.tt.omtrdc.net^$all
 ||b.koodomobile.com^$all
@@ -430038,6 +430048,7 @@
 ||blackdogadvertising.actonsoftware.com^$all
 ||blackhawknet.tt.omtrdc.net^$all
 ||blackrock.demdex.net^$all
+||b.law.com^$all
 ||blibli.ck123.io^$all
 ||blibli.gw-dv.vip^$all
 ||blog.bankofamerica.com^$all
@@ -430054,15 +430065,14 @@
 ||blume2000.wt-eu02.net^$all
 ||blytheco.actonservice.com^$all
 ||blzayw.ticketsmarter.com^$all
-||b.medtronic.com^$all
+||bm.9gag.com^$all
 ||bmjmse.softsurroundings.com^$all
 ||bmlink-apac.bidmachine.io^$all
 ||bmlink-eu-a.bidmachine.io^$all
 ||bmlink-us.bidmachine.io^$all
 ||bmlink-us-was.bidmachine.io^$all
-||b.nl3.eu.criteo.com^$all
+||bnpparibasfortis.tt.omtrdc.net^$all
 ||bo0tihe29g9lqgp5qflu7i9n9.litix.io^$all
-||bodybuilding.com.102.112.2o7.net^$all
 ||boeingecu.demdex.net^$all
 ||boeingemployeescredi.tt.omtrdc.net^$all
 ||bokzv.spanx.com^$all
@@ -430074,13 +430084,14 @@
 ||bostoahhb12d.airspace-cdn.cbsivideo.com^$all
 ||boucou.fr^$all
 ||bounce.mail.lifemiles.com^$all
+||box.bossdata.be^$all
 ||boydgaming.com.102.112.2o7.net^$all
 ||bp.commercial.batteriesplus.com^$all
 ||b.pdbu.net^$all
 ||bpe2.destinia.co.il^$all
+||bpe.mlb.com^$all
 ||bpeml.mlb.com^$all
 ||b.playsport.com^$all
-||b.publicmobile.ca^$all
 ||bqjco.simon.com^$all
 ||bra.comunicacaodapg.com.br^$all
 ||brainsell.actonservice.com^$all
@@ -430117,6 +430128,7 @@
 ||b.snow.com^$all
 ||bspiu.heatwavevisual.com^$all
 ||btardsb9ml-default-sea.rum.aliyuncs.com^$all
+||b.telus.com^$all
 ||b.tinb.net^$all
 ||buchde01.webtrekk.net^$all
 ||buchqtpdnbtp.customer.permutive.app^$all
@@ -430140,6 +430152,24 @@
 ||bvz5.destinia.com.tr^$all
 ||bxbuvv.zeelool.com^$all
 ||bymycar-fr.eulerian.net^$all
+||bytes.adweek.com^$all
+||bytes.allrecipes.com^$all
+||bytes.bhg.com^$all
+||bytes.byrdie.com^$all
+||bytes.cntraveler.com^$all
+||bytes.ew.com^$all
+||bytes.foodandwine.com^$all
+||bytes.instyle.com^$all
+||bytes.marthastewart.com^$all
+||bytes.pagesix.com^$all
+||bytes.realsimple.com^$all
+||bytes.rollingstone.com^$all
+||bytes.southernliving.com^$all
+||bytes.tasteofhome.com^$all
+||bytes.thespruce.com^$all
+||bytes.tmz.com^$all
+||bytes.travelandleisure.com^$all
+||bytes.webmd.com^$all
 ||bz.adx.opera.com^$all
 ||bzmde.maurices.com^$all
 ||bzudd.casper.com^$all
@@ -430202,7 +430232,6 @@
 ||cables.conwire.com^$all
 ||caclick.baidu.com^$all
 ||ca.creditacceptance.com^$all
-||cadenzza01.webtrekk.net^$all
 ||caknmq.rotita.com^$all
 ||calendar-first-division-beijing.cn-beijing.log.aliyuncs.com^$all
 ||campaign.abb.com^$all
@@ -430212,7 +430241,6 @@
 ||campaigns.affinionservices.com^$all
 ||campaign.slackhq.com^$all
 ||campaigns.notino.com^$all
-||campaign.zurn.com^$all
 ||camping-and-co.eulerian.net^$all
 ||campustech.com^$all
 ||canadacentral-0.in.ai.monitor.azure.com^$all
@@ -430238,6 +430266,7 @@
 ||capi-dmk.nmrodam.com^$all
 ||capi.squareup.com^$all
 ||capital-fr.capital.fr^$all
+||caradvice.demdex.net^$all
 ||card-frw.capitalone.com^$all
 ||carolina.actonservice.com^$all
 ||carrefour-com.eulerian.net^$all
@@ -430247,17 +430276,18 @@
 ||castorama.eulerian.net^$all
 ||catalyst.mashreq.com^$all
 ||cat.da1.us.criteo.com^$all
+||caterpillarsigns.bannerbuzz.com^$all
 ||caterpillarsigns.demdex.net^$all
 ||caterpillarsigns.tt.omtrdc.net^$all
 ||caterpillar.tt.omtrdc.net^$all
 ||cat.fr3.eu.criteo.com^$all
-||cati.mcad.com^$all
 ||catimini-boutique-com.eulerian.net^$all
 ||cat.jp2.as.criteo.com^$all
 ||catng.crateandbarrel.com^$all
 ||cat.nl3.eu.criteo.com^$all
 ||catracking.finning.com^$all
 ||cat.sg1.as.criteo.com^$all
+||cat.us5.us.criteo.com^$all
 ||caveo.boost-my.com^$all
 ||cb2.collect.igodigital.com^$all
 ||cb.b1.a2.top.mail.ru^$all
@@ -430268,6 +430298,7 @@
 ||cbij.happy-garden.fr^$all
 ||cbjtv.backcountry.com^$all
 ||cbl6.destinia.gt^$all
+||cbm01.webtrekk.net^$all
 ||cbpnm.scentbird.com^$all
 ||cbsd.eu.criteo.com^$all
 ||cbsn-us.cbsnstream.cbsnews.com^$all
@@ -430280,21 +430311,25 @@
 ||c-c02.ma-tag.com^$all
 ||c-c03.ma-tag.com^$all
 ||c-c04.ma-tag.com^$all
+||c-c05.ma-tag.com^$all
+||c-c06.ma-tag.com^$all
 ||c-c07.ma-tag.com^$all
 ||c-c08.ma-tag.com^$all
 ||c-c09.ma-tag.com^$all
 ||c-c10.ma-tag.com^$all
+||c-c11.ma-tag.com^$all
 ||c-c12.ma-tag.com^$all
 ||c-c13.ma-tag.com^$all
 ||c-c14.ma-tag.com^$all
-||c-c15.ma-tag.com^$all
 ||ccaeea322a414470058de0624.litix.io^$all
 ||cc.b1.a2.top.mail.ru^$all
 ||cc.b2.a2.top.mail.ru^$all
 ||cc.b5.a1.top.list.ru^$all
 ||cc.b6.a1.top.mail.ru^$all
 ||cc.bb.a1.top.mail.ru^$all
+||cc.bf.a0.top.list.ru^$all
 ||ccc01.wt-eu02.net^$all
+||ccc-tm-images.heb.com^$all
 ||ccf.prod.fedex.com^$all
 ||ccmd.coveredca.com^$all
 ||ccpd.jet2.com^$all
@@ -430303,7 +430338,6 @@
 ||ccrg.tt.omtrdc.net^$all
 ||ccs.umeng.com^$all
 ||ccs.umeng.com.gds.alibabadns.com^$all
-||cda.pagseguro.uol.com.br^$all
 ||cd.b2.a1.top.mail.ru^$all
 ||cdb5de569b84b5273b758afcebbedd427ae70317.cws.conviva.com^$all
 ||cd.b6.a1.top.mail.ru^$all
@@ -430340,10 +430374,10 @@
 ||cdn.e1.nextdirect.com^$all
 ||cdn.e3fbosf1tz3d.xyz^$all
 ||cdn.e.boohoo.com^$all
+||cdn.egoi.site^$all
 ||cdn.email.debenhams.com^$all
 ||cdn.e.next.co.uk^$all
 ||cdn.enterombacerick.com^$all
-||cdn.e-pfg.ca^$all
 ||cdn.exp.pandora.net^$all
 ||cdn-f.gr4vy.com^$all
 ||cdnfp.accurint.com^$all
@@ -430359,7 +430393,6 @@
 ||cdn.rac.co.uk^$all
 ||cdn.rozetka.com.ua^$all
 ||cdn-s.globalpoker.com^$all
-||cdn.sokrati.com^$all
 ||cdn.sy57d8wi.com^$all
 ||cdntm.firstdirect.com^$all
 ||cdntm.hangseng.com^$all
@@ -430380,21 +430413,24 @@
 ||cdw.tt.omtrdc.net^$all
 ||ce.b0.a0.top.mail.ru^$all
 ||ce.b1.a1.top.list.ru^$all
-||ce.b1.a2.top.mail.ru^$all
 ||ce.b2.a2.top.mail.ru^$all
 ||ce.b8.a1.top.mail.ru^$all
 ||ce.ba.a1.top.mail.ru^$all
 ||ce.bc.a1.top.mail.ru^$all
 ||ce.bf.a1.top.mail.ru^$all
 ||ceccd365fff47ef4b8016c9c274a5902896beafe.cws.conviva.com^$all
+||ceccd365fff47ef4b8016c9c274a5902896beafe.ipv4.cws.conviva.com^$all
 ||ceccd365fff47ef4b8016c9c274a5902896beafe.ipv6.cws.conviva.com^$all
 ||cem.bankofscotland.co.uk^$all
 ||cembusiness.bankofscotland.co.uk^$all
 ||cembusiness.lloydsbank.co.uk^$all
 ||cem.halifax.co.uk^$all
 ||cem.halifax-online.co.uk^$all
+||cem.lloydsbank.com^$all
+||cem.lloydsbank.co.uk^$all
 ||cem.mbna.co.uk^$all
 ||centerpointenergy.demdex.net^$all
+||central01.webtrekk.net^$all
 ||centralindia-0.in.ai.monitor.azure.com^$all
 ||centralindia-0.in.applicationinsights.azure.com^$all
 ||centralus-0.in.ai.monitor.azure.com^$all
@@ -430407,7 +430443,6 @@
 ||centralus.in.applicationinsights.azure.com^$all
 ||centralus.livediagnostics.monitor.azure.com^$all
 ||ceridianhcm.tt.omtrdc.net^$all
-||certify.nasm.org^$all
 ||ceskedrahy01.webtrekk.net^$all
 ||cfa.fidelity.com^$all
 ||cfa.mystreetscape.com^$all
@@ -430418,6 +430453,7 @@
 ||cfjump.agl.com.au^$all
 ||cfjump.anacondastores.com^$all
 ||cfjump.autodesk.com^$all
+||cfjump.biome.com.au^$all
 ||cfjump.echt.com.au^$all
 ||cfjump.fantasticfurniture.com.au^$all
 ||cfjump.harrisscarfe.com.au^$all
@@ -430430,7 +430466,6 @@
 ||cfjump.rebelsport.com.au^$all
 ||cfjump.spotlightstores.com^$all
 ||cfjump.supercheapauto.com.au^$all
-||cfjump.superloop.com^$all
 ||cgjam.crewclothing.co.uk^$all
 ||cgqkhc.trendyol.com^$all
 ||cgrid2.criteo.com^$all
@@ -430513,6 +430548,7 @@
 ||cizml.wyndhamhotels.com^$all
 ||cjcku.eskiin.com^$all
 ||cjoy-evt.mcm-api.moloco.com^$all
+||cj.peterhahn.de^$all
 ||cjz3.hejkanariskeoer.com^$all
 ||c-ko.imedia.cz^$all
 ||ckrmi.aeropostale.com^$all
@@ -430551,6 +430587,7 @@
 ||clicks.savagex.com^$all
 ||clicks.shakeshack.com^$all
 ||click.strava.com^$all
+||clickstrm.wf.com^$all
 ||click.surfrider.org^$all
 ||click.tomtom.com^$all
 ||click.validity.com^$all
@@ -430596,6 +430633,7 @@
 ||cnlogs.umengcloud.com^$all
 ||cnlogs.umengcloud.com.gds.alibabadns.com^$all
 ||cnmq.sens-original.com^$all
+||cnpxwl.cheapcaribbean.com^$all
 ||cn.s.50union.com^$all
 ||cnsynt.thirdlove.com^$all
 ||cnt.fullxh.com^$all
@@ -430635,7 +430673,6 @@
 ||collector-1346.tvsquared.com^$all
 ||collector-1498.tvsquared.com^$all
 ||collector-1704.tvsquared.com^$all
-||collector1.xhamster13.com^$all
 ||collector-20866.tvsquared.com^$all
 ||collector-2087.tvsquared.com^$all
 ||collector-226.tvsquared.com^$all
@@ -430647,10 +430684,10 @@
 ||collector-25223.tvsquared.com^$all
 ||collector-25225.tvsquared.com^$all
 ||collector-25260.tvsquared.com^$all
-||collector-25304.tvsquared.com^$all
 ||collector-25624.tvsquared.com^$all
 ||collector-25995.tvsquared.com^$all
 ||collector-2620.tvsquared.com^$all
+||collector-2846.tvsquared.com^$all
 ||collector-2974.tvsquared.com^$all
 ||collector-2978.tvsquared.com^$all
 ||collector-3126.tvsquared.com^$all
@@ -430658,10 +430695,8 @@
 ||collector-31427.tvsquared.com^$all
 ||collector-31517.tvsquared.com^$all
 ||collector-31648.tvsquared.com^$all
-||collector-31853.tvsquared.com^$all
 ||collector-31959.tvsquared.com^$all
 ||collector-3201.tvsquared.com^$all
-||collector-3234.tvsquared.com^$all
 ||collector-3397.tvsquared.com^$all
 ||collector-3619.tvsquared.com^$all
 ||collector-37045.tvsquared.com^$all
@@ -430672,12 +430707,13 @@
 ||collector-4306.tvsquared.com^$all
 ||collector-45417.tvsquared.com^$all
 ||collector-45513.tvsquared.com^$all
+||collector-45531.tvsquared.com^$all
 ||collector-45673.tvsquared.com^$all
 ||collector-45674.tvsquared.com^$all
+||collector-4568.tvsquared.com^$all
 ||collector-45712.tvsquared.com^$all
 ||collector-45748.tvsquared.com^$all
 ||collector-45773.tvsquared.com^$all
-||collector-45830.tvsquared.com^$all
 ||collector-45832.tvsquared.com^$all
 ||collector-45839.tvsquared.com^$all
 ||collector-45847.tvsquared.com^$all
@@ -430687,7 +430723,9 @@
 ||collector-45922.tvsquared.com^$all
 ||collector-45935.tvsquared.com^$all
 ||collector-45936.tvsquared.com^$all
+||collector-45947.tvsquared.com^$all
 ||collector-45958.tvsquared.com^$all
+||collector-45967.tvsquared.com^$all
 ||collector-45986.tvsquared.com^$all
 ||collector-56014.tvsquared.com^$all
 ||collector-56031.tvsquared.com^$all
@@ -430698,6 +430736,7 @@
 ||collector-56076.tvsquared.com^$all
 ||collector-56105.tvsquared.com^$all
 ||collector-56118.tvsquared.com^$all
+||collector-56122.tvsquared.com^$all
 ||collector-56153.tvsquared.com^$all
 ||collector-56159.tvsquared.com^$all
 ||collector-56216.tvsquared.com^$all
@@ -430734,6 +430773,7 @@
 ||collector.proxh.life^$all
 ||collector.proxh.today^$all
 ||collector.thexh.live^$all
+||collector.vhx.tv^$all
 ||collector.xhaccess.com^$all
 ||collector.xhampdesi1.net^$all
 ||collector.xhamptal.net^$all
@@ -430744,7 +430784,6 @@
 ||collector.xhamster3.com^$all
 ||collector.xhamster8.com^$all
 ||collector.xhamster9.com^$all
-||collector.xhamster.best^$all
 ||collector.xhamster.desi^$all
 ||collector.xhapp.life^$all
 ||collector.xhapp.live^$all
@@ -430758,6 +430797,8 @@
 ||collector.xhco.live^$all
 ||collector.xhfanclub.com^$all
 ||collector.xhfuck.com^$all
+||collector.xhit.blog^$all
+||collector.xhit.life^$all
 ||collector.xhit.live^$all
 ||collector.xhlife.blog^$all
 ||collector.xhlife.life^$all
@@ -430776,9 +430817,7 @@
 ||collector.xhnews.life^$all
 ||collector.xhnews.live^$all
 ||collector.xhofficial.com^$all
-||collector.xhopen.com^$all
 ||collector.xhplanet.com^$all
-||collector.xhplus.blog^$all
 ||collector.xhplus.life^$all
 ||collector.xhplus.live^$all
 ||collector.xhpro.live^$all
@@ -430809,6 +430848,7 @@
 ||comm2.jeld-wen.com^$all
 ||comment.ibtimes.co.uk^$all
 ||commercial.davey.com^$all
+||commercialprop.oneadv.co.uk^$all
 ||commerzreal01.wt-eu02.net^$all
 ||commondreams.actonservice.com^$all
 ||comms.cision.com^$all
@@ -430821,7 +430861,6 @@
 ||commsvc.gala.de^$all
 ||commsvc.geo.de^$all
 ||commsvc.stern.de^$all
-||commsvc.urbia.de^$all
 ||commsvc.vorname.com^$all
 ||communication.bestbuy.com^$all
 ||communication.jkseva.com^$all
@@ -430838,9 +430877,7 @@
 ||compare.bedroomvillas.com^$all
 ||compare-im.virail.com^$all
 ||compare.jetcost.com^$all
-||compare.rentbyowner.com^$all
 ||compteczam-fr.eulerian.net^$all
-||comunicazioni.iol.it^$all
 ||concursolutions.demdex.net^$all
 ||conferences.marketforce.eu.com^$all
 ||congstar01.webtrekk.net^$all
@@ -430866,6 +430903,7 @@
 ||consent.berliner-kurier.de^$all
 ||consent.berliner-zeitung.de^$all
 ||consent.dumont.de^$all
+||consent.eadt.co.uk^$all
 ||consent.edp24.co.uk^$all
 ||consent.eveningnews24.co.uk^$all
 ||consent.express.de^$all
@@ -430873,8 +430911,8 @@
 ||consent.hertsad.co.uk^$all
 ||consent.ipswichstar.co.uk^$all
 ||consent.iqdigital.de^$all
+||consent.islingtongazette.co.uk^$all
 ||consent.ksta.de^$all
-||consent.mopo.de^$all
 ||consent.mz-web.de^$all
 ||consent.newhamrecorder.co.uk^$all
 ||consent.notebookreview.com^$all
@@ -430883,6 +430921,7 @@
 ||consent.thecomet.net^$all
 ||consent.theresident.co.uk^$all
 ||consent.whtimes.co.uk^$all
+||consign.therealreal.com^$all
 ||consobaby-com.eulerian.net^$all
 ||consobaby-de.eulerian.net^$all
 ||consobaby-it.eulerian.net^$all
@@ -430897,6 +430936,7 @@
 ||contact.samsungsds.com^$all
 ||contact.tphco.com^$all
 ||contendvc.cnouyi.pizza^$all
+||content002.bet365.bet.br^$all
 ||content002.bet365.com^$all
 ||content21.snapfinance.com^$all
 ||content22.accountonline.com^$all
@@ -430907,7 +430947,6 @@
 ||content22.citibank.com^$all
 ||content22.citibank.com.hk^$all
 ||content22.citibank.com.sg^$all
-||content22.citibank.com.tw^$all
 ||content22.citibankonline.com^$all
 ||content22.citibank.pl^$all
 ||content22.citicards.com^$all
@@ -430922,6 +430961,7 @@
 ||content.aerohive.com^$all
 ||content.allstate.com^$all
 ||content.apruvd.com^$all
+||content.asurion53.com^$all
 ||content.banreservas.com.do^$all
 ||content.barracuda.com^$all
 ||content.bnl.it^$all
@@ -430930,13 +430970,14 @@
 ||content.byabcd.com^$all
 ||content.canadiantire.ca^$all
 ||content.citizensbankonline.com^$all
+||content.claris.com^$all
 ||content.clubpremier.com^$all
 ||content.consumercardaccess.com^$all
 ||content.contexttravel.com^$all
 ||content.covantagecu.org^$all
+||content.ctfs.com^$all
 ||content.digital.citbank.com^$all
-||content.discover.com^$all
-||content.ebanking-services.com^$all
+||content.discovercard.com^$all
 ||content.ecampus.com^$all
 ||content.entercom.com^$all
 ||content.ert.com^$all
@@ -430951,7 +430992,6 @@
 ||content.gap.co.jp^$all
 ||content.gap.com^$all
 ||content.gapfactory.ca^$all
-||content.gapfactory.com^$all
 ||content.geomares-marketing.com^$all
 ||content.ibanking-services.com^$all
 ||content.id-olymptrade.com^$all
@@ -430965,7 +431005,6 @@
 ||content.marks.com^$all
 ||content.massmutual.com^$all
 ||content.maxconnector.com^$all
-||content.mercadolibre.com^$all
 ||content.mercadolibre.com.mx^$all
 ||content.mercadopago.com^$all
 ||contentmetrics01.webtrekk.net^$all
@@ -431031,6 +431070,7 @@
 ||cp3.eulerian.fr^$all
 ||cp3.eulerian.net^$all
 ||cp4.eulerian.com^$all
+||cp4.eulerian.eu^$all
 ||cp4.eulerian.fr^$all
 ||cp4.eulerian.net^$all
 ||cp5.eulerian.com^$all
@@ -431079,7 +431119,6 @@
 ||cs.pdbu.net^$all
 ||css6.docmorris.fr^$all
 ||csservice.aircanada.com^$all
-||cs.tinb.net^$all
 ||cstm.gumtree.com^$all
 ||ct5m.citadium.com^$all
 ||ctagm.tchibo.de^$all
@@ -431088,7 +431127,6 @@
 ||ctd-api.datart.cz^$all
 ||ctdfm.ilgiornale.it^$all
 ||ctdfm.liberoquotidiano.it^$all
-||ctd.quattroruote.it^$all
 ||ctd.rac.co.uk^$all
 ||ctjfdn.sandals.com^$all
 ||ctlayn.talbots.com^$all
@@ -431110,9 +431148,11 @@
 ||cwnetwork.demdex.net^$all
 ||cx.quadient.com^$all
 ||cyberportlive01.wt-eu02.net^$all
+||czechtrade01.webtrekk.net^$all
 ||czmbp.evenflo.com^$all
 ||d00.sina.com.cn^$all
 ||d04881.rufio.hls.live-video.net^$all
+||d077.gazette.com^$all
 ||d0.c1.ba.a1.top.mail.ru^$all
 ||d0.c6.be.a0.top.mail.ru^$all
 ||d1864d91e2ebc4365a9022b45b186e2d1c225793.cws.conviva.com^$all
@@ -431133,7 +431173,6 @@
 ||d3.c3.b1.a1.top.mail.ru^$all
 ||d3.c5.b7.a1.top.mail.ru^$all
 ||d3.c5.bc.a1.top.mail.ru^$all
-||d3.c6.ba.a1.top.mail.ru^$all
 ||d3.c7.b0.a1.top.list.ru^$all
 ||d3.c8.b4.a0.top.mail.ru^$all
 ||d3tracking.rbc.com^$all
@@ -431141,6 +431180,7 @@
 ||d4.ca.bd.a0.top.mail.ru^$all
 ||d5.c7.b7.a1.top.mail.ru^$all
 ||d5.cc.b2.a2.top.mail.ru^$all
+||d5.cc.bf.a0.top.list.ru^$all
 ||d5.cd.be.a1.top.mail.ru^$all
 ||d6.cb.b2.a2.top.mail.ru^$all
 ||d712.theinformation.com^$all
@@ -431183,6 +431223,7 @@
 ||data.cs.officedepot.com^$all
 ||data.decathlon.es^$all
 ||data.diagnostics.onstar.com^$all
+||data.digital.costco.ca^$all
 ||data.digital.costco.com^$all
 ||data.dow.com^$all
 ||data.e.adobe.com^$all
@@ -431232,7 +431273,6 @@
 ||data.mktg.subway.com^$all
 ||data.mktg.universalorlando.com^$all
 ||data.mktx.walgreens.com^$all
-||data.mmail.northeast.aaa.com^$all
 ||data.m.philadelphiaeagles.com^$all
 ||data.m.shop.nhl.com^$all
 ||data.m.starbucks.com^$all
@@ -431312,6 +431352,7 @@
 ||demaecan-evt.mcm-api.moloco.com^$all
 ||demand.fossa.com^$all
 ||dem.desiderimagazine.it^$all
+||dem.eulerian.com^$all
 ||dem.eulerian.eu^$all
 ||dem.eulerian.fr^$all
 ||demo.himaxwell.com^$all
@@ -431387,6 +431428,7 @@
 ||df.c5.b7.a0.top.list.ru^$all
 ||df.c6.b1.a0.top.list.ru^$all
 ||df.c9.b9.a1.top.mail.ru^$all
+||df.ca.b4.a0.top.list.ru^$all
 ||df.cb.b7.a1.top.mail.ru^$all
 ||dfme.kleinanzeigen.de^$all
 ||df.thumbtack.com^$all
@@ -431398,6 +431440,8 @@
 ||dialogue.mazda.eu^$all
 ||dicontent.ckapis.com^$all
 ||dicsr.jadedldn.com^$all
+||did.access.service.gov.uk^$all
+||did.tax.service.gov.uk^$all
 ||dieessenz01.wt-eu02.net^$all
 ||dieti-natura.es.eulerian.net^$all
 ||digistats.westjet.com^$all
@@ -431429,6 +431473,7 @@
 ||discover.immofinanz.com^$all
 ||discover.intouchhealth.com^$all
 ||discover.jll.com^$all
+||discover.onedayonly.co.za^$all
 ||discover.selinc.com^$all
 ||discover.servicios.com.ec^$all
 ||dis.da1.us.criteo.com^$all
@@ -431436,6 +431481,7 @@
 ||dis.jp2.as.criteo.com^$all
 ||disneycorporate.demdex.net^$all
 ||disneyvacations.com.102.112.2o7.net^$all
+||dis.nl3.eu.criteo.com^$all
 ||dispatch.com.102.112.2o7.net^$all
 ||dispatch.gridstatus.io^$all
 ||dis.sg1.as.criteo.com^$all
@@ -431444,8 +431490,9 @@
 ||divcom.demdex.net^$all
 ||divcom.tt.omtrdc.net^$all
 ||diypxh.tillys.com^$all
-||dko.vente-unique.nl^$all
+||dkclxi.sitkagear.com^$all
 ||dkpmi.purdyandfigg.com^$all
+||dkzmu.scentiment.com^$all
 ||dl-adx.op-mobile.opera.com^$all
 ||dlc9.destinia.ae^$all
 ||dld0a7bdnsnh2eqrj4q756877.litix.io^$all
@@ -431454,7 +431501,6 @@
 ||dl.zola.com^$all
 ||dmc2.sheetz.com^$all
 ||d.mlcdn.com.br^$all
-||dmvbpz.swimoutlet.com^$all
 ||dm.yamaha-motor.co.jp^$all
 ||dnacdn.net^$all
 ||dnbbankasa.tt.omtrdc.net^$all
@@ -431494,6 +431540,7 @@
 ||dsifi.toms.com^$all
 ||dsnfo.pokemoncenter.com^$all
 ||dsp.adnico.jp^$all
+||dsp.ads.umeng.com.gds.alibabadns.com^$all
 ||dspil.jcp.com^$all
 ||dsp.isboost.co.jp^$all
 ||dsp.mediad2.jp^$all
@@ -431514,6 +431561,7 @@
 ||e0vemjple0l1luii7h5vlu5no.litix.io^$all
 ||e12872de91aaca7a39095801bdf5f168d87912fa.ipv4.cws.conviva.com^$all
 ||e12872de91aaca7a39095801bdf5f168d87912fa.ipv6.cws.conviva.com^$all
+||e1dfbea8a6c51508eeb2de87711b83e6b44d10e7.cws.conviva.com^$all
 ||e2.hazeldenbettyford.org^$all
 ||e.3gl.net^$all
 ||e3rd01.eulerian.net^$all
@@ -431550,8 +431598,8 @@
 ||eadsq01.wt-eu02.net^$all
 ||ea.easyparapharmacie.com^$all
 ||ea.ecotour.com^$all
+||ea.etam.de^$all
 ||ea.fleurancenature.com^$all
-||ea.fleurancenature.fr^$all
 ||eagle.actonservice.com^$all
 ||ea.greenweez.com^$all
 ||ea.greenweez.co.uk^$all
@@ -431560,8 +431608,6 @@
 ||ea.hofmann.es^$all
 ||ea.hofmann.pt^$all
 ||ea.igraal.com^$all
-||ea.kauf-unique.at^$all
-||ea.kauf-unique.de^$all
 ||ea.kidiliz.com^$all
 ||ea.lacoste.com^$all
 ||ea.lafrancedunordausud.fr^$all
@@ -431624,16 +431670,19 @@
 ||ea.voyage-prive.it^$all
 ||ea.voyagesleclerc.com^$all
 ||ea.warnerbros.fr^$all
-||eb0741.rufio.hls.live-video.net^$all
+||ea.wonderbox.fr^$all
 ||eb.informabi.com^$all
 ||e.budsgunshop.com^$all
 ||ecards01.webtrekk.net^$all
+||e.cashback-now.com^$all
 ||ecc4091c0db0f4da8da2ec50fac7234c230207ef.cws.conviva.com^$all
+||ecctjf.leroymerlin.com.br^$all
 ||ecdn01.eulerian.net^$all
 ||ecdn02.eulerian.net^$all
 ||ecdn03.eulerian.net^$all
 ||ecdn04.eulerian.net^$all
 ||ecdn05.eulerian.net^$all
+||ecdn06.eulerian.net^$all
 ||ecdn07.eulerian.net^$all
 ||ecdn08.eulerian.net^$all
 ||ecdn09.eulerian.net^$all
@@ -431675,7 +431724,6 @@
 ||ed.emp.de^$all
 ||edf6ca3d6687cee29bf772b8b132bd1d7fbf5cb7.cws.conviva.com^$all
 ||edf6ca3d6687cee29bf772b8b132bd1d7fbf5cb7.ipv4.cws.conviva.com^$all
-||edg9mrlu47otte0fc2663147o.litix.io^$all
 ||edge.adobedc.net^$all
 ||edge.bell.ca^$all
 ||edgedc.falabella.com^$all
@@ -431697,10 +431745,10 @@
 ||eehsd.cyclegear.com^$all
 ||e.evergage.com^$all
 ||eewdrt.fashiontofigure.com^$all
+||efcad85fded269f462c434c4c5f84654a17d4a77.ipv4.cws.conviva.com^$all
 ||efcad85fded269f462c434c4c5f84654a17d4a77.ipv6.cws.conviva.com^$all
 ||efda081d837fcf9f2df3123fdf8cf9eb202e0b3f.cws.conviva.com^$all
 ||ef.futuroscope.com^$all
-||ef.futuroscope.mobi^$all
 ||e.freshstartinfo.org^$all
 ||egen.demdex.net^$all
 ||egia.actonservice.com^$all
@@ -431729,7 +431777,6 @@
 ||ejbbcf.finishline.com^$all
 ||ejrq.pimkie.fr^$all
 ||ek8.voyage-prive.com^$all
-||ekontor01.webtrekk.net^$all
 ||ekosjs.outdoorvoices.com^$all
 ||elcaminohospital.hrm.healthgrades.com^$all
 ||eloqua.incite-group.com^$all
@@ -431742,6 +431789,7 @@
 ||elqapp.spectrum.com^$all
 ||elq.blackrock.com^$all
 ||elq.irobot.com^$all
+||elq.keysight.com^$all
 ||elqtracking.capella.edu^$all
 ||elqtracking.hitachienergy.com^$all
 ||elqtrack.kubotausa.com^$all
@@ -431807,16 +431855,15 @@
 ||email.in.pampers.com^$all
 ||email.jentezenfranklin.org^$all
 ||email.jucm.com^$all
-||email.kennebunksavings.com^$all
 ||email.knowledgevision.com^$all
 ||e.mail.levi.com^$all
 ||email.link.flipgive.com^$all
+||email-link.mg.surkus.com^$all
 ||email.man.com^$all
 ||email.marylandlivecasino.com^$all
 ||email.member.theknot.com^$all
 ||email.musicbed.com^$all
 ||email.napster.com^$all
-||email.netlify.com^$all
 ||email.nl.pampers.com^$all
 ||email.noredink.com^$all
 ||email.olay.co.uk^$all
@@ -431845,6 +431892,7 @@
 ||email.polynesia.com^$all
 ||email.procterandgamble.com^$all
 ||email.procterandgamble.ru^$all
+||email.purechat.com^$all
 ||email.purplecarrot.com^$all
 ||email.rhapsody.com^$all
 ||emails.7-eleven.com^$all
@@ -431858,7 +431906,6 @@
 ||emailsendr.net^$all
 ||emails.hisco.com^$all
 ||email.sk2.com.sg^$all
-||email.sk-ii.jp^$all
 ||emails.labc.co.uk^$all
 ||emails.luxurylink.com^$all
 ||emails-na.guardian.com^$all
@@ -431869,7 +431916,6 @@
 ||emails.toledoblade.com^$all
 ||emails.traderiskguaranty.com^$all
 ||email.strava.com^$all
-||emails.ueg.eu^$all
 ||email.supersavvyme.com^$all
 ||email.support.propertypartner.co^$all
 ||emails.xcmsolutions.com^$all
@@ -431890,6 +431936,7 @@
 ||e.marketing.dpd.co.uk^$all
 ||em.baur.de^$all
 ||embedded.pardot.force.com^$all
+||embedded-preview.pardot.force.com^$all
 ||emd.demdex.net^$all
 ||emea-esp.wacom.com^$all
 ||emerils.com.102.122.2o7.net^$all
@@ -431924,7 +431971,6 @@
 ||engage.gsehd.gwu.edu^$all
 ||engage.halliburton.com^$all
 ||engage.huronconsultinggroup.com^$all
-||engage.invadosolutions.com^$all
 ||engage.mcphs.edu^$all
 ||engagemetrics.cisco.com^$all
 ||engage.nigp.org^$all
@@ -431932,6 +431978,7 @@
 ||engage.one-line.com^$all
 ||engage.pressdemocrat.com^$all
 ||engage.reviewjournal.com^$all
+||engage.shb.com^$all
 ||engage.shl.com^$all
 ||engage.swaindestinations.com^$all
 ||engagetax.wolterskluwer.com^$all
@@ -431951,14 +431998,15 @@
 ||enterprise.grab.com^$all
 ||enterprise.medbridgeed.com^$all
 ||enterprise.sparklight.com^$all
-||enterprise.t-mobile.com^$all
 ||eodda.womanwithin.com^$all
 ||eokzre.jd-sports.com.au^$all
 ||eolcdn.com^$all
 ||eomke.lodgecastiron.com^$all
 ||ep2x3kiawg-default-us.rum.aliyuncs.com^$all
 ||e.payjoy.com^$all
+||epetworld01.webtrekk.net^$all
 ||e.preipobuzz.com^$all
+||eps.uprova.com^$all
 ||ept7bbandcr6bgfudulqlgpo1.litix.io^$all
 ||eqcpn.semcostura.com^$all
 ||eqrqq.brilliance.com^$all
@@ -431976,10 +432024,12 @@
 ||erepublic.actonservice.com^$all
 ||erk.www.wp.pl^$all
 ||erp.qwic.nl^$all
+||er.prod.verticalresponse.com^$all
 ||errlog.umeng.com^$all
 ||errlog.umeng.com.gds.alibabadns.com^$all
 ||errnewlog.umeng.com^$all
 ||errnewlog.umeng.com.gds.alibabadns.com^$all
+||errors.nmrodam.com^$all
 ||errors.vtwenty.com^$all
 ||ert5.rmcsport.tv^$all
 ||er.tui.fr^$all
@@ -431991,6 +432041,7 @@
 ||e.shapes.inc^$all
 ||esifi.acmetools.com^$all
 ||esixt.demdex.net^$all
+||eskis.frame-store.com^$all
 ||es.maxlead.com^$all
 ||espares01.wt-eu02.net^$all
 ||esp.pgregistro.com^$all
@@ -431999,6 +432050,7 @@
 ||espritshop-it.wt-eu02.net^$all
 ||espritshop-pl01.wt-eu02.net^$all
 ||est-mta.b2b-mail.net^$all
+||estore.biscoind.com^$all
 ||e.synchronybank.com^$all
 ||et11.eulerian.net^$all
 ||et12.eulerian.net^$all
@@ -432050,8 +432102,10 @@
 ||et53.eulerian.net^$all
 ||et54.eulerian.net^$all
 ||et55.eulerian.net^$all
+||et56.eulerian.net^$all
 ||et57.eulerian.net^$all
 ||et5.etr.im^$all
+||et5.eulerian.com^$all
 ||et5.eulerian.eu^$all
 ||et5.eulerian.fr^$all
 ||et61.eulerian.net^$all
@@ -432068,6 +432122,7 @@
 ||et73.eulerian.net^$all
 ||et74.eulerian.net^$all
 ||et7.etr.im^$all
+||et7.eulerian.com^$all
 ||et7.eulerian.eu^$all
 ||et7.eulerian.fr^$all
 ||et81.eulerian.net^$all
@@ -432078,10 +432133,10 @@
 ||et8.etr.im^$all
 ||et8.eulerian.com^$all
 ||et8.eulerian.fr^$all
-||et91.eulerian.net^$all
 ||et92.eulerian.net^$all
 ||et93.eulerian.net^$all
 ||et94.eulerian.net^$all
+||et95.eulerian.net^$all
 ||et9.etr.im^$all
 ||eta1.eulerian.net^$all
 ||eta2.eulerian.net^$all
@@ -432117,6 +432172,7 @@
 ||e.tradestocks.com^$all
 ||et.sncf.com^$all
 ||et.sparklight.com^$all
+||ets.tt.omtrdc.net^$all
 ||etv.33across.com^$all
 ||eu-conv-pix.adstk.io^$all
 ||eu-data.kameleoon.eu^$all
@@ -432129,18 +432185,20 @@
 ||eu-imp-pix.adstk.io^$all
 ||eu.ipf.de^$all
 ||eu-js.adstk.io^$all
-||eule1.pmu.fr^$all
 ||eulerian.belambra.fr^$all
 ||eulerian.canal-plus.com^$all
 ||euleriancdn.net^$all
+||eulerian.darty.com^$all
 ||eulerian.digitalrefresh.fr^$all
 ||eulerian.homebox-suisse.ch^$all
+||eulerian.love2recycle.fr^$all
 ||eulerian.maison-facile.com^$all
 ||eulerian.malakoffmederic.com^$all
 ||eulerian.mathon.fr^$all
 ||eulerian.monoprix.fr^$all
 ||eulerian.org^$all
 ||eulerian.oxybul.com^$all
+||eulerian.sarenza.com^$all
 ||eulerian.structube.com^$all
 ||eulerian.tgv-europe.com^$all
 ||eulerian.tgv-europe.nl^$all
@@ -432149,16 +432207,16 @@
 ||euler.pmu.fr^$all
 ||eultech.fnac.com^$all
 ||eu-prog-pix.adstk.io^$all
-||eurogamer-de.eurogamer.de^$all
 ||eurogamer-pt.eurogamer.pt^$all
 ||eurogamer-uk.eurogamer.net^$all
+||eurosoft01.wt-eu02.net^$all
 ||eurowingsaviationgmb.tt.omtrdc.net^$all
-||eu.s.50union.com^$all
 ||eu-sls-ls.locknewslab.com^$all
 ||eu-ssp-pix.adstk.io^$all
 ||euw1.s2s.t13.io^$all
 ||evdni.littlesleepies.com^$all
 ||eveningtimes-gb.eveningtimes.co.uk^$all
+||event.evtm.53.com^$all
 ||eventlog.beacon.qq.com^$all
 ||eventlogger.soundcloud.com^$all
 ||events.constellation.com^$all
@@ -432202,13 +432260,12 @@
 ||exponea-api.alshaya.com^$all
 ||exponea-api.dnb.com^$all
 ||exponea-api.michiganlottery.com^$all
-||exponea.riverisland.com^$all
+||exponea-cdn.dnb.com^$all
 ||expresspros.demdex.net^$all
 ||expresspros.tt.omtrdc.net^$all
 ||express.vgwort-de.2cnt.net^$all
 ||exp.sofology.co.uk^$all
 ||eycom.demdex.net^$all
-||eyefinity.actonsoftware.com^$all
 ||ezffj.fromrebel.com^$all
 ||ezvjys.belezanaweb.com.br^$all
 ||ezzdk.lectricebikes.com^$all
@@ -432217,7 +432274,9 @@
 ||f1.mailperf.com^$all
 ||f1.mailperformance.com^$all
 ||f361.wvtm13.com^$all
+||f362.nola.com^$all
 ||f404d701dd34d50a0e30fca0e4f599a807516005.cws.conviva.com^$all
+||f5fndhkdg9qr4ro9d6b717nqf.litix.io^$all
 ||f61f07.rufio.hls.live-video.net^$all
 ||f703.twincities.com^$all
 ||f77546fea4a92941810e896eff51f9c8337584db.cws.conviva.com^$all
@@ -432227,10 +432286,10 @@
 ||faas.2dehands.be^$all
 ||faas.marktplaats.nl^$all
 ||fabfurnish01.webtrekk.net^$all
-||fae0b822d4269abc3b6d5972a647f851a9ba6169.cws.conviva.com^$all
 ||fahmta.metoffice.gov.uk^$all
 ||fahmta.theaa.com^$all
 ||fashionation01.webtrekk.net^$all
+||fashionid01.webtrekk.net^$all
 ||faz-de.faz.net^$all
 ||fazphz.theiconic.com.au^$all
 ||faz.vgwort-de.2cnt.net^$all
@@ -432259,9 +432318,7 @@
 ||fda447e9ebc2e42ee456a10f8aba4f81b6ff14e5.cws.conviva.com^$all
 ||fda447e9ebc2e42ee456a10f8aba4f81b6ff14e5.ipv4.cws.conviva.com^$all
 ||fda447e9ebc2e42ee456a10f8aba4f81b6ff14e5.ipv6.cws.conviva.com^$all
-||fdc84e.rufio.hls.live-video.net^$all
 ||fdj01.eulerian.net^$all
-||fdj02.eulerian.net^$all
 ||fdj03.eulerian.net^$all
 ||fdj04.eulerian.net^$all
 ||fdj05.eulerian.net^$all
@@ -432285,11 +432342,9 @@
 ||ffr.actonservice.com^$all
 ||ffrmwn.musinsa.com^$all
 ||ffsfp.crocs.co.uk^$all
-||ffuodj.lanebryant.com^$all
 ||fg8vvsvnieiv3ej16jby.litix.io^$all
 ||fglrgt.ruggable.com^$all
 ||fgvdd.nectarsleep.com^$all
-||fh.officedepot.com^$all
 ||fhvmf.apmex.com^$all
 ||fifa.hb-api.omtrdc.net^$all
 ||fiicj.provenwinners.com^$all
@@ -432300,7 +432355,6 @@
 ||findsdmitalia01.wt-eu02.net^$all
 ||find.studenthousing.org^$all
 ||finedit01.wt-eu02.net^$all
-||firstnationalbankofo.tt.omtrdc.net^$all
 ||fitnessfirst01.wt-eu02.net^$all
 ||fizopp.duluthtrading.com^$all
 ||fkdaik.lightinthebox.com^$all
@@ -432347,10 +432401,10 @@
 ||forms.juniper.net^$all
 ||forms.lkpkg.com^$all
 ||forms.progress.com^$all
+||forms.share.works^$all
 ||forms.web.roberthalf.com^$all
 ||forpci30.actonsoftware.com^$all
 ||forpci4.actonsoftware.com^$all
-||forpci70.actonsoftware.com^$all
 ||forpci74.actonsoftware.com^$all
 ||forpcid10.actonsoftware.com^$all
 ||forpcid18.actonsoftware.com^$all
@@ -432359,7 +432413,6 @@
 ||forpcid4.actonsoftware.com^$all
 ||fortisbank01.webtrekk.net^$all
 ||fotoservicefr01.wt-eu02.net^$all
-||foxnews.hb-api.omtrdc.net^$all
 ||fp031sksfsbr271dg7penms3v.litix.io^$all
 ||fp.careem.com^$all
 ||fpc.cebglobal.com^$all
@@ -432369,6 +432422,7 @@
 ||fpcn.bpsgameserver.com^$all
 ||fpc.pelican.com^$all
 ||fpcsbulls.nba.com^$all
+||fpc.spurs.com^$all
 ||fp.dior.com^$all
 ||fp.disney.go.com^$all
 ||fp-int.fraudmetrix.cn^$all
@@ -432396,6 +432450,8 @@
 ||friend.ebags.com^$all
 ||frn01.eulerian.net^$all
 ||frn02.eulerian.net^$all
+||frn03.eulerian.net^$all
+||frn04.eulerian.net^$all
 ||frn.eulerian.com^$all
 ||frn.eulerian.eu^$all
 ||frn.eulerian.fr^$all
@@ -432412,10 +432468,10 @@
 ||f.socialcatfish.com^$all
 ||fs.pushsquare.com^$all
 ||fsrecovered.word.tips^$all
-||fsresidential.actonservice.com^$all
 ||fss.tt.omtrdc.net^$all
 ||fsta.leboncoin.info^$all
 ||fs.tapology.com^$all
+||fst.pokkt.com^$all
 ||fsz1.francoisesaget.com^$all
 ||fszvo.kidsfootlocker.com^$all
 ||ftd.quodxx.com.br^$all
@@ -432441,7 +432497,9 @@
 ||fvmpm.fromrebel.com^$all
 ||fvw01.webtrekk.net^$all
 ||fvzva.frankandeileen.com^$all
+||fxa0.ekosport.fr^$all
 ||fxj6.aireuropa.com^$all
+||fxyvcz.thecompanystore.com^$all
 ||fzb5.laboratoire-giphar.fr^$all
 ||fzexkf.drogaraia.com.br^$all
 ||fzgsu.trueclassictees.com^$all
@@ -432467,7 +432525,6 @@
 ||gbc0.fr3.eu.criteo.com^$all
 ||gbc0.jp2.as.criteo.com^$all
 ||gbc0.nl3.eu.criteo.com^$all
-||gbc0.sg1.as.criteo.com^$all
 ||gbc0.us5.us.criteo.com^$all
 ||gbc1.da1.us.criteo.com^$all
 ||gbc1.fr3.eu.criteo.com^$all
@@ -432571,7 +432628,6 @@
 ||gj.applog.uc.cn^$all
 ||gjapplog.uc.cn^$all
 ||gjkzt.coldwatercreek.com^$all
-||gjr5.yoigo.com^$all
 ||gjrrr.hotelcollection.com^$all
 ||gjtrack.uc.cn^$all
 ||gkfdkf.jdsports.co.uk^$all
@@ -432615,7 +432671,6 @@
 ||go.3blmedia.com^$all
 ||go.98point6.com^$all
 ||go.aacrao.org^$all
-||go.aamlive.com^$all
 ||go.ablinc.com^$all
 ||go.acadiainsurance.com^$all
 ||go.accountingseed.com^$all
@@ -432689,6 +432744,7 @@
 ||go.bakerco.com^$all
 ||go.ballotpedia.org^$all
 ||go.bankdirector.com^$all
+||go.banktel.com^$all
 ||go.baseballamerica.com^$all
 ||go.bdcexperts.com^$all
 ||go.becn.com^$all
@@ -432698,10 +432754,8 @@
 ||go.bh.com^$all
 ||go.bicyclecoalition.org^$all
 ||go.bidsync.com^$all
-||go.bigspeak.com^$all
 ||go.bigteams.com^$all
 ||go.bil-jac.com^$all
-||go.biolegend.com^$all
 ||go.biotek.com^$all
 ||go.birthrightisrael.foundation^$all
 ||go.bistromd.com^$all
@@ -432733,7 +432787,6 @@
 ||go.campus.edu^$all
 ||go.capgeminigroup.com^$all
 ||go.capital.org^$all
-||go.capitolservices.com^$all
 ||go.captivate.com^$all
 ||go.capture2.com^$all
 ||go.careangel.com^$all
@@ -432761,7 +432814,6 @@
 ||go.chrobinson.com^$all
 ||go.ciab.com^$all
 ||go.cibse.org^$all
-||go.cingroup.com^$all
 ||go.citysprint.co.uk^$all
 ||go.cj.com^$all
 ||go.clarifyhealth.com^$all
@@ -432792,6 +432844,7 @@
 ||go.correspondent.amerihome.com^$all
 ||go.covetrus.com^$all
 ||gocpr.heart.org^$all
+||go.crabapple.com^$all
 ||go.crestroninfo.com^$all
 ||go.crownjewelinsurance.com^$all
 ||go.csdisco.com^$all
@@ -432838,7 +432891,6 @@
 ||go.elementfleet.com^$all
 ||go.ellisontechnologies.com^$all
 ||go.elsevier.com^$all
-||goemail.electrorent.com^$all
 ||go.email.lpi.ca^$all
 ||goemail.microlease.com^$all
 ||go.emconit.com^$all
@@ -432879,7 +432931,6 @@
 ||go.filmless.com^$all
 ||go.finicity.com^$all
 ||go.finlife.com^$all
-||go.fintech.com^$all
 ||go.fintech.net^$all
 ||go.firstbook.org^$all
 ||go.firstclose.com^$all
@@ -432926,6 +432977,7 @@
 ||go.goguardian-community.com^$all
 ||go.golfnowbusiness.com^$all
 ||go.gracenote.com^$all
+||go.gradle.com^$all
 ||go.gradwell.com^$all
 ||go.grammarly.com^$all
 ||go.graniteshares.com^$all
@@ -432970,6 +433022,7 @@
 ||go.iclif.org^$all
 ||go.iconaircraft.com^$all
 ||go.icontainers.com^$all
+||go.ideagen.com^$all
 ||go.idealistconsulting.com^$all
 ||go.ieltsusa.org^$all
 ||go.iiba.org^$all
@@ -432979,10 +433032,10 @@
 ||go.imageskincare.com^$all
 ||go.imd.org^$all
 ||go.imodules.com^$all
-||go.impinj.com^$all
 ||go.imsinfo.com^$all
 ||go.indeavor.com^$all
 ||go.indexengines.com^$all
+||go.ind.media^$all
 ||go.info.doordash.com^$all
 ||go.infor.com^$all
 ||go.infotech.com^$all
@@ -433016,12 +433069,10 @@
 ||go.jaarbeurs.nl^$all
 ||go.jabil.com^$all
 ||go.jabmo.com^$all
-||go.jaggaer.com^$all
 ||go.jeolusa.com^$all
 ||go.jlg.com^$all
 ||go.jobsforveterans.com^$all
 ||go.johnmaxwellteam.com^$all
-||go.joinaccountingplus.com^$all
 ||go.joinlpl.com^$all
 ||go.jointhebibleproject.com^$all
 ||go.jougennotsuki.com^$all
@@ -433052,6 +433103,7 @@
 ||go.leapevent.tech^$all
 ||go.learnplatform.com^$all
 ||go.legacybuildingsolutions.com^$all
+||go.legrand.us^$all
 ||go.lennox.com^$all
 ||go.lexitaslegal.com^$all
 ||go.lexology.com^$all
@@ -433115,7 +433167,6 @@
 ||go.mktgcampaigns.com^$all
 ||go.mlexmarketinsight.com^$all
 ||go.mmaglobal.com^$all
-||go.mobileframe.com^$all
 ||go.mobilemini.com^$all
 ||go.mobilityworks.com^$all
 ||go.mohawkgroup.com^$all
@@ -433134,7 +433185,6 @@
 ||go.nacacnet.org^$all
 ||go-na-news.sika.com^$all
 ||go.ncourt.com^$all
-||go.neb.com^$all
 ||go.neehrperfect.com^$all
 ||go.netgaincloud.com^$all
 ||go.networkmediapartners.com^$all
@@ -433187,6 +433237,7 @@
 ||go.pbagencyfinance.com^$all
 ||go.pcgcompanies.com^$all
 ||go.pcna.com^$all
+||go.pefservices.com^$all
 ||go.pegasusinvestments.com^$all
 ||go.pennwell.com^$all
 ||go.peopleready.com^$all
@@ -433241,6 +433292,7 @@
 ||go.rethinkfirst.com^$all
 ||go.rev.ideas.com^$all
 ||go.rhumbix.com^$all
+||go.rightpoint.com^$all
 ||go.riosalado.edu^$all
 ||go.rme360.com^$all
 ||go.rockit.com^$all
@@ -433262,7 +433314,6 @@
 ||go.sdworx.com^$all
 ||go.seakits.com^$all
 ||go.sebco.com^$all
-||go.seeclickfix.com^$all
 ||go.seesaw.com^$all
 ||go.sejuku.net^$all
 ||go.sepapower.org^$all
@@ -433294,7 +433345,6 @@
 ||go.solar.eu^$all
 ||go.som.yale.edu^$all
 ||go.southwire.com^$all
-||go.spargoinc.com^$all
 ||go.sparkcognition.com^$all
 ||go.specialtyfood.com^$all
 ||go.spellingcity.com^$all
@@ -433305,7 +433355,6 @@
 ||go.stabiplan.com^$all
 ||go.staffmanagement.com^$all
 ||go.starrez.com^$all
-||go.steadyinvestor.com^$all
 ||go.stefanini.com^$all
 ||go.sterlingrisk.com^$all
 ||go.stormtrap.com^$all
@@ -433360,7 +433409,6 @@
 ||go.theworknumber.com^$all
 ||go.thingtech.com^$all
 ||go.thirdspacelearning.com^$all
-||go.thruinc.com^$all
 ||go.tier1inc.com^$all
 ||go.tippie.uiowa.edu^$all
 ||go.tmp.com^$all
@@ -433376,7 +433424,6 @@
 ||goto.sportradar.com^$all
 ||go.touchnet.com^$all
 ||goto.zaful.com^$all
-||go.tracecommunication.com^$all
 ||go.tracerplus.com^$all
 ||go.tracks.run^$all
 ||go.tractmanager.com^$all
@@ -433422,7 +433469,6 @@
 ||go.vevox.com^$all
 ||go.vfc.com^$all
 ||go.view.com^$all
-||go.vion.com^$all
 ||go.visibleequity.com^$all
 ||go.vitalimages.com^$all
 ||go.vivaldifunds.com^$all
@@ -433470,10 +433516,8 @@
 ||gqv7.turismodeislascanarias.com^$all
 ||gracoinc.tt.omtrdc.net^$all
 ||grade-a-249.wt-eu02.net^$all
-||grade-a-254.wt-eu02.net^$all
 ||greatdentalplans.demdex.net^$all
 ||greatrentals.com.102.122.2o7.net^$all
-||greencharge.actonservice.com^$all
 ||greenweez.eulerian.net^$all
 ||greetz01.wt-eu02.net^$all
 ||grid-bidder.criteo.com^$all
@@ -433494,7 +433538,6 @@
 ||growth.nwea.org^$all
 ||gruner-italia01.wt-eu02.net^$all
 ||g.s.360.cn^$all
-||gs.fr.eu.euleriancdn.net^$all
 ||gslb-nike.demdex.net^$all
 ||gt95otsj0jud3r8lsgrtvfti5.litix.io^$all
 ||gteut.bareperformancenutrition.com^$all
@@ -433539,7 +433582,6 @@
 ||h5cs0jtieua6e6rol7ep5ohlt.litix.io^$all
 ||h689.nydailynews.com^$all
 ||h79zpnk.impervadns.net^$all
-||haa3j9plpi-default-cn.rum.aliyuncs.com^$all
 ||habitat-de.eulerian.net^$all
 ||habitat.eulerian.net^$all
 ||hallmarkcom.tt.omtrdc.net^$all
@@ -433563,6 +433605,7 @@
 ||hcmw.templodelmasaje.com^$all
 ||h.costco.com^$all
 ||hcsc.tt.omtrdc.net^$all
+||hd.gbc.criteo.com^$all
 ||hdjoi.omniluxled.com^$all
 ||h.dnsdelegation.io^$all
 ||hdp-client-logger-log.cn-shanghai.log.aliyuncs.com^$all
@@ -433576,9 +433619,7 @@
 ||hedgehogs.laravel.com^$all
 ||helenoftroy.demdex.net^$all
 ||hello.bpost.be^$all
-||hellofresh01.webtrekk.net^$all
 ||hellofreshde01.webtrekk.net^$all
-||hello.heroku.com^$all
 ||hello.nutter.com^$all
 ||hello.siteimprove.com^$all
 ||hello.theberkeley.com^$all
@@ -433593,7 +433634,6 @@
 ||hexal01.webtrekk.net^$all
 ||hfd.bridgetowermedia.com^$all
 ||hfmphs.loccitane.com^$all
-||hfwpz4bisq-default-cn.rum.aliyuncs.com^$all
 ||hi.bigducknyc.com^$all
 ||hi.helloworld.com^$all
 ||hilfiger01.webtrekk.net^$all
@@ -433603,6 +433643,7 @@
 ||histoiredor.eulerian.net^$all
 ||hitech.radar.imgsmail.ru^$all
 ||hitechtouch.radar.imgsmail.ru^$all
+||hjiuz.meundies.com^$all
 ||hjnzt.skechers.com^$all
 ||hjs8.luxeol.com^$all
 ||hk2d.tourismemauricie.com^$all
@@ -433627,7 +433668,6 @@
 ||horotouch.radar.imgsmail.ru^$all
 ||host11.traffic-builders.com^$all
 ||host11.vrgamehouse.nl^$all
-||host12.onmodus.com^$all
 ||hotelde01.webtrekk.net^$all
 ||hotelsbarriere.eulerian.net^$all
 ||howardhughes.demdex.net^$all
@@ -433639,6 +433679,7 @@
 ||hrz8.muchoviaje.com^$all
 ||hsbcfidi.demdex.net^$all
 ||hsbcin.demdex.net^$all
+||hscvk.tnuck.com^$all
 ||hsfaffiliatesllc.tt.omtrdc.net^$all
 ||hs.healthstream.com^$all
 ||h.shigtrack.com^$all
@@ -433673,6 +433714,7 @@
 ||ibminteractive.demdex.net^$all
 ||icbkd.theluxurycloset.com^$all
 ||ice1.gosportmontagne.com^$all
+||ichnaea.netflix.com^$all
 ||iciciprulife.tt.omtrdc.net^$all
 ||icicisecurities.tt.omtrdc.net^$all
 ||id.charge-auth.com^$all
@@ -433743,11 +433785,9 @@
 ||img3.budget.com^$all
 ||img9.target.com^$all
 ||img.avads.net^$all
-||img.bergfreunde.wt-eu02.net^$all
 ||img-foodspring01.wt-eu02.net^$all
 ||img.fortunejack.com^$all
 ||img-sparkasse-koelnbonn.wt-eu02.net^$all
-||in9gwarca6-default-us.rum.aliyuncs.com^$all
 ||inf.clickpay.com^$all
 ||infinitiheliosameric.tt.omtrdc.net^$all
 ||infinity-c15.mediasetinfinity.mediaset.it^$all
@@ -433823,6 +433863,7 @@
 ||info.lloydslistintelligence.com^$all
 ||info.msci.com^$all
 ||info.myameriflex.com^$all
+||info.onehub.com^$all
 ||info.paint-booths.com^$all
 ||info.pampers.co.il^$all
 ||info.procaresoftware.com^$all
@@ -433860,6 +433901,7 @@
 ||in-ftd-104.jp2.vip.prod.criteo.com^$all
 ||in-ftd-104.nl3.vip.prod.criteo.com^$all
 ||in-ftd-104.sg1.vip.prod.criteo.com^$all
+||in-ftd-104.us5.vip.prod.criteo.com^$all
 ||in-ftd-105.da1.vip.prod.criteo.com^$all
 ||in-ftd-105.fr3.vip.prod.criteo.com^$all
 ||in-ftd-105.jp2.vip.prod.criteo.com^$all
@@ -433932,7 +433974,6 @@
 ||in-ftd-282.da1.vip.prod.criteo.com^$all
 ||in-ftd-282.nl3.vip.prod.criteo.com^$all
 ||in-ftd-282.sg1.vip.prod.criteo.com^$all
-||in-ftd-282.us5.vip.prod.criteo.com^$all
 ||in-ftd-298.fr3.vip.prod.criteo.com^$all
 ||in-ftd-298.nl3.vip.prod.criteo.com^$all
 ||in-ftd-298.us5.vip.prod.criteo.com^$all
@@ -433954,7 +433995,6 @@
 ||in-ftd-336.nl3.vip.prod.criteo.com^$all
 ||in-ftd-336.sg1.vip.prod.criteo.com^$all
 ||in-ftd-355.nl3.vip.prod.criteo.com^$all
-||in-ftd-391.nl3.vip.prod.criteo.com^$all
 ||in-ftd-65.da1.vip.prod.criteo.com^$all
 ||in-ftd-65.fr3.vip.prod.criteo.com^$all
 ||in-ftd-65.jp2.vip.prod.criteo.com^$all
@@ -434026,6 +434066,7 @@
 ||ioms-weighted.bfmio.com^$all
 ||iop4.aireuropa.com^$all
 ||ios17.logs.netflix.com^$all
+||ios18.logs.netflix.com^$all
 ||ios26.logs.netflix.com^$all
 ||ios27.logs.netflix.com^$all
 ||iotmail.t-mobile.com^$all
@@ -434044,6 +434085,7 @@
 ||iqmetrics.zeit.de^$all
 ||iqrt.searchadvertising.it^$all
 ||iqvjv.dillards.com^$all
+||iqyioj.harryanddavid.com^$all
 ||ir8g4jv6crgir51psbohtljnq.litix.io^$all
 ||ireland.travel^$all
 ||ireport.com.102.122.2o7.net^$all
@@ -434085,11 +434127,10 @@
 ||jcaholdingtransporte.tt.omtrdc.net^$all
 ||jcmgd.skullcandy.com^$all
 ||jcmm.service-public.fr^$all
-||jcmm.service-public.gouv.fr^$all
 ||jdgtgb.kicker.de^$all
 ||jdgtgb.t-online.de^$all
+||j.dnsdelegation.io^$all
 ||jefferson.tt.omtrdc.net^$all
-||jeffrey.hayzlett.com^$all
 ||jelcp.igloocoolers.com^$all
 ||jfgn.robinsonpetshop.it^$all
 ||j.fieldy.ai^$all
@@ -434108,6 +434149,7 @@
 ||jknarp.kakaku.com^$all
 ||jmsgk.blenderseyewear.com^$all
 ||jmt8.hejkanarieoarna.com^$all
+||jnkqnf.cifraclub.com.br^$all
 ||j.nuancelabs.ai^$all
 ||joda.ilgazzettino.it^$all
 ||joda.ilmattino.it^$all
@@ -434121,7 +434163,6 @@
 ||join.netlify.com^$all
 ||join.zeffy.com^$all
 ||jpmcabp.com^$all
-||jpq0.ekosport.it^$all
 ||jp-tyo-as55569.anchors.atlas.ripe.net^$all
 ||jrqet.catholiccompany.com^$all
 ||jrucbb.guestreservations.com^$all
@@ -434161,12 +434202,14 @@
 ||kfvhn.oneractive.com^$all
 ||kfw-05.webtrekk.net^$all
 ||kfw-07.webtrekk.net^$all
+||kfw2n.mybillie.com^$all
 ||kik01.wt-eu02.net^$all
 ||kingstonsmith.actonservice.com^$all
 ||kiomi-com01.webtrekk.net^$all
 ||kippb.opticsplanet.com^$all
 ||kix-api.mythad.com^$all
 ||kjfkinderundjugendhilfe01.wt-eu02.net^$all
+||kjgza.smithoptics.com^$all
 ||kjzdr.shadyrays.com^$all
 ||kkltl.cb2.com^$all
 ||klh2.celio.es^$all
@@ -434175,6 +434218,7 @@
 ||knewmedia01.webtrekk.net^$all
 ||knfkd.revzilla.com^$all
 ||knigge.de^$all
+||knnfl.muddymats.com^$all
 ||knorzj.wearfigs.com^$all
 ||knymhv.ariat.com^$all
 ||kohlercoedge.kohler.com^$all
@@ -434188,14 +434232,15 @@
 ||krueger01.wt-eu02.net^$all
 ||ksb01.webtrekk.net^$all
 ||ksbk.janedeboy.com^$all
+||ksdas.tommyjohn.com^$all
 ||ksdib.tartecosmetics.com^$all
 ||k.secrets.ai^$all
 ||k.stepful.com^$all
 ||kswj.unionapps.info^$all
 ||ktnq.seidensticker.fr^$all
 ||kuifc.altrx.com^$all
+||k.village.ai^$all
 ||kvk2.ahojkanarskeostrovy.com^$all
-||kwaimd.mythad.com^$all
 ||kwo.eulerian.net^$all
 ||kwsjy9.oui.sncf^$all
 ||kwvbhj.jcpenney.com^$all
@@ -434212,7 +434257,6 @@
 ||landing.ni.com^$all
 ||lantern.fortinet.com^$all
 ||lascana01.webtrekk.net^$all
-||law.lexisnexis.com^$all
 ||lbca.la-becanerie.com^$all
 ||lbdqs.yankeecandle.com^$all
 ||lb.service01.email-allstate.com^$all
@@ -434225,6 +434269,7 @@
 ||lead.eyesportwear.com^$all
 ||learn.cisecurity.org^$all
 ||learn.classdojo.com^$all
+||lebara.tt.omtrdc.net^$all
 ||lefigaro.papi-public.eu-central-1.tagger.opecloud.com^$all
 ||lefit-frontend-data.cn-hangzhou.log.aliyuncs.com^$all
 ||l.emails.kmart.com.au^$all
@@ -434286,6 +434331,7 @@
 ||live.hera.cbssports.com^$all
 ||livingspaces.demdex.net^$all
 ||ljall.belk.com^$all
+||ljcns.casadiluce.ca^$all
 ||ljn9.iberojet.com^$all
 ||lk4v8v.customdomains.litix.io^$all
 ||lkhez.aveneusa.com^$all
@@ -434301,19 +434347,16 @@
 ||ln.tangluck.com^$all
 ||locationdevoiture01.wt-eu02.net^$all
 ||log2.cmpassport.com^$all
-||log2.sina.cn^$all
 ||log-532e636f.us.v2.we-stats.com^$all
 ||log-external-gateway.zoom.us^$all
 ||loggw.alipay.com^$all
 ||loggw.alipay.com.cn^$all
-||loggw-ex.alipay.com^$all
 ||loggw-exsdk.alipay.com^$all
 ||loggw-extiny.alipay.com^$all
 ||login.dognet.sk^$all
 ||log-mng-arc-endpoint-01-xhsu.uksouth-1.handler.control.monitor.azure.com^$all
 ||log.mvpplant.com^$all
 ||logs.ambitionbox.com^$all
-||logs.doselect.com^$all
 ||log.sina.cn^$all
 ||logs.naukrigulf.com^$all
 ||logs.netflix.com^$all
@@ -434334,6 +434377,7 @@
 ||lp.velir.com^$all
 ||lqrjhpre582auf377f2rh0rkt.litix.io^$all
 ||lraaa.necessaire.com^$all
+||lrrli.petsuppliesplus.com^$all
 ||lsrke.marcos.com^$all
 ||ltao-app.cn-shanghai.dualstack.log.aliyuncs.com^$all
 ||ltecrf.dhgate.com^$all
@@ -434341,6 +434385,7 @@
 ||ltm6.destinia.se^$all
 ||ltsveh.wetteronline.de^$all
 ||ltxup.sumup.com^$all
+||luchn.melin.com^$all
 ||lucky-wap-ams.op-mobile.opera.com^$all
 ||lufthansa01.webtrekk.net^$all
 ||lumbu.naturallife.com^$all
@@ -434366,6 +434411,7 @@
 ||ma.eulerian.net^$all
 ||maeva-com.eulerian.net^$all
 ||magkn.victoriassecret.com^$all
+||ma.hmhco.com^$all
 ||mail100.aosag.net^$all
 ||mail101.aosag.net^$all
 ||mail102.aosag.net^$all
@@ -434405,6 +434451,7 @@
 ||mail130.aosag.net^$all
 ||mail131.aosag.net^$all
 ||mail132.aosag.net^$all
+||mail133.aosag.net^$all
 ||mail134.aosag.net^$all
 ||mail135.aosag.net^$all
 ||mail136.aosag.net^$all
@@ -434431,7 +434478,6 @@
 ||mail153.aosag.net^$all
 ||mail154.aosag.net^$all
 ||mail155.aosag.net^$all
-||mail156.aosag.net^$all
 ||mail157.aosag.net^$all
 ||mail158.aosag.net^$all
 ||mail159.aosag.net^$all
@@ -434451,14 +434497,12 @@
 ||mail16.b2b-mail.net^$all
 ||mail170.aosag.net^$all
 ||mail171.aosag.net^$all
-||mail172.aosag.net^$all
 ||mail173.aosag.net^$all
 ||mail174.aosag.net^$all
 ||mail175.aosag.net^$all
 ||mail176.aosag.net^$all
 ||mail177.aosag.net^$all
 ||mail178.aosag.net^$all
-||mail179.aosag.net^$all
 ||mail17.aosag.net^$all
 ||mail17.b2b-mail.net^$all
 ||mail180.aosag.net^$all
@@ -434474,6 +434518,7 @@
 ||mail18.aosag.net^$all
 ||mail18.b2b-mail.net^$all
 ||mail190.aosag.net^$all
+||mail191.aosag.net^$all
 ||mail192.aosag.net^$all
 ||mail193.aosag.net^$all
 ||mail194.aosag.net^$all
@@ -434484,7 +434529,6 @@
 ||mail199.aosag.net^$all
 ||mail19.aosag.net^$all
 ||mail19.b2b-mail.net^$all
-||mail1.actsys-mail.com^$all
 ||mail1.amexopen.americanexpress.com^$all
 ||mail1.aosag.net^$all
 ||mail1.aospb.com^$all
@@ -434508,6 +434552,7 @@
 ||mail20.b2b-mail.net^$all
 ||mail210.aosag.net^$all
 ||mail211.aosag.net^$all
+||mail212.aosag.net^$all
 ||mail213.aosag.net^$all
 ||mail214.aosag.net^$all
 ||mail215.aosag.net^$all
@@ -434515,9 +434560,9 @@
 ||mail217.aosag.net^$all
 ||mail218.aosag.net^$all
 ||mail219.aosag.net^$all
+||mail21.aosag.net^$all
 ||mail21.b2b-mail.net^$all
 ||mail220.aosag.net^$all
-||mail221.aosag.net^$all
 ||mail222.aosag.net^$all
 ||mail223.aosag.net^$all
 ||mail224.aosag.net^$all
@@ -434526,7 +434571,6 @@
 ||mail227.aosag.net^$all
 ||mail228.aosag.net^$all
 ||mail229.aosag.net^$all
-||mail22.aosag.net^$all
 ||mail22.b2b-mail.net^$all
 ||mail230.aosag.net^$all
 ||mail231.aosag.net^$all
@@ -434585,7 +434629,6 @@
 ||mail2.vivus1.com^$all
 ||mail30.aosag.net^$all
 ||mail30.b2b-mail.net^$all
-||mail31.aosag.net^$all
 ||mail31.b2b-mail.net^$all
 ||mail32.aosag.net^$all
 ||mail32.b2b-mail.net^$all
@@ -434594,7 +434637,6 @@
 ||mail34.aosag.net^$all
 ||mail34.b2b-mail.net^$all
 ||mail35.aosag.net^$all
-||mail35.b2b-mail.net^$all
 ||mail36.aosag.net^$all
 ||mail36.b2b-mail.net^$all
 ||mail37.aosag.net^$all
@@ -434641,6 +434683,7 @@
 ||mail55.aosag.net^$all
 ||mail56.aosag.net^$all
 ||mail57.aosag.net^$all
+||mail58.aosag.net^$all
 ||mail59.aosag.net^$all
 ||mail5.aosag.net^$all
 ||mail5.b2b-mail.net^$all
@@ -434657,6 +434700,7 @@
 ||mail6.aosag.net^$all
 ||mail6.b2b-mail.net^$all
 ||mail70.aosag.net^$all
+||mail71.aosag.net^$all
 ||mail72.aosag.net^$all
 ||mail73.aosag.net^$all
 ||mail74.aosag.net^$all
@@ -434717,7 +434761,6 @@
 ||mail.dpemails.com^$all
 ||mail.econolitemail.com^$all
 ||mail.elconfidencialdigital.es^$all
-||mail.emails.luxurylink.com^$all
 ||mail.email-yeslifecyclemarketing.com^$all
 ||mail.eomega.com^$all
 ||mailer100.aosag.net^$all
@@ -434768,6 +434811,7 @@
 ||mailer138.aosag.net^$all
 ||mailer139.aosag.net^$all
 ||mailer13.aosag.net^$all
+||mailer13.conad.com^$all
 ||mailer13.simpleviewinc.com^$all
 ||mailer140.aosag.net^$all
 ||mailer141.aosag.net^$all
@@ -434780,6 +434824,7 @@
 ||mailer148.aosag.net^$all
 ||mailer149.aosag.net^$all
 ||mailer14.aosag.net^$all
+||mailer14.conad.com^$all
 ||mailer14.simpleviewinc.com^$all
 ||mailer150.aosag.net^$all
 ||mailer151.aosag.net^$all
@@ -434790,7 +434835,6 @@
 ||mailer156.aosag.net^$all
 ||mailer157.aosag.net^$all
 ||mailer158.aosag.net^$all
-||mailer159.aosag.net^$all
 ||mailer15.aosag.net^$all
 ||mailer15.conad.com^$all
 ||mailer15.simpleviewinc.com^$all
@@ -434832,7 +434876,6 @@
 ||mailer192.aosag.net^$all
 ||mailer193.aosag.net^$all
 ||mailer194.aosag.net^$all
-||mailer195.aosag.net^$all
 ||mailer196.aosag.net^$all
 ||mailer197.aosag.net^$all
 ||mailer198.aosag.net^$all
@@ -434856,7 +434899,6 @@
 ||mailer209.aosag.net^$all
 ||mailer20.aosag.net^$all
 ||mailer20.zoommeetingsclassaction.com^$all
-||mailer210.aosag.net^$all
 ||mailer211.aosag.net^$all
 ||mailer212.aosag.net^$all
 ||mailer213.aosag.net^$all
@@ -434921,9 +434963,7 @@
 ||mailer28.aosag.net^$all
 ||mailer28.zoommeetingsclassaction.com^$all
 ||mailer29.aosag.net^$all
-||mailer29.zoommeetingsclassaction.com^$all
 ||mailer2.aosag.net^$all
-||mailer2.conad.com^$all
 ||mailer2.gradientfg.com^$all
 ||mailer2.moodypublishersmail.com^$all
 ||mailer2.onlinevacationcenter.com^$all
@@ -434944,7 +434984,6 @@
 ||mailer36.aosag.net^$all
 ||mailer36.zoommeetingsclassaction.com^$all
 ||mailer37.aosag.net^$all
-||mailer37.zoommeetingsclassaction.com^$all
 ||mailer38.aosag.net^$all
 ||mailer38.zoommeetingsclassaction.com^$all
 ||mailer39.aosag.net^$all
@@ -434955,6 +434994,7 @@
 ||mailer3.simpleviewinc.com^$all
 ||mailer40.aosag.net^$all
 ||mailer40.zoommeetingsclassaction.com^$all
+||mailer41.aosag.net^$all
 ||mailer41.zoommeetingsclassaction.com^$all
 ||mailer42.aosag.net^$all
 ||mailer42.zoommeetingsclassaction.com^$all
@@ -435013,9 +435053,9 @@
 ||mailer6.conad.com^$all
 ||mailer6.simpleviewinc.com^$all
 ||mailer70.aosag.net^$all
+||mailer71.aosag.net^$all
 ||mailer72.aosag.net^$all
 ||mailer73.aosag.net^$all
-||mailer74.aosag.net^$all
 ||mailer75.aosag.net^$all
 ||mailer76.aosag.net^$all
 ||mailer77.aosag.net^$all
@@ -435031,7 +435071,6 @@
 ||mailer84.aosag.net^$all
 ||mailer85.aosag.net^$all
 ||mailer86.aosag.net^$all
-||mailer87.aosag.net^$all
 ||mailer88.aosag.net^$all
 ||mailer89.aosag.net^$all
 ||mailer8.aosag.net^$all
@@ -435150,7 +435189,6 @@
 ||mail.sk-ii.com^$all
 ||mail.spartansolutions-mail.com^$all
 ||mail.subscription-mag.com^$all
-||mail.thebestirs.net^$all
 ||mail.tide.com^$all
 ||mail-u.com.my^$all
 ||mail.uk.pg.com^$all
@@ -435173,13 +435211,13 @@
 ||marketing.acpromedia.com^$all
 ||marketing.acsunifab.com^$all
 ||marketing-ao.xcenda.com^$all
+||marketing-asia.siggraph.org^$all
 ||marketing.astm.org^$all
 ||marketing.availity.com^$all
 ||marketing.bayhealth.org^$all
 ||marketing.bcoworker.com^$all
 ||marketing.bioagilytix.com^$all
 ||marketing.brigadegroup.co.in^$all
-||marketing.buckeyecable.com^$all
 ||marketing.choosechicago.com^$all
 ||marketing.disc.co.jp^$all
 ||marketing.duckbrand.com^$all
@@ -435266,6 +435304,7 @@
 ||mestovsetin01.webtrekk.net^$all
 ||met2.hp.com^$all
 ||metrics1.citibankonline.com^$all
+||metrics.adelaidenow.com.au^$all
 ||metrics.aetn.com^$all
 ||metrics.ally.com^$all
 ||metrics.armstrongceilings.com^$all
@@ -435280,6 +435319,7 @@
 ||metrics.caixabank.es^$all
 ||metrics.cancer.gov^$all
 ||metrics.chipotle.com^$all
+||metrics.comcast.com^$all
 ||metrics.couriermail.com.au^$all
 ||metrics.creditacceptance.com^$all
 ||metrics.dailytelegraph.com.au^$all
@@ -435291,13 +435331,11 @@
 ||metrics.fortinet.com^$all
 ||metrics.foxnews.com^$all
 ||metrics.foxsports.com.au^$all
-||metrics.galicia.ar^$all
 ||metrics.giftcards.com^$all
 ||metrics.heraldsun.com.au^$all
 ||metrics.ing.es^$all
 ||metrics.key.com^$all
 ||metrics.kirklands.com^$all
-||metrics.labcorp.com^$all
 ||metrics.makemytrip.com^$all
 ||metrics.marriott.com^$all
 ||metrics.morganstanley.com^$all
@@ -435321,10 +435359,9 @@
 ||metrics.teamviewer.com^$all
 ||metrics.tedh.gg^$all
 ||metrics.teqblaze.com^$all
-||metrics.thecompanystore.com^$all
+||metrics.theaustralian.com.au^$all
 ||metrics.thelott.com^$all
 ||metrics.truffaut.com^$all
-||metrics.tsb.co.uk^$all
 ||metrics.tv2.dk^$all
 ||metrics-us.cc-cluster-2.io^$all
 ||metrics.usfoods.com^$all
@@ -435356,6 +435393,7 @@
 ||mimraigcua3e.customer.permutive.app^$all
 ||miropapremama-es.eulerian.net^$all
 ||misterspex01.wt-eu02.net^$all
+||mitchell1.actonsoftware.com^$all
 ||mit.db.com^$all
 ||miuilog.update.avlyun.com^$all
 ||mivlr.thewhitecompany.com^$all
@@ -435369,7 +435407,6 @@
 ||mkt.usz.ch^$all
 ||mkvoj.tommy.com^$all
 ||ml01.eulerian.net^$all
-||ml02.eulerian.net^$all
 ||ml03.eulerian.net^$all
 ||ml04.eulerian.net^$all
 ||ml05.eulerian.net^$all
@@ -435405,6 +435442,7 @@
 ||mobile-deeplink.clearme.com^$all
 ||mobile.emsecure.net^$all
 ||moebelde01.wt-eu02.net^$all
+||moigv.spartan.com^$all
 ||molex.demdex.net^$all
 ||molex.tt.omtrdc.net^$all
 ||moncornerdeco.eulerian.net^$all
@@ -435435,8 +435473,8 @@
 ||msufcu.actonservice.com^$all
 ||msz3.destinia.cn^$all
 ||mta61-100.muc.bh-mail.com^$all
+||mta61-101.muc.bh-mail.com^$all
 ||mta61-102.muc.bh-mail.com^$all
-||mta61-103.muc.bh-mail.com^$all
 ||mta61-104.muc.bh-mail.com^$all
 ||mta61-105.muc.bh-mail.com^$all
 ||mta61-106.muc.bh-mail.com^$all
@@ -435483,7 +435521,6 @@
 ||mta61-143.muc.bh-mail.com^$all
 ||mta61-144.muc.bh-mail.com^$all
 ||mta61-145.muc.bh-mail.com^$all
-||mta61-146.muc.bh-mail.com^$all
 ||mta61-147.muc.bh-mail.com^$all
 ||mta61-148.muc.bh-mail.com^$all
 ||mta61-149.muc.bh-mail.com^$all
@@ -435501,7 +435538,6 @@
 ||mta61-15.muc.bh-mail.com^$all
 ||mta61-160.muc.bh-mail.com^$all
 ||mta61-161.muc.bh-mail.com^$all
-||mta61-162.muc.bh-mail.com^$all
 ||mta61-163.muc.bh-mail.com^$all
 ||mta61-164.muc.bh-mail.com^$all
 ||mta61-165.muc.bh-mail.com^$all
@@ -435529,9 +435565,7 @@
 ||mta61-185.muc.bh-mail.com^$all
 ||mta61-186.muc.bh-mail.com^$all
 ||mta61-187.muc.bh-mail.com^$all
-||mta61-188.muc.bh-mail.com^$all
 ||mta61-189.muc.bh-mail.com^$all
-||mta61-18.muc.bh-mail.com^$all
 ||mta61-190.muc.bh-mail.com^$all
 ||mta61-191.muc.bh-mail.com^$all
 ||mta61-192.muc.bh-mail.com^$all
@@ -435558,11 +435592,9 @@
 ||mta61-210.muc.bh-mail.com^$all
 ||mta61-211.muc.bh-mail.com^$all
 ||mta61-212.muc.bh-mail.com^$all
-||mta61-213.muc.bh-mail.com^$all
 ||mta61-214.muc.bh-mail.com^$all
 ||mta61-215.muc.bh-mail.com^$all
 ||mta61-216.muc.bh-mail.com^$all
-||mta61-217.muc.bh-mail.com^$all
 ||mta61-218.muc.bh-mail.com^$all
 ||mta61-219.muc.bh-mail.com^$all
 ||mta61-21.muc.bh-mail.com^$all
@@ -435605,7 +435637,6 @@
 ||mta61-253.muc.bh-mail.com^$all
 ||mta61-254.muc.bh-mail.com^$all
 ||mta61-25.muc.bh-mail.com^$all
-||mta61-26.muc.bh-mail.com^$all
 ||mta61-27.muc.bh-mail.com^$all
 ||mta61-28.muc.bh-mail.com^$all
 ||mta61-29.muc.bh-mail.com^$all
@@ -435614,8 +435645,10 @@
 ||mta61-31.muc.bh-mail.com^$all
 ||mta61-32.muc.bh-mail.com^$all
 ||mta61-33.muc.bh-mail.com^$all
+||mta61-34.muc.bh-mail.com^$all
 ||mta61-35.muc.bh-mail.com^$all
 ||mta61-36.muc.bh-mail.com^$all
+||mta61-37.muc.bh-mail.com^$all
 ||mta61-38.muc.bh-mail.com^$all
 ||mta61-39.muc.bh-mail.com^$all
 ||mta61-3.muc.bh-mail.com^$all
@@ -435638,6 +435671,7 @@
 ||mta61-55.muc.bh-mail.com^$all
 ||mta61-56.muc.bh-mail.com^$all
 ||mta61-57.muc.bh-mail.com^$all
+||mta61-58.muc.bh-mail.com^$all
 ||mta61-59.muc.bh-mail.com^$all
 ||mta61-5.muc.bh-mail.com^$all
 ||mta61-60.muc.bh-mail.com^$all
@@ -435701,6 +435735,7 @@
 ||mta62-113.muc.bh-mail.com^$all
 ||mta62-114.muc.bh-mail.com^$all
 ||mta62-115.muc.bh-mail.com^$all
+||mta62-116.muc.bh-mail.com^$all
 ||mta62-117.muc.bh-mail.com^$all
 ||mta62-118.muc.bh-mail.com^$all
 ||mta62-119.muc.bh-mail.com^$all
@@ -435723,7 +435758,6 @@
 ||mta62-134.muc.bh-mail.com^$all
 ||mta62-135.muc.bh-mail.com^$all
 ||mta62-136.muc.bh-mail.com^$all
-||mta62-137.muc.bh-mail.com^$all
 ||mta62-138.muc.bh-mail.com^$all
 ||mta62-139.muc.bh-mail.com^$all
 ||mta62-13.muc.bh-mail.com^$all
@@ -435753,7 +435787,7 @@
 ||mta62-161.muc.bh-mail.com^$all
 ||mta62-162.muc.bh-mail.com^$all
 ||mta62-163.muc.bh-mail.com^$all
-||mta62-164.muc.bh-mail.com^$all
+||mta62-165.muc.bh-mail.com^$all
 ||mta62-166.muc.bh-mail.com^$all
 ||mta62-167.muc.bh-mail.com^$all
 ||mta62-168.muc.bh-mail.com^$all
@@ -435773,7 +435807,6 @@
 ||mta62-180.muc.bh-mail.com^$all
 ||mta62-181.muc.bh-mail.com^$all
 ||mta62-182.muc.bh-mail.com^$all
-||mta62-183.muc.bh-mail.com^$all
 ||mta62-184.muc.bh-mail.com^$all
 ||mta62-185.muc.bh-mail.com^$all
 ||mta62-186.muc.bh-mail.com^$all
@@ -435816,7 +435849,6 @@
 ||mta62-219.muc.bh-mail.com^$all
 ||mta62-21.muc.bh-mail.com^$all
 ||mta62-220.muc.bh-mail.com^$all
-||mta62-221.muc.bh-mail.com^$all
 ||mta62-222.muc.bh-mail.com^$all
 ||mta62-223.muc.bh-mail.com^$all
 ||mta62-224.muc.bh-mail.com^$all
@@ -435851,13 +435883,12 @@
 ||mta62-251.muc.bh-mail.com^$all
 ||mta62-252.muc.bh-mail.com^$all
 ||mta62-253.muc.bh-mail.com^$all
-||mta62-254.muc.bh-mail.com^$all
+||mta62-25.muc.bh-mail.com^$all
 ||mta62-26.muc.bh-mail.com^$all
 ||mta62-27.muc.bh-mail.com^$all
 ||mta62-28.muc.bh-mail.com^$all
 ||mta62-29.muc.bh-mail.com^$all
 ||mta62-2.muc.bh-mail.com^$all
-||mta62-30.muc.bh-mail.com^$all
 ||mta62-31.muc.bh-mail.com^$all
 ||mta62-32.muc.bh-mail.com^$all
 ||mta62-33.muc.bh-mail.com^$all
@@ -435870,7 +435901,6 @@
 ||mta62-3.muc.bh-mail.com^$all
 ||mta62-40.muc.bh-mail.com^$all
 ||mta62-41.muc.bh-mail.com^$all
-||mta62-42.muc.bh-mail.com^$all
 ||mta62-43.muc.bh-mail.com^$all
 ||mta62-44.muc.bh-mail.com^$all
 ||mta62-45.muc.bh-mail.com^$all
@@ -435883,7 +435913,6 @@
 ||mta62-51.muc.bh-mail.com^$all
 ||mta62-52.muc.bh-mail.com^$all
 ||mta62-53.muc.bh-mail.com^$all
-||mta62-54.muc.bh-mail.com^$all
 ||mta62-55.muc.bh-mail.com^$all
 ||mta62-56.muc.bh-mail.com^$all
 ||mta62-57.muc.bh-mail.com^$all
@@ -435948,7 +435977,6 @@
 ||mta63-110.muc.bh-mail.com^$all
 ||mta63-111.muc.bh-mail.com^$all
 ||mta63-112.muc.bh-mail.com^$all
-||mta63-113.muc.bh-mail.com^$all
 ||mta63-114.muc.bh-mail.com^$all
 ||mta63-115.muc.bh-mail.com^$all
 ||mta63-116.muc.bh-mail.com^$all
@@ -435967,7 +435995,6 @@
 ||mta63-128.muc.bh-mail.com^$all
 ||mta63-129.muc.bh-mail.com^$all
 ||mta63-12.muc.bh-mail.com^$all
-||mta63-130.muc.bh-mail.com^$all
 ||mta63-131.muc.bh-mail.com^$all
 ||mta63-132.muc.bh-mail.com^$all
 ||mta63-133.muc.bh-mail.com^$all
@@ -435981,6 +436008,7 @@
 ||mta63-140.muc.bh-mail.com^$all
 ||mta63-141.muc.bh-mail.com^$all
 ||mta63-142.muc.bh-mail.com^$all
+||mta63-143.muc.bh-mail.com^$all
 ||mta63-144.muc.bh-mail.com^$all
 ||mta63-145.muc.bh-mail.com^$all
 ||mta63-146.muc.bh-mail.com^$all
@@ -436002,7 +436030,6 @@
 ||mta63-160.muc.bh-mail.com^$all
 ||mta63-161.muc.bh-mail.com^$all
 ||mta63-162.muc.bh-mail.com^$all
-||mta63-163.muc.bh-mail.com^$all
 ||mta63-164.muc.bh-mail.com^$all
 ||mta63-165.muc.bh-mail.com^$all
 ||mta63-166.muc.bh-mail.com^$all
@@ -436010,6 +436037,7 @@
 ||mta63-168.muc.bh-mail.com^$all
 ||mta63-169.muc.bh-mail.com^$all
 ||mta63-16.muc.bh-mail.com^$all
+||mta63-170.muc.bh-mail.com^$all
 ||mta63-171.muc.bh-mail.com^$all
 ||mta63-172.muc.bh-mail.com^$all
 ||mta63-173.muc.bh-mail.com^$all
@@ -436063,7 +436091,6 @@
 ||mta63-216.muc.bh-mail.com^$all
 ||mta63-217.muc.bh-mail.com^$all
 ||mta63-218.muc.bh-mail.com^$all
-||mta63-219.muc.bh-mail.com^$all
 ||mta63-21.muc.bh-mail.com^$all
 ||mta63-220.muc.bh-mail.com^$all
 ||mta63-221.muc.bh-mail.com^$all
@@ -436103,16 +436130,15 @@
 ||mta63-252.muc.bh-mail.com^$all
 ||mta63-253.muc.bh-mail.com^$all
 ||mta63-254.muc.bh-mail.com^$all
+||mta63-25.muc.bh-mail.com^$all
 ||mta63-26.muc.bh-mail.com^$all
 ||mta63-27.muc.bh-mail.com^$all
-||mta63-28.muc.bh-mail.com^$all
 ||mta63-29.muc.bh-mail.com^$all
 ||mta63-2.muc.bh-mail.com^$all
 ||mta63-30.muc.bh-mail.com^$all
 ||mta63-31.muc.bh-mail.com^$all
 ||mta63-32.muc.bh-mail.com^$all
 ||mta63-33.muc.bh-mail.com^$all
-||mta63-34.muc.bh-mail.com^$all
 ||mta63-35.muc.bh-mail.com^$all
 ||mta63-36.muc.bh-mail.com^$all
 ||mta63-37.muc.bh-mail.com^$all
@@ -436191,9 +436217,8 @@
 ||mta64-103.muc.bh-mail.com^$all
 ||mta64-104.muc.bh-mail.com^$all
 ||mta64-105.muc.bh-mail.com^$all
-||mta64-106.muc.bh-mail.com^$all
 ||mta64-107.muc.bh-mail.com^$all
-||mta64-108.muc.bh-mail.com^$all
+||mta64-109.muc.bh-mail.com^$all
 ||mta64-10.muc.bh-mail.com^$all
 ||mta64-110.muc.bh-mail.com^$all
 ||mta64-111.muc.bh-mail.com^$all
@@ -436201,9 +436226,7 @@
 ||mta64-113.muc.bh-mail.com^$all
 ||mta64-114.muc.bh-mail.com^$all
 ||mta64-115.muc.bh-mail.com^$all
-||mta64-116.muc.bh-mail.com^$all
 ||mta64-117.muc.bh-mail.com^$all
-||mta64-118.muc.bh-mail.com^$all
 ||mta64-119.muc.bh-mail.com^$all
 ||mta64-11.muc.bh-mail.com^$all
 ||mta64-120.muc.bh-mail.com^$all
@@ -436214,10 +436237,8 @@
 ||mta64-125.muc.bh-mail.com^$all
 ||mta64-126.muc.bh-mail.com^$all
 ||mta64-127.muc.bh-mail.com^$all
-||mta64-128.muc.bh-mail.com^$all
 ||mta64-129.muc.bh-mail.com^$all
 ||mta64-12.muc.bh-mail.com^$all
-||mta64-130.muc.bh-mail.com^$all
 ||mta64-131.muc.bh-mail.com^$all
 ||mta64-132.muc.bh-mail.com^$all
 ||mta64-133.muc.bh-mail.com^$all
@@ -436236,6 +436257,7 @@
 ||mta64-145.muc.bh-mail.com^$all
 ||mta64-146.muc.bh-mail.com^$all
 ||mta64-147.muc.bh-mail.com^$all
+||mta64-148.muc.bh-mail.com^$all
 ||mta64-149.muc.bh-mail.com^$all
 ||mta64-14.muc.bh-mail.com^$all
 ||mta64-150.muc.bh-mail.com^$all
@@ -436286,11 +436308,12 @@
 ||mta64-191.muc.bh-mail.com^$all
 ||mta64-192.muc.bh-mail.com^$all
 ||mta64-193.muc.bh-mail.com^$all
+||mta64-194.muc.bh-mail.com^$all
 ||mta64-195.muc.bh-mail.com^$all
 ||mta64-196.muc.bh-mail.com^$all
 ||mta64-197.muc.bh-mail.com^$all
 ||mta64-198.muc.bh-mail.com^$all
-||mta64-19.muc.bh-mail.com^$all
+||mta64-199.muc.bh-mail.com^$all
 ||mta64-1.muc.bh-mail.com^$all
 ||mta64-200.muc.bh-mail.com^$all
 ||mta64-201.muc.bh-mail.com^$all
@@ -436315,7 +436338,6 @@
 ||mta64-219.muc.bh-mail.com^$all
 ||mta64-21.muc.bh-mail.com^$all
 ||mta64-220.muc.bh-mail.com^$all
-||mta64-221.muc.bh-mail.com^$all
 ||mta64-222.muc.bh-mail.com^$all
 ||mta64-223.muc.bh-mail.com^$all
 ||mta64-224.muc.bh-mail.com^$all
@@ -436331,7 +436353,6 @@
 ||mta64-233.muc.bh-mail.com^$all
 ||mta64-234.muc.bh-mail.com^$all
 ||mta64-235.muc.bh-mail.com^$all
-||mta64-236.muc.bh-mail.com^$all
 ||mta64-237.muc.bh-mail.com^$all
 ||mta64-238.muc.bh-mail.com^$all
 ||mta64-239.muc.bh-mail.com^$all
@@ -436373,7 +436394,6 @@
 ||mta64-41.muc.bh-mail.com^$all
 ||mta64-42.muc.bh-mail.com^$all
 ||mta64-43.muc.bh-mail.com^$all
-||mta64-44.muc.bh-mail.com^$all
 ||mta64-45.muc.bh-mail.com^$all
 ||mta64-46.muc.bh-mail.com^$all
 ||mta64-47.muc.bh-mail.com^$all
@@ -436401,7 +436421,6 @@
 ||mta64-67.muc.bh-mail.com^$all
 ||mta64-68.muc.bh-mail.com^$all
 ||mta64-69.muc.bh-mail.com^$all
-||mta64-6.muc.bh-mail.com^$all
 ||mta64-70.muc.bh-mail.com^$all
 ||mta64-71.muc.bh-mail.com^$all
 ||mta64-72.muc.bh-mail.com^$all
@@ -436456,7 +436475,6 @@
 ||mta65-117.muc.bh-mail.com^$all
 ||mta65-118.muc.bh-mail.com^$all
 ||mta65-119.muc.bh-mail.com^$all
-||mta65-11.muc.bh-mail.com^$all
 ||mta65-120.muc.bh-mail.com^$all
 ||mta65-121.muc.bh-mail.com^$all
 ||mta65-122.muc.bh-mail.com^$all
@@ -436507,7 +436525,6 @@
 ||mta65-163.muc.bh-mail.com^$all
 ||mta65-164.muc.bh-mail.com^$all
 ||mta65-165.muc.bh-mail.com^$all
-||mta65-166.muc.bh-mail.com^$all
 ||mta65-167.muc.bh-mail.com^$all
 ||mta65-168.muc.bh-mail.com^$all
 ||mta65-169.muc.bh-mail.com^$all
@@ -436558,6 +436575,7 @@
 ||mta65-209.muc.bh-mail.com^$all
 ||mta65-20.muc.bh-mail.com^$all
 ||mta65-210.muc.bh-mail.com^$all
+||mta65-211.muc.bh-mail.com^$all
 ||mta65-212.muc.bh-mail.com^$all
 ||mta65-213.muc.bh-mail.com^$all
 ||mta65-214.muc.bh-mail.com^$all
@@ -436582,7 +436600,6 @@
 ||mta65-231.muc.bh-mail.com^$all
 ||mta65-232.muc.bh-mail.com^$all
 ||mta65-233.muc.bh-mail.com^$all
-||mta65-234.muc.bh-mail.com^$all
 ||mta65-235.muc.bh-mail.com^$all
 ||mta65-236.muc.bh-mail.com^$all
 ||mta65-237.muc.bh-mail.com^$all
@@ -436623,7 +436640,6 @@
 ||mta65-39.muc.bh-mail.com^$all
 ||mta65-3.muc.bh-mail.com^$all
 ||mta65-40.muc.bh-mail.com^$all
-||mta65-41.muc.bh-mail.com^$all
 ||mta65-42.muc.bh-mail.com^$all
 ||mta65-43.muc.bh-mail.com^$all
 ||mta65-44.muc.bh-mail.com^$all
@@ -436704,11 +436720,9 @@
 ||mta66-113.muc.bh-mail.com^$all
 ||mta66-114.muc.bh-mail.com^$all
 ||mta66-115.muc.bh-mail.com^$all
-||mta66-116.muc.bh-mail.com^$all
 ||mta66-117.muc.bh-mail.com^$all
 ||mta66-118.muc.bh-mail.com^$all
 ||mta66-119.muc.bh-mail.com^$all
-||mta66-11.muc.bh-mail.com^$all
 ||mta66-120.muc.bh-mail.com^$all
 ||mta66-121.muc.bh-mail.com^$all
 ||mta66-122.muc.bh-mail.com^$all
@@ -436748,7 +436762,6 @@
 ||mta66-153.muc.bh-mail.com^$all
 ||mta66-154.muc.bh-mail.com^$all
 ||mta66-155.muc.bh-mail.com^$all
-||mta66-156.muc.bh-mail.com^$all
 ||mta66-157.muc.bh-mail.com^$all
 ||mta66-158.muc.bh-mail.com^$all
 ||mta66-159.muc.bh-mail.com^$all
@@ -436802,27 +436815,22 @@
 ||mta66-201.muc.bh-mail.com^$all
 ||mta66-202.muc.bh-mail.com^$all
 ||mta66-203.muc.bh-mail.com^$all
-||mta66-204.muc.bh-mail.com^$all
 ||mta66-205.muc.bh-mail.com^$all
 ||mta66-206.muc.bh-mail.com^$all
-||mta66-207.muc.bh-mail.com^$all
 ||mta66-208.muc.bh-mail.com^$all
 ||mta66-209.muc.bh-mail.com^$all
 ||mta66-20.muc.bh-mail.com^$all
 ||mta66-210.muc.bh-mail.com^$all
 ||mta66-211.muc.bh-mail.com^$all
 ||mta66-212.muc.bh-mail.com^$all
-||mta66-213.muc.bh-mail.com^$all
 ||mta66-214.muc.bh-mail.com^$all
 ||mta66-215.muc.bh-mail.com^$all
-||mta66-216.muc.bh-mail.com^$all
 ||mta66-217.muc.bh-mail.com^$all
 ||mta66-218.muc.bh-mail.com^$all
 ||mta66-219.muc.bh-mail.com^$all
 ||mta66-21.muc.bh-mail.com^$all
 ||mta66-220.muc.bh-mail.com^$all
 ||mta66-221.muc.bh-mail.com^$all
-||mta66-222.muc.bh-mail.com^$all
 ||mta66-223.muc.bh-mail.com^$all
 ||mta66-224.muc.bh-mail.com^$all
 ||mta66-225.muc.bh-mail.com^$all
@@ -436911,7 +436919,6 @@
 ||mta66-70.muc.bh-mail.com^$all
 ||mta66-71.muc.bh-mail.com^$all
 ||mta66-72.muc.bh-mail.com^$all
-||mta66-73.muc.bh-mail.com^$all
 ||mta66-74.muc.bh-mail.com^$all
 ||mta66-75.muc.bh-mail.com^$all
 ||mta66-76.muc.bh-mail.com^$all
@@ -436968,13 +436975,13 @@
 ||mta67-122.muc.bh-mail.com^$all
 ||mta67-123.muc.bh-mail.com^$all
 ||mta67-124.muc.bh-mail.com^$all
+||mta67-125.muc.bh-mail.com^$all
 ||mta67-126.muc.bh-mail.com^$all
 ||mta67-127.muc.bh-mail.com^$all
 ||mta67-128.muc.bh-mail.com^$all
 ||mta67-129.muc.bh-mail.com^$all
 ||mta67-12.muc.bh-mail.com^$all
 ||mta67-130.muc.bh-mail.com^$all
-||mta67-131.muc.bh-mail.com^$all
 ||mta67-132.muc.bh-mail.com^$all
 ||mta67-133.muc.bh-mail.com^$all
 ||mta67-134.muc.bh-mail.com^$all
@@ -437002,7 +437009,6 @@
 ||mta67-154.muc.bh-mail.com^$all
 ||mta67-155.muc.bh-mail.com^$all
 ||mta67-156.muc.bh-mail.com^$all
-||mta67-157.muc.bh-mail.com^$all
 ||mta67-158.muc.bh-mail.com^$all
 ||mta67-159.muc.bh-mail.com^$all
 ||mta67-15.muc.bh-mail.com^$all
@@ -437032,7 +437038,6 @@
 ||mta67-181.muc.bh-mail.com^$all
 ||mta67-182.muc.bh-mail.com^$all
 ||mta67-183.muc.bh-mail.com^$all
-||mta67-184.muc.bh-mail.com^$all
 ||mta67-185.muc.bh-mail.com^$all
 ||mta67-186.muc.bh-mail.com^$all
 ||mta67-187.muc.bh-mail.com^$all
@@ -437050,6 +437055,7 @@
 ||mta67-198.muc.bh-mail.com^$all
 ||mta67-199.muc.bh-mail.com^$all
 ||mta67-19.muc.bh-mail.com^$all
+||mta67-1.muc.bh-mail.com^$all
 ||mta67-200.muc.bh-mail.com^$all
 ||mta67-201.muc.bh-mail.com^$all
 ||mta67-202.muc.bh-mail.com^$all
@@ -437097,7 +437103,6 @@
 ||mta67-240.muc.bh-mail.com^$all
 ||mta67-241.muc.bh-mail.com^$all
 ||mta67-242.muc.bh-mail.com^$all
-||mta67-243.muc.bh-mail.com^$all
 ||mta67-244.muc.bh-mail.com^$all
 ||mta67-245.muc.bh-mail.com^$all
 ||mta67-246.muc.bh-mail.com^$all
@@ -437105,7 +437110,6 @@
 ||mta67-248.muc.bh-mail.com^$all
 ||mta67-249.muc.bh-mail.com^$all
 ||mta67-24.muc.bh-mail.com^$all
-||mta67-250.muc.bh-mail.com^$all
 ||mta67-251.muc.bh-mail.com^$all
 ||mta67-252.muc.bh-mail.com^$all
 ||mta67-253.muc.bh-mail.com^$all
@@ -437146,7 +437150,6 @@
 ||mta67-55.muc.bh-mail.com^$all
 ||mta67-56.muc.bh-mail.com^$all
 ||mta67-57.muc.bh-mail.com^$all
-||mta67-58.muc.bh-mail.com^$all
 ||mta67-59.muc.bh-mail.com^$all
 ||mta67-5.muc.bh-mail.com^$all
 ||mta67-60.muc.bh-mail.com^$all
@@ -437161,7 +437164,6 @@
 ||mta67-69.muc.bh-mail.com^$all
 ||mta67-6.muc.bh-mail.com^$all
 ||mta67-70.muc.bh-mail.com^$all
-||mta67-71.muc.bh-mail.com^$all
 ||mta67-72.muc.bh-mail.com^$all
 ||mta67-73.muc.bh-mail.com^$all
 ||mta67-74.muc.bh-mail.com^$all
@@ -437174,7 +437176,6 @@
 ||mta67-80.muc.bh-mail.com^$all
 ||mta67-81.muc.bh-mail.com^$all
 ||mta67-82.muc.bh-mail.com^$all
-||mta67-83.muc.bh-mail.com^$all
 ||mta67-84.muc.bh-mail.com^$all
 ||mta67-85.muc.bh-mail.com^$all
 ||mta67-86.muc.bh-mail.com^$all
@@ -437198,6 +437199,8 @@
 ||mtizl.ugg.com^$all
 ||mtrustcompany.demdex.net^$all
 ||mtrustcompany.tt.omtrdc.net^$all
+||mtztr.kizik.com^$all
+||mucmail01.bluehornet.com^$all
 ||mud4.destinia.com.eg^$all
 ||mutualofomahaemail.com^$all
 ||mux.mubi.com^$all
@@ -437274,11 +437277,13 @@
 ||mx128-de.aosau.net^$all
 ||mx129-de.aosau.net^$all
 ||mx12.aosau.net^$all
+||mx12.aosdelivery.com^$all
 ||mx12-de.aosau.net^$all
 ||mx130-de.aosau.net^$all
 ||mx131-de.aosau.net^$all
 ||mx132-de.aosau.net^$all
 ||mx133-de.aosau.net^$all
+||mx134-de.aosau.net^$all
 ||mx135-de.aosau.net^$all
 ||mx136-de.aosau.net^$all
 ||mx137-de.aosau.net^$all
@@ -437290,7 +437295,6 @@
 ||mx141-de.aosau.net^$all
 ||mx142-de.aosau.net^$all
 ||mx143-de.aosau.net^$all
-||mx144-de.aosau.net^$all
 ||mx145.aoscmt.com^$all
 ||mx145-de.aosau.net^$all
 ||mx146.aoscmt.com^$all
@@ -437384,7 +437388,6 @@
 ||mx195-de.aosau.net^$all
 ||mx196-de.aosau.net^$all
 ||mx197-de.aosau.net^$all
-||mx198-de.aosau.net^$all
 ||mx199-de.aosau.net^$all
 ||mx19.aosau.net^$all
 ||mx19-de.aosau.net^$all
@@ -437402,6 +437405,7 @@
 ||mx203-de.aosau.net^$all
 ||mx204-de.aosau.net^$all
 ||mx205-de.aosau.net^$all
+||mx206-de.aosau.net^$all
 ||mx207-de.aosau.net^$all
 ||mx208-de.aosau.net^$all
 ||mx209-de.aosau.net^$all
@@ -437436,10 +437440,10 @@
 ||mx232-de.aosau.net^$all
 ||mx233-de.aosau.net^$all
 ||mx234-de.aosau.net^$all
-||mx235-de.aosau.net^$all
 ||mx236-de.aosau.net^$all
 ||mx237-de.aosau.net^$all
 ||mx238-de.aosau.net^$all
+||mx239-de.aosau.net^$all
 ||mx23.aosau.net^$all
 ||mx23-de.aosau.net^$all
 ||mx240-de.aosau.net^$all
@@ -437557,7 +437561,6 @@
 ||mx92-de.aosau.net^$all
 ||mx93-de.aosau.net^$all
 ||mx94-de.aosau.net^$all
-||mx95-de.aosau.net^$all
 ||mx96-de.aosau.net^$all
 ||mx97-de.aosau.net^$all
 ||mx98-de.aosau.net^$all
@@ -437575,16 +437578,16 @@
 ||mytoys02.wt-eu02.net^$all
 ||mzqnq.ouraring.com^$all
 ||mzulv.ironman.com^$all
-||n3.sync.bumlam.com^$all
+||n475.pilotonline.com^$all
 ||n6.sync.bumlam.com^$all
 ||n730.timesunion.com^$all
 ||n7.sync.bumlam.com^$all
-||n.absentify.com^$all
 ||na-data.aeroflow-experiments.com^$all
 ||na-data.kameleoon.eu^$all
 ||na-data.kameleoon.io^$all
 ||na-data.talkiatry-features.com^$all
 ||na-imp-pix.adstk.io^$all
+||najsg4oitgg8l65rgklqmm78k.litix.io^$all
 ||na-prog-pix.adstk.io^$all
 ||nasm.actonsoftware.com^$all
 ||na-ssp-pix.adstk.io^$all
@@ -437595,6 +437598,7 @@
 ||navyfederalcu.tt.omtrdc.net^$all
 ||nbhobfuppnvq.customer.permutive.app^$all
 ||nbiav.hoka.com^$all
+||ncmec.tt.omtrdc.net^$all
 ||ncsecu.demdex.net^$all
 ||ncsecu.tt.omtrdc.net^$all
 ||ncx2.voyage-prive.it^$all
@@ -437623,7 +437627,6 @@
 ||news.juventus.com^$all
 ||newsletter.enviedeplus.be^$all
 ||newsletter.epithimies.gr^$all
-||newsletter.gamespot.com^$all
 ||newsletter.pg.com^$all
 ||newsletter.renesola.com^$all
 ||newsletter.tide.com^$all
@@ -437635,7 +437638,7 @@
 ||news.qivlo.com^$all
 ||news.recallably.com^$all
 ||newyo9h67ea3.airspace-cdn.cbsivideo.com^$all
-||nexstarmedia.demdex.net^$all
+||nexstar.hb.omtrdc.net^$all
 ||next.eulerian.com^$all
 ||next.eulerian.eu^$all
 ||next.eulerian.fr^$all
@@ -437687,7 +437690,6 @@
 ||nrils.michaelkors.com^$all
 ||nrjmobile.eulerian.net^$all
 ||nrprg.drmartens.com^$all
-||nrqkn.litter-robot.com^$all
 ||nrr.bidderstack.com^$all
 ||ns01.eulerian.com^$all
 ||ns01.eulerian.eu^$all
@@ -437697,7 +437699,6 @@
 ||ns02.eulerian.eu^$all
 ||ns02.eulerian.fr^$all
 ||ns02.eulerian.net^$all
-||ns03.eulerian.com^$all
 ||ns03.eulerian.eu^$all
 ||ns03.eulerian.fr^$all
 ||ns03.eulerian.net^$all
@@ -437733,6 +437734,7 @@
 ||nwbmvq.jockey.com^$all
 ||nx.sync.bumlam.com^$all
 ||nzbnv.colehaan.com^$all
+||nzmkzl.mytheresa.com^$all
 ||nztja.teddybaldassarre.com^$all
 ||o531h9iheud5j5jc6djll6qh1.litix.io^$all
 ||o93i2omcfgtr62asao9cjrjs4.litix.io^$all
@@ -437745,8 +437747,8 @@
 ||ob103.aoscufe.com^$all
 ||ob104.aoscufe.com^$all
 ||ob105.aoscufe.com^$all
+||ob106.aoscufe.com^$all
 ||ob107.aoscufe.com^$all
-||ob108.aoscufe.com^$all
 ||ob109.aoscufe.com^$all
 ||ob10.aoscufe.com^$all
 ||ob110.aoscufe.com^$all
@@ -437755,13 +437757,12 @@
 ||ob113.aoscufe.com^$all
 ||ob114.aoscufe.com^$all
 ||ob115.aoscufe.com^$all
+||ob116.aoscufe.com^$all
 ||ob117.aoscufe.com^$all
 ||ob118.aoscufe.com^$all
-||ob119.aoscufe.com^$all
 ||ob11.aoscufe.com^$all
 ||ob120.aoscufe.com^$all
 ||ob121.aoscufe.com^$all
-||ob122.aoscufe.com^$all
 ||ob123.aoscufe.com^$all
 ||ob124.aoscufe.com^$all
 ||ob125.aoscufe.com^$all
@@ -437775,12 +437776,10 @@
 ||ob132.aoscufe.com^$all
 ||ob133.aoscufe.com^$all
 ||ob134.aoscufe.com^$all
-||ob135.aoscufe.com^$all
 ||ob136.aoscufe.com^$all
 ||ob137.aoscufe.com^$all
 ||ob138.aoscufe.com^$all
 ||ob139.aoscufe.com^$all
-||ob13.aoscufe.com^$all
 ||ob140.aoscufe.com^$all
 ||ob141.aoscufe.com^$all
 ||ob142.aoscufe.com^$all
@@ -437812,16 +437811,16 @@
 ||ob166.aoscufe.com^$all
 ||ob167.aoscufe.com^$all
 ||ob168.aoscufe.com^$all
-||ob169.aoscufe.com^$all
 ||ob16.aoscufe.com^$all
 ||ob170.aoscufe.com^$all
 ||ob171.aoscufe.com^$all
 ||ob172.aoscufe.com^$all
 ||ob173.aoscufe.com^$all
+||ob174.aoscufe.com^$all
 ||ob175.aoscufe.com^$all
+||ob176.aoscufe.com^$all
 ||ob177.aoscufe.com^$all
 ||ob178.aoscufe.com^$all
-||ob179.aoscufe.com^$all
 ||ob17.aoscufe.com^$all
 ||ob180.aoscufe.com^$all
 ||ob181.aoscufe.com^$all
@@ -437834,13 +437833,11 @@
 ||ob188.aoscufe.com^$all
 ||ob189.aoscufe.com^$all
 ||ob18.aoscufe.com^$all
-||ob190.aoscufe.com^$all
 ||ob191.aoscufe.com^$all
 ||ob192.aoscufe.com^$all
 ||ob193.aoscufe.com^$all
 ||ob194.aoscufe.com^$all
 ||ob195.aoscufe.com^$all
-||ob196.aoscufe.com^$all
 ||ob197.aoscufe.com^$all
 ||ob198.aoscufe.com^$all
 ||ob199.aoscufe.com^$all
@@ -437849,6 +437846,7 @@
 ||ob200.aoscufe.com^$all
 ||ob201.aoscufe.com^$all
 ||ob202.aoscufe.com^$all
+||ob203.aoscufe.com^$all
 ||ob204.aoscufe.com^$all
 ||ob205.aoscufe.com^$all
 ||ob206.aoscufe.com^$all
@@ -437870,6 +437868,7 @@
 ||ob220.aoscufe.com^$all
 ||ob221.aoscufe.com^$all
 ||ob222.aoscufe.com^$all
+||ob223.aoscufe.com^$all
 ||ob224.aoscufe.com^$all
 ||ob225.aoscufe.com^$all
 ||ob226.aoscufe.com^$all
@@ -437880,7 +437879,6 @@
 ||ob230.aoscufe.com^$all
 ||ob231.aoscufe.com^$all
 ||ob232.aoscufe.com^$all
-||ob233.aoscufe.com^$all
 ||ob234.aoscufe.com^$all
 ||ob235.aoscufe.com^$all
 ||ob236.aoscufe.com^$all
@@ -437894,6 +437892,7 @@
 ||ob252.aoscufe.com^$all
 ||ob253.aoscufe.com^$all
 ||ob254.aoscufe.com^$all
+||ob255.aoscufe.com^$all
 ||ob25.aoscufe.com^$all
 ||ob26.aoscufe.com^$all
 ||ob27.aoscufe.com^$all
@@ -437906,32 +437905,34 @@
 ||ob33.aoscufe.com^$all
 ||ob34.aoscufe.com^$all
 ||ob35.aoscufe.com^$all
+||ob36.aoscufe.com^$all
 ||ob37.aoscufe.com^$all
 ||ob38.aoscufe.com^$all
 ||ob39.aoscufe.com^$all
 ||ob3.aoscufe.com^$all
 ||ob40.aoscufe.com^$all
 ||ob41.aoscufe.com^$all
+||ob42.aoscufe.com^$all
 ||ob43.aoscufe.com^$all
 ||ob44.aoscufe.com^$all
+||ob45.aoscufe.com^$all
 ||ob46.aoscufe.com^$all
 ||ob47.aoscufe.com^$all
 ||ob48.aoscufe.com^$all
 ||ob49.aoscufe.com^$all
 ||ob4.aoscufe.com^$all
 ||ob50.aoscufe.com^$all
-||ob51.aoscufe.com^$all
-||ob52.aoscufe.com^$all
+||ob53.aoscufe.com^$all
 ||ob54.aoscufe.com^$all
 ||ob55.aoscufe.com^$all
 ||ob56.aoscufe.com^$all
 ||ob57.aoscufe.com^$all
 ||ob58.aoscufe.com^$all
 ||ob59.aoscufe.com^$all
-||ob5.aoscufe.com^$all
-||ob60.aoscufe.com^$all
 ||ob61.aoscufe.com^$all
+||ob62.aoscufe.com^$all
 ||ob63.aoscufe.com^$all
+||ob64.aoscufe.com^$all
 ||ob65.aoscufe.com^$all
 ||ob66.aoscufe.com^$all
 ||ob67.aoscufe.com^$all
@@ -437944,6 +437945,7 @@
 ||ob73.aoscufe.com^$all
 ||ob74.aoscufe.com^$all
 ||ob75.aoscufe.com^$all
+||ob76.aoscufe.com^$all
 ||ob77.aoscufe.com^$all
 ||ob78.aoscufe.com^$all
 ||ob79.aoscufe.com^$all
@@ -437956,6 +437958,7 @@
 ||ob85.aoscufe.com^$all
 ||ob86.aoscufe.com^$all
 ||ob87.aoscufe.com^$all
+||ob88.aoscufe.com^$all
 ||ob89.aoscufe.com^$all
 ||ob8.aoscufe.com^$all
 ||ob90.aoscufe.com^$all
@@ -437977,6 +437980,7 @@
 ||obm104.aoscufe.com^$all
 ||obm105.aoscufe.com^$all
 ||obm106.aoscufe.com^$all
+||obm107.aoscufe.com^$all
 ||obm108.aoscufe.com^$all
 ||obm109.aoscufe.com^$all
 ||obm10.aosag.net^$all
@@ -437984,7 +437988,6 @@
 ||obm110.aoscufe.com^$all
 ||obm111.aoscufe.com^$all
 ||obm112.aoscufe.com^$all
-||obm113.aoscufe.com^$all
 ||obm114.aoscufe.com^$all
 ||obm115.aoscufe.com^$all
 ||obm116.aoscufe.com^$all
@@ -437998,6 +438001,7 @@
 ||obm122.aoscufe.com^$all
 ||obm123.aoscufe.com^$all
 ||obm124.aoscufe.com^$all
+||obm125.aoscufe.com^$all
 ||obm126.aoscufe.com^$all
 ||obm127.aoscufe.com^$all
 ||obm128.aoscufe.com^$all
@@ -438020,6 +438024,7 @@
 ||obm141.aoscufe.com^$all
 ||obm142.aoscufe.com^$all
 ||obm143.aoscufe.com^$all
+||obm144.aoscufe.com^$all
 ||obm145.aoscufe.com^$all
 ||obm146.aoscufe.com^$all
 ||obm147.aoscufe.com^$all
@@ -438028,7 +438033,6 @@
 ||obm14.aosag.net^$all
 ||obm14.aoscufe.com^$all
 ||obm150.aoscufe.com^$all
-||obm151.aoscufe.com^$all
 ||obm152.aoscufe.com^$all
 ||obm153.aoscufe.com^$all
 ||obm154.aoscufe.com^$all
@@ -438072,7 +438076,6 @@
 ||obm188.aoscufe.com^$all
 ||obm189.aoscufe.com^$all
 ||obm18.aoscufe.com^$all
-||obm190.aoscmt.com^$all
 ||obm190.aoscufe.com^$all
 ||obm191.aoscmt.com^$all
 ||obm191.aoscufe.com^$all
@@ -438081,11 +438084,13 @@
 ||obm193.aoscmt.com^$all
 ||obm193.aoscufe.com^$all
 ||obm194.aoscmt.com^$all
+||obm194.aoscufe.com^$all
 ||obm195.aoscmt.com^$all
 ||obm195.aoscufe.com^$all
 ||obm196.aoscmt.com^$all
 ||obm196.aoscufe.com^$all
 ||obm197.aoscmt.com^$all
+||obm197.aoscufe.com^$all
 ||obm198.aoscmt.com^$all
 ||obm198.aoscufe.com^$all
 ||obm199.aoscmt.com^$all
@@ -438097,8 +438102,6 @@
 ||obm200.aoscufe.com^$all
 ||obm201.aoscmt.com^$all
 ||obm201.aoscufe.com^$all
-||obm202.aoscmt.com^$all
-||obm202.aoscufe.com^$all
 ||obm203.aoscmt.com^$all
 ||obm203.aoscufe.com^$all
 ||obm204.aoscmt.com^$all
@@ -438113,7 +438116,6 @@
 ||obm208.aoscufe.com^$all
 ||obm209.aoscmt.com^$all
 ||obm209.aoscufe.com^$all
-||obm20.aoscufe.com^$all
 ||obm210.aoscmt.com^$all
 ||obm210.aoscufe.com^$all
 ||obm211.aoscmt.com^$all
@@ -438129,7 +438131,6 @@
 ||obm216.aoscmt.com^$all
 ||obm216.aoscufe.com^$all
 ||obm217.aoscmt.com^$all
-||obm217.aoscufe.com^$all
 ||obm218.aoscmt.com^$all
 ||obm218.aoscufe.com^$all
 ||obm219.aoscmt.com^$all
@@ -438154,8 +438155,6 @@
 ||obm227.aoscufe.com^$all
 ||obm228.aoscmt.com^$all
 ||obm228.aoscufe.com^$all
-||obm229.aoscmt.com^$all
-||obm229.aoscufe.com^$all
 ||obm22.aoscufe.com^$all
 ||obm230.aoscmt.com^$all
 ||obm230.aoscufe.com^$all
@@ -438167,15 +438166,14 @@
 ||obm235.aoscufe.com^$all
 ||obm236.aoscufe.com^$all
 ||obm237.aoscufe.com^$all
+||obm238.aoscufe.com^$all
 ||obm239.aoscufe.com^$all
 ||obm23.aoscufe.com^$all
 ||obm240.aoscufe.com^$all
-||obm241.aoscufe.com^$all
 ||obm242.aoscufe.com^$all
 ||obm243.aoscufe.com^$all
 ||obm244.aoscufe.com^$all
 ||obm245.aoscufe.com^$all
-||obm246.aoscufe.com^$all
 ||obm246.aospb.com^$all
 ||obm247.aoscufe.com^$all
 ||obm247.aospb.com^$all
@@ -438184,7 +438182,6 @@
 ||obm249.aoscufe.com^$all
 ||obm249.aospb.com^$all
 ||obm24.aoscufe.com^$all
-||obm250.aoscufe.com^$all
 ||obm250.aospb.com^$all
 ||obm251.aoscufe.com^$all
 ||obm251.aospb.com^$all
@@ -438193,6 +438190,7 @@
 ||obm253.aoscufe.com^$all
 ||obm253.aospb.com^$all
 ||obm254.aoscufe.com^$all
+||obm255.aoscufe.com^$all
 ||obm25.aoscufe.com^$all
 ||obm26.aoscufe.com^$all
 ||obm27.aoscufe.com^$all
@@ -438205,10 +438203,9 @@
 ||obm31.aoscufe.com^$all
 ||obm32.aoscufe.com^$all
 ||obm33.aoscufe.com^$all
-||obm34.aoscufe.com^$all
 ||obm35.aoscufe.com^$all
 ||obm36.aoscufe.com^$all
-||obm38.aoscufe.com^$all
+||obm37.aoscufe.com^$all
 ||obm39.aoscufe.com^$all
 ||obm3.aosag.net^$all
 ||obm3.aoscufe.com^$all
@@ -438220,7 +438217,6 @@
 ||obm44.aoscufe.com^$all
 ||obm45.aoscufe.com^$all
 ||obm46.aoscufe.com^$all
-||obm47.aoscufe.com^$all
 ||obm48.aoscufe.com^$all
 ||obm49.aosau.net^$all
 ||obm49.aoscufe.com^$all
@@ -438231,9 +438227,10 @@
 ||obm50.aoscufe.com^$all
 ||obm51.aoscufe.com^$all
 ||obm52.aoscufe.com^$all
-||obm53.aoscufe.com^$all
+||obm54.aoscufe.com^$all
 ||obm55.aoscufe.com^$all
 ||obm56.aoscufe.com^$all
+||obm58.aoscufe.com^$all
 ||obm59.aoscufe.com^$all
 ||obm5.aosag.net^$all
 ||obm5.aoscufe.com^$all
@@ -438243,16 +438240,18 @@
 ||obm63.aoscufe.com^$all
 ||obm64.aoscufe.com^$all
 ||obm65.aoscufe.com^$all
-||obm66.aoscufe.com^$all
 ||obm67.aoscufe.com^$all
+||obm68.aoscufe.com^$all
 ||obm69.aoscufe.com^$all
 ||obm6.aosag.net^$all
 ||obm6.aoscufe.com^$all
 ||obm70.aoscufe.com^$all
+||obm71.aoscufe.com^$all
 ||obm72.aoscufe.com^$all
 ||obm73.aoscufe.com^$all
 ||obm74.aoscufe.com^$all
 ||obm75.aoscufe.com^$all
+||obm76.aoscufe.com^$all
 ||obm77.aoscufe.com^$all
 ||obm78.aoscufe.com^$all
 ||obm79.aoscufe.com^$all
@@ -438260,21 +438259,21 @@
 ||obm7.aoscufe.com^$all
 ||obm80.aoscufe.com^$all
 ||obm81.aoscufe.com^$all
-||obm82.aoscufe.com^$all
 ||obm83.aoscufe.com^$all
 ||obm84.aoscufe.com^$all
 ||obm85.aoscufe.com^$all
 ||obm86.aoscufe.com^$all
 ||obm87.aoscufe.com^$all
 ||obm88.aoscufe.com^$all
+||obm89.aoscufe.com^$all
 ||obm8.aosag.net^$all
 ||obm8.aoscufe.com^$all
-||obm90.aoscufe.com^$all
 ||obm91.aoscufe.com^$all
 ||obm92.aoscufe.com^$all
 ||obm93.aoscufe.com^$all
 ||obm94.aoscufe.com^$all
 ||obm95.aoscufe.com^$all
+||obm96.aoscufe.com^$all
 ||obm97.aoscufe.com^$all
 ||obm98.aoscufe.com^$all
 ||obm99.aoscufe.com^$all
@@ -438296,9 +438295,9 @@
 ||obmmx10.aoscufe.com^$all
 ||obmmx110.aoscufe.com^$all
 ||obmmx111.aoscufe.com^$all
-||obmmx112.aoscufe.com^$all
 ||obmmx113.aoscufe.com^$all
 ||obmmx114.aoscufe.com^$all
+||obmmx115.aoscufe.com^$all
 ||obmmx116.aoscufe.com^$all
 ||obmmx117.aoscufe.com^$all
 ||obmmx118.aoscufe.com^$all
@@ -438306,6 +438305,7 @@
 ||obmmx11.aoscufe.com^$all
 ||obmmx120.aoscufe.com^$all
 ||obmmx121.aoscufe.com^$all
+||obmmx122.aoscufe.com^$all
 ||obmmx123.aoscufe.com^$all
 ||obmmx125.aoscufe.com^$all
 ||obmmx126.aoscufe.com^$all
@@ -438314,6 +438314,7 @@
 ||obmmx129.aoscufe.com^$all
 ||obmmx12.aoscufe.com^$all
 ||obmmx130.aoscufe.com^$all
+||obmmx131.aoscufe.com^$all
 ||obmmx132.aoscufe.com^$all
 ||obmmx133.aoscufe.com^$all
 ||obmmx134.aoscufe.com^$all
@@ -438323,13 +438324,14 @@
 ||obmmx138.aoscufe.com^$all
 ||obmmx139.aoscufe.com^$all
 ||obmmx13.aoscufe.com^$all
+||obmmx140.aoscufe.com^$all
 ||obmmx141.aoscufe.com^$all
 ||obmmx142.aoscufe.com^$all
 ||obmmx143.aoscufe.com^$all
 ||obmmx144.aoscufe.com^$all
 ||obmmx145.aoscufe.com^$all
 ||obmmx146.aoscufe.com^$all
-||obmmx148.aoscufe.com^$all
+||obmmx147.aoscufe.com^$all
 ||obmmx149.aoscufe.com^$all
 ||obmmx14.aoscufe.com^$all
 ||obmmx150.aoscufe.com^$all
@@ -438353,9 +438355,7 @@
 ||obmmx167.aoscufe.com^$all
 ||obmmx168.aoscufe.com^$all
 ||obmmx169.aoscufe.com^$all
-||obmmx16.aoscufe.com^$all
 ||obmmx170.aoscufe.com^$all
-||obmmx171.aoscufe.com^$all
 ||obmmx172.aoscufe.com^$all
 ||obmmx173.aoscufe.com^$all
 ||obmmx174.aoscufe.com^$all
@@ -438393,7 +438393,6 @@
 ||obmmx202.aoscufe.com^$all
 ||obmmx203.aoscufe.com^$all
 ||obmmx204.aoscufe.com^$all
-||obmmx205.aoscufe.com^$all
 ||obmmx206.aoscufe.com^$all
 ||obmmx207.aoscufe.com^$all
 ||obmmx208.aoscufe.com^$all
@@ -438406,7 +438405,6 @@
 ||obmmx214.aoscufe.com^$all
 ||obmmx215.aoscufe.com^$all
 ||obmmx216.aoscufe.com^$all
-||obmmx217.aoscufe.com^$all
 ||obmmx218.aoscufe.com^$all
 ||obmmx219.aoscufe.com^$all
 ||obmmx21.aoscufe.com^$all
@@ -438426,17 +438424,20 @@
 ||obmmx232.aoscufe.com^$all
 ||obmmx233.aoscufe.com^$all
 ||obmmx234.aoscufe.com^$all
+||obmmx235.aoscufe.com^$all
 ||obmmx236.aoscufe.com^$all
 ||obmmx237.aoscufe.com^$all
 ||obmmx238.aoscufe.com^$all
 ||obmmx239.aoscufe.com^$all
 ||obmmx23.aoscufe.com^$all
+||obmmx240.aoscufe.com^$all
 ||obmmx241.aoscufe.com^$all
 ||obmmx242.aoscufe.com^$all
 ||obmmx243.aoscufe.com^$all
 ||obmmx244.aoscufe.com^$all
 ||obmmx245.aoscufe.com^$all
 ||obmmx246.aoscufe.com^$all
+||obmmx247.aoscufe.com^$all
 ||obmmx248.aoscufe.com^$all
 ||obmmx249.aoscufe.com^$all
 ||obmmx24.aoscufe.com^$all
@@ -438455,7 +438456,6 @@
 ||obmmx30.aoscufe.com^$all
 ||obmmx31.aoscufe.com^$all
 ||obmmx32.aoscufe.com^$all
-||obmmx33.aoscufe.com^$all
 ||obmmx34.aoscufe.com^$all
 ||obmmx35.aoscufe.com^$all
 ||obmmx36.aoscufe.com^$all
@@ -438465,9 +438465,9 @@
 ||obmmx3.aoscufe.com^$all
 ||obmmx40.aoscufe.com^$all
 ||obmmx41.aoscufe.com^$all
-||obmmx42.aoscufe.com^$all
 ||obmmx43.aoscufe.com^$all
 ||obmmx44.aoscufe.com^$all
+||obmmx45.aoscufe.com^$all
 ||obmmx46.aoscufe.com^$all
 ||obmmx47.aoscufe.com^$all
 ||obmmx48.aoscufe.com^$all
@@ -438488,7 +438488,6 @@
 ||obmmx62.aoscufe.com^$all
 ||obmmx63.aoscufe.com^$all
 ||obmmx64.aoscufe.com^$all
-||obmmx65.aoscufe.com^$all
 ||obmmx66.aoscufe.com^$all
 ||obmmx67.aoscufe.com^$all
 ||obmmx68.aoscufe.com^$all
@@ -438514,6 +438513,7 @@
 ||obmmx86.aoscufe.com^$all
 ||obmmx87.aoscufe.com^$all
 ||obmmx88.aoscufe.com^$all
+||obmmx89.aoscufe.com^$all
 ||obmmx8.aoscufe.com^$all
 ||obmmx9.aoscufe.com^$all
 ||obutl.4patriots.com^$all
@@ -438551,13 +438551,14 @@
 ||omni.dsw.com^$all
 ||omniture-dc-sec.cadence.com^$all
 ||omniture.kennametal.com^$all
-||omniture-ssl.direct.asda.com^$all
 ||omniture-ssl.kia.com^$all
 ||omniture-ssl.walmart.ca^$all
 ||omns.americanexpress.com^$all
 ||omns.murdoch.edu.au^$all
+||oms1.sportsnet.ca^$all
 ||oms.avast.com^$all
 ||oms.ccleaner.com^$all
+||oms.citynews.ca^$all
 ||omsc.kpn.com^$all
 ||oms.dowjones.com^$all
 ||oms.dowjoneson.com^$all
@@ -438593,7 +438594,6 @@
 ||onfiei-fiei.wcohus.teradatadmc.com^$all
 ||onfiei-fifi.uscluster.net^$all
 ||onfiei-fifi.wcohus.teradatadmc.com^$all
-||onfiei-fifo.uscluster.net^$all
 ||onfiei-fifo.wcohus.teradatadmc.com^$all
 ||onfiei-fini.uscluster.net^$all
 ||onfiei-fini.wcohus.teradatadmc.com^$all
@@ -438669,7 +438669,6 @@
 ||onfiei-oneitw.wcohus.teradatadmc.com^$all
 ||onfiei-onei.uscluster.net^$all
 ||onfiei-onei.wcohus.teradatadmc.com^$all
-||onfiei-oneize.uscluster.net^$all
 ||onfiei-oneize.wcohus.teradatadmc.com^$all
 ||onfiei-onfiei.uscluster.net^$all
 ||onfiei-onfiei.wcohus.teradatadmc.com^$all
@@ -438744,6 +438743,7 @@
 ||onfiei-ononfo.uscluster.net^$all
 ||onfiei-ononfo.wcohus.teradatadmc.com^$all
 ||onfiei-ononni.uscluster.net^$all
+||onfiei-ononni.wcohus.teradatadmc.com^$all
 ||onfiei-ononon.uscluster.net^$all
 ||onfiei-ononon.wcohus.teradatadmc.com^$all
 ||onfiei-ononse.uscluster.net^$all
@@ -438771,6 +438771,7 @@
 ||onfiei-onsese.uscluster.net^$all
 ||onfiei-onsese.wcohus.teradatadmc.com^$all
 ||onfiei-onsesi.uscluster.net^$all
+||onfiei-onsesi.wcohus.teradatadmc.com^$all
 ||onfiei-onseth.uscluster.net^$all
 ||onfiei-onseth.wcohus.teradatadmc.com^$all
 ||onfiei-onsetw.uscluster.net^$all
@@ -438789,7 +438790,6 @@
 ||onfiei-onsini.wcohus.teradatadmc.com^$all
 ||onfiei-onsion.uscluster.net^$all
 ||onfiei-onsion.wcohus.teradatadmc.com^$all
-||onfiei-onsise.uscluster.net^$all
 ||onfiei-onsise.wcohus.teradatadmc.com^$all
 ||onfiei-onsisi.uscluster.net^$all
 ||onfiei-onsisi.wcohus.teradatadmc.com^$all
@@ -438822,6 +438822,7 @@
 ||onfiei-onth.uscluster.net^$all
 ||onfiei-onth.wcohus.teradatadmc.com^$all
 ||onfiei-onthze.uscluster.net^$all
+||onfiei-onthze.wcohus.teradatadmc.com^$all
 ||onfiei-ontwei.uscluster.net^$all
 ||onfiei-ontwei.wcohus.teradatadmc.com^$all
 ||onfiei-ontwfi.uscluster.net^$all
@@ -439005,6 +439006,7 @@
 ||onfiei-twthsi.uscluster.net^$all
 ||onfiei-twthsi.wcohus.teradatadmc.com^$all
 ||onfiei-twthth.uscluster.net^$all
+||onfiei-twthth.wcohus.teradatadmc.com^$all
 ||onfiei-twthtw.uscluster.net^$all
 ||onfiei-twthtw.wcohus.teradatadmc.com^$all
 ||onfiei-twth.uscluster.net^$all
@@ -439141,11 +439143,11 @@
 ||onfize-oneifi.cainus.teradatadmc.com^$all
 ||onfize-oneifi.uscluster.com^$all
 ||onfize-oneifo.cainus.teradatadmc.com^$all
-||onfize-oneifo.uscluster.com^$all
 ||onfize-oneini.cainus.teradatadmc.com^$all
 ||onfize-oneini.uscluster.com^$all
 ||onfize-oneion.cainus.teradatadmc.com^$all
 ||onfize-oneion.uscluster.com^$all
+||onfize-oneise.cainus.teradatadmc.com^$all
 ||onfize-oneise.uscluster.com^$all
 ||onfize-oneisi.cainus.teradatadmc.com^$all
 ||onfize-oneisi.uscluster.com^$all
@@ -439211,6 +439213,7 @@
 ||onfize-onnini.uscluster.com^$all
 ||onfize-onnion.cainus.teradatadmc.com^$all
 ||onfize-onnion.uscluster.com^$all
+||onfize-onnise.cainus.teradatadmc.com^$all
 ||onfize-onnise.uscluster.com^$all
 ||onfize-onnisi.cainus.teradatadmc.com^$all
 ||onfize-onnisi.uscluster.com^$all
@@ -439306,6 +439309,7 @@
 ||onfize-onthth.uscluster.com^$all
 ||onfize-onthtw.cainus.teradatadmc.com^$all
 ||onfize-onthtw.uscluster.com^$all
+||onfize-onth.uscluster.com^$all
 ||onfize-onthze.cainus.teradatadmc.com^$all
 ||onfize-onthze.uscluster.com^$all
 ||onfize-ontw.cainus.teradatadmc.com^$all
@@ -439339,6 +439343,7 @@
 ||onfize-onzefo.uscluster.com^$all
 ||onfize-onzeni.cainus.teradatadmc.com^$all
 ||onfize-onzeni.uscluster.com^$all
+||onfize-onzeon.cainus.teradatadmc.com^$all
 ||onfize-onzeon.uscluster.com^$all
 ||onfize-onzese.cainus.teradatadmc.com^$all
 ||onfize-onzese.uscluster.com^$all
@@ -439369,6 +439374,7 @@
 ||onfize-seth.uscluster.com^$all
 ||onfize-setw.cainus.teradatadmc.com^$all
 ||onfize-setw.uscluster.com^$all
+||onfize-seze.cainus.teradatadmc.com^$all
 ||onfize-seze.uscluster.com^$all
 ||onfize-siei.cainus.teradatadmc.com^$all
 ||onfize-siei.uscluster.com^$all
@@ -439392,7 +439398,6 @@
 ||onfize-size.uscluster.com^$all
 ||onfize-thei.cainus.teradatadmc.com^$all
 ||onfize-thei.uscluster.com^$all
-||onfize-thfi.cainus.teradatadmc.com^$all
 ||onfize-thfi.uscluster.com^$all
 ||onfize-thfo.cainus.teradatadmc.com^$all
 ||onfize-thfo.uscluster.com^$all
@@ -439428,10 +439433,9 @@
 ||onfize-twfoei.cainus.teradatadmc.com^$all
 ||onfize-twfoei.uscluster.com^$all
 ||onfize-twfofi.cainus.teradatadmc.com^$all
-||onfize-twfofi.uscluster.com^$all
 ||onfize-twfofo.cainus.teradatadmc.com^$all
 ||onfize-twfofo.uscluster.com^$all
-||onfize-twfoni.cainus.teradatadmc.com^$all
+||onfize-twfoni.uscluster.com^$all
 ||onfize-twfoon.cainus.teradatadmc.com^$all
 ||onfize-twfoon.uscluster.com^$all
 ||onfize-twfose.cainus.teradatadmc.com^$all
@@ -439457,8 +439461,6 @@
 ||onfize-twonni.cainus.teradatadmc.com^$all
 ||onfize-twonni.uscluster.com^$all
 ||onfize-twonon.cainus.teradatadmc.com^$all
-||onfize-twonon.uscluster.com^$all
-||onfize-twonse.cainus.teradatadmc.com^$all
 ||onfize-twonse.uscluster.com^$all
 ||onfize-twonsi.cainus.teradatadmc.com^$all
 ||onfize-twonsi.uscluster.com^$all
@@ -439498,6 +439500,7 @@
 ||onfize-twtw.cainus.teradatadmc.com^$all
 ||onfize-twtwei.cainus.teradatadmc.com^$all
 ||onfize-twtwei.uscluster.com^$all
+||onfize-twtwfi.cainus.teradatadmc.com^$all
 ||onfize-twtwfi.uscluster.com^$all
 ||onfize-twtwfo.cainus.teradatadmc.com^$all
 ||onfize-twtwfo.uscluster.com^$all
@@ -439516,6 +439519,7 @@
 ||onfize-twtw.uscluster.com^$all
 ||onfize-twtwze.cainus.teradatadmc.com^$all
 ||onfize-twtwze.uscluster.com^$all
+||onfize-twze.cainus.teradatadmc.com^$all
 ||onfize-twzeei.cainus.teradatadmc.com^$all
 ||onfize-twzeei.uscluster.com^$all
 ||onfize-twzefi.cainus.teradatadmc.com^$all
@@ -439565,6 +439569,7 @@
 ||onfose-fifi.rucluster.net^$all
 ||onfose-fifo.m.teradatadmc.com^$all
 ||onfose-fifo.rucluster.net^$all
+||onfose-fi.m.teradatadmc.com^$all
 ||onfose-fini.m.teradatadmc.com^$all
 ||onfose-fini.rucluster.net^$all
 ||onfose-fion.m.teradatadmc.com^$all
@@ -439581,7 +439586,6 @@
 ||onfose-fize.m.teradatadmc.com^$all
 ||onfose-fize.rucluster.net^$all
 ||onfose-foei.m.teradatadmc.com^$all
-||onfose-foei.rucluster.net^$all
 ||onfose-fofi.m.teradatadmc.com^$all
 ||onfose-fofi.rucluster.net^$all
 ||onfose-fofo.m.teradatadmc.com^$all
@@ -439624,6 +439628,7 @@
 ||onfose-nitw.rucluster.net^$all
 ||onfose-nize.m.teradatadmc.com^$all
 ||onfose-nize.rucluster.net^$all
+||onfose-oneiei.m.teradatadmc.com^$all
 ||onfose-oneiei.rucluster.net^$all
 ||onfose-oneifi.m.teradatadmc.com^$all
 ||onfose-oneifi.rucluster.net^$all
@@ -439667,6 +439672,7 @@
 ||onfose-onfitw.rucluster.net^$all
 ||onfose-onfize.m.teradatadmc.com^$all
 ||onfose-onfize.rucluster.net^$all
+||onfose-onfoei.m.teradatadmc.com^$all
 ||onfose-onfoei.rucluster.net^$all
 ||onfose-onfofi.m.teradatadmc.com^$all
 ||onfose-onfofi.rucluster.net^$all
@@ -439708,7 +439714,6 @@
 ||onfose-onnith.m.teradatadmc.com^$all
 ||onfose-onnith.rucluster.net^$all
 ||onfose-onnitw.m.teradatadmc.com^$all
-||onfose-onnitw.rucluster.net^$all
 ||onfose-onnize.m.teradatadmc.com^$all
 ||onfose-onnize.rucluster.net^$all
 ||onfose-ononei.m.teradatadmc.com^$all
@@ -439723,7 +439728,6 @@
 ||onfose-ononon.m.teradatadmc.com^$all
 ||onfose-ononon.rucluster.net^$all
 ||onfose-onon.rucluster.net^$all
-||onfose-ononse.m.teradatadmc.com^$all
 ||onfose-ononse.rucluster.net^$all
 ||onfose-ononsi.m.teradatadmc.com^$all
 ||onfose-ononsi.rucluster.net^$all
@@ -439762,12 +439766,14 @@
 ||onfose-onsifi.rucluster.net^$all
 ||onfose-onsifo.m.teradatadmc.com^$all
 ||onfose-onsifo.rucluster.net^$all
+||onfose-onsi.m.teradatadmc.com^$all
 ||onfose-onsini.m.teradatadmc.com^$all
 ||onfose-onsini.rucluster.net^$all
 ||onfose-onsion.m.teradatadmc.com^$all
 ||onfose-onsion.rucluster.net^$all
 ||onfose-onsi.rucluster.net^$all
 ||onfose-onsise.m.teradatadmc.com^$all
+||onfose-onsise.rucluster.net^$all
 ||onfose-onsisi.m.teradatadmc.com^$all
 ||onfose-onsisi.rucluster.net^$all
 ||onfose-onsith.m.teradatadmc.com^$all
@@ -439798,13 +439804,13 @@
 ||onfose-onthtw.rucluster.net^$all
 ||onfose-onthze.m.teradatadmc.com^$all
 ||onfose-onthze.rucluster.net^$all
+||onfose-ontwei.m.teradatadmc.com^$all
 ||onfose-ontwei.rucluster.net^$all
 ||onfose-ontwfi.m.teradatadmc.com^$all
 ||onfose-ontwfi.rucluster.net^$all
 ||onfose-ontwfo.m.teradatadmc.com^$all
 ||onfose-ontwfo.rucluster.net^$all
 ||onfose-ontw.m.teradatadmc.com^$all
-||onfose-ontwni.m.teradatadmc.com^$all
 ||onfose-ontwni.rucluster.net^$all
 ||onfose-ontwon.m.teradatadmc.com^$all
 ||onfose-ontwon.rucluster.net^$all
@@ -439821,6 +439827,7 @@
 ||onfose-ontwze.rucluster.net^$all
 ||onfose-onzeei.m.teradatadmc.com^$all
 ||onfose-onzeei.rucluster.net^$all
+||onfose-onzefi.m.teradatadmc.com^$all
 ||onfose-onzefi.rucluster.net^$all
 ||onfose-onzefo.m.teradatadmc.com^$all
 ||onfose-onzefo.rucluster.net^$all
@@ -439868,7 +439875,6 @@
 ||onfose-sifi.rucluster.net^$all
 ||onfose-sifo.m.teradatadmc.com^$all
 ||onfose-sifo.rucluster.net^$all
-||onfose-si.m.teradatadmc.com^$all
 ||onfose-sini.m.teradatadmc.com^$all
 ||onfose-sini.rucluster.net^$all
 ||onfose-sion.m.teradatadmc.com^$all
@@ -439888,6 +439894,7 @@
 ||onfose-thei.rucluster.net^$all
 ||onfose-thfi.m.teradatadmc.com^$all
 ||onfose-thfi.rucluster.net^$all
+||onfose-thfo.m.teradatadmc.com^$all
 ||onfose-thfo.rucluster.net^$all
 ||onfose-th.m.teradatadmc.com^$all
 ||onfose-thni.m.teradatadmc.com^$all
@@ -439902,6 +439909,7 @@
 ||onfose-thth.m.teradatadmc.com^$all
 ||onfose-thth.rucluster.net^$all
 ||onfose-thtw.m.teradatadmc.com^$all
+||onfose-thtw.rucluster.net^$all
 ||onfose-thze.m.teradatadmc.com^$all
 ||onfose-thze.rucluster.net^$all
 ||onfose-twei.m.teradatadmc.com^$all
@@ -439919,7 +439927,6 @@
 ||onfose-twfize.m.teradatadmc.com^$all
 ||onfose-twfize.rucluster.net^$all
 ||onfose-twfoei.m.teradatadmc.com^$all
-||onfose-twfoei.rucluster.net^$all
 ||onfose-twfofi.m.teradatadmc.com^$all
 ||onfose-twfofi.rucluster.net^$all
 ||onfose-twfofo.m.teradatadmc.com^$all
@@ -440033,11 +440040,13 @@
 ||onfose-twzeth.m.teradatadmc.com^$all
 ||onfose-twzeth.rucluster.net^$all
 ||onfose-twzetw.m.teradatadmc.com^$all
+||onfose-twzetw.rucluster.net^$all
 ||onfose-twzeze.m.teradatadmc.com^$all
 ||onfose-twzeze.rucluster.net^$all
 ||onfose-ze.m.teradatadmc.com^$all
 ||onfose-ze.rucluster.net^$all
 ||onfosi-oneiei.cncluster.net^$all
+||onfosi-oneiei.n.teradatadmc.com^$all
 ||onfosi-oneifi.cncluster.net^$all
 ||onfosi-oneifi.n.teradatadmc.com^$all
 ||onfosi-oneifo.cncluster.net^$all
@@ -440159,7 +440168,6 @@
 ||onfosi-onsiei.cncluster.net^$all
 ||onfosi-onsiei.n.teradatadmc.com^$all
 ||onfosi-onsifi.cncluster.net^$all
-||onfosi-onsifi.n.teradatadmc.com^$all
 ||onfosi-onsifo.cncluster.net^$all
 ||onfosi-onsifo.n.teradatadmc.com^$all
 ||onfosi-onsini.cncluster.net^$all
@@ -440173,6 +440181,7 @@
 ||onfosi-onsith.cncluster.net^$all
 ||onfosi-onsith.n.teradatadmc.com^$all
 ||onfosi-onsitw.cncluster.net^$all
+||onfosi-onsitw.n.teradatadmc.com^$all
 ||onfosi-onsize.cncluster.net^$all
 ||onfosi-onsize.n.teradatadmc.com^$all
 ||onfosi-onthei.cncluster.net^$all
@@ -440190,6 +440199,7 @@
 ||onfosi-onthsi.cncluster.net^$all
 ||onfosi-onthsi.n.teradatadmc.com^$all
 ||onfosi-onthth.cncluster.net^$all
+||onfosi-onthth.n.teradatadmc.com^$all
 ||onfosi-onthtw.cncluster.net^$all
 ||onfosi-onthtw.n.teradatadmc.com^$all
 ||onfosi-onthze.cncluster.net^$all
@@ -440232,9 +440242,11 @@
 ||onfosi-onzeth.n.teradatadmc.com^$all
 ||onfosi-onzetw.cncluster.net^$all
 ||onfosi-onzetw.n.teradatadmc.com^$all
+||onfosi-onzeze.cncluster.net^$all
 ||onfosi-onzeze.n.teradatadmc.com^$all
 ||onfosi-twfifo.cncluster.net^$all
 ||onfosi-twfifo.n.teradatadmc.com^$all
+||onfosi-twfion.cncluster.net^$all
 ||onfosi-twfion.n.teradatadmc.com^$all
 ||onfosi-twfith.cncluster.net^$all
 ||onfosi-twfith.n.teradatadmc.com^$all
@@ -440247,6 +440259,7 @@
 ||onfosi-twfofi.cncluster.net^$all
 ||onfosi-twfofi.n.teradatadmc.com^$all
 ||onfosi-twfofo.cncluster.net^$all
+||onfosi-twfofo.n.teradatadmc.com^$all
 ||onfosi-twfoni.cncluster.net^$all
 ||onfosi-twfoni.n.teradatadmc.com^$all
 ||onfosi-twfoon.cncluster.net^$all
@@ -440278,6 +440291,7 @@
 ||onfosi-twonth.cncluster.net^$all
 ||onfosi-twonth.n.teradatadmc.com^$all
 ||onfosi-twontw.cncluster.net^$all
+||onfosi-twontw.n.teradatadmc.com^$all
 ||onfosi-twonze.cncluster.net^$all
 ||onfosi-twonze.n.teradatadmc.com^$all
 ||onfosi-twthei.cncluster.net^$all
@@ -440287,10 +440301,10 @@
 ||onfosi-twthfo.cncluster.net^$all
 ||onfosi-twthfo.n.teradatadmc.com^$all
 ||onfosi-twthni.cncluster.net^$all
-||onfosi-twthni.n.teradatadmc.com^$all
 ||onfosi-twthon.cncluster.net^$all
 ||onfosi-twthon.n.teradatadmc.com^$all
 ||onfosi-twthse.cncluster.net^$all
+||onfosi-twthse.n.teradatadmc.com^$all
 ||onfosi-twthsi.cncluster.net^$all
 ||onfosi-twthsi.n.teradatadmc.com^$all
 ||onfosi-twthth.cncluster.net^$all
@@ -440322,7 +440336,6 @@
 ||onfosi-twzeei.cncluster.net^$all
 ||onfosi-twzeei.n.teradatadmc.com^$all
 ||onfosi-twzefi.cncluster.net^$all
-||onfosi-twzefi.n.teradatadmc.com^$all
 ||onfosi-twzefo.cncluster.net^$all
 ||onfosi-twzefo.n.teradatadmc.com^$all
 ||onfosi-twzeni.cncluster.net^$all
@@ -440351,13 +440364,13 @@
 ||onfosi-zeeion.n.teradatadmc.com^$all
 ||onfosi-zeeise.cncluster.net^$all
 ||onfosi-zeeise.n.teradatadmc.com^$all
+||onfosi-zeeisi.cncluster.net^$all
 ||onfosi-zeeisi.n.teradatadmc.com^$all
 ||onfosi-zeeith.cncluster.net^$all
 ||onfosi-zeeith.n.teradatadmc.com^$all
 ||onfosi-zeeitw.cncluster.net^$all
 ||onfosi-zeeitw.n.teradatadmc.com^$all
 ||onfosi-zeeize.cncluster.net^$all
-||onfosi-zeeize.n.teradatadmc.com^$all
 ||onfosi-zefiei.cncluster.net^$all
 ||onfosi-zefiei.n.teradatadmc.com^$all
 ||onfosi-zefifi.cncluster.net^$all
@@ -440369,6 +440382,7 @@
 ||onfosi-zefion.cncluster.net^$all
 ||onfosi-zefion.n.teradatadmc.com^$all
 ||onfosi-zefise.cncluster.net^$all
+||onfosi-zefise.n.teradatadmc.com^$all
 ||onfosi-zefisi.cncluster.net^$all
 ||onfosi-zefisi.n.teradatadmc.com^$all
 ||onfosi-zefith.cncluster.net^$all
@@ -440388,13 +440402,11 @@
 ||onfosi-zefoon.cncluster.net^$all
 ||onfosi-zefoon.n.teradatadmc.com^$all
 ||onfosi-zefose.cncluster.net^$all
-||onfosi-zefose.n.teradatadmc.com^$all
 ||onfosi-zefosi.cncluster.net^$all
 ||onfosi-zefosi.n.teradatadmc.com^$all
 ||onfosi-zefoth.cncluster.net^$all
 ||onfosi-zefoth.n.teradatadmc.com^$all
 ||onfosi-zefotw.cncluster.net^$all
-||onfosi-zefotw.n.teradatadmc.com^$all
 ||onfosi-zefoze.cncluster.net^$all
 ||onfosi-zefoze.n.teradatadmc.com^$all
 ||onfosi-zeniei.cncluster.net^$all
@@ -440426,7 +440438,6 @@
 ||onfosi-zeonni.cncluster.net^$all
 ||onfosi-zeonni.n.teradatadmc.com^$all
 ||onfosi-zeonon.cncluster.net^$all
-||onfosi-zeonon.n.teradatadmc.com^$all
 ||onfosi-zeonse.cncluster.net^$all
 ||onfosi-zeonse.n.teradatadmc.com^$all
 ||onfosi-zeonsi.cncluster.net^$all
@@ -440446,7 +440457,6 @@
 ||onfosi-zeseni.cncluster.net^$all
 ||onfosi-zeseni.n.teradatadmc.com^$all
 ||onfosi-zeseon.cncluster.net^$all
-||onfosi-zeseon.n.teradatadmc.com^$all
 ||onfosi-zesese.cncluster.net^$all
 ||onfosi-zesese.n.teradatadmc.com^$all
 ||onfosi-zesesi.cncluster.net^$all
@@ -440499,6 +440509,7 @@
 ||onfosi-zethze.n.teradatadmc.com^$all
 ||onfosi-zetwei.cncluster.net^$all
 ||onfosi-zetwei.n.teradatadmc.com^$all
+||onfosi-zetwfi.cncluster.net^$all
 ||onfosi-zetwfi.n.teradatadmc.com^$all
 ||onfosi-zetwfo.cncluster.net^$all
 ||onfosi-zetwfo.n.teradatadmc.com^$all
@@ -440526,6 +440537,7 @@
 ||openapi.geo2.op-mobile.opera.com^$all
 ||openapi-id.op-mobile.opera.com^$all
 ||openapi-in.op-mobile.opera.com^$all
+||openapi.op-mobile.opera.com^$all
 ||op.mykonf.com^$all
 ||opticien24.eulerian.net^$all
 ||optimisation.coop.co.uk^$all
@@ -440537,6 +440549,7 @@
 ||oracle.tt.omtrdc.net^$all
 ||orellfuessli-ch01.wt-eu02.net^$all
 ||osimg.universalorlando.com^$all
+||oslogs.umeng.com^$all
 ||oslogs.umeng.com.gds.alibabadns.com^$all
 ||osn-cirrus.cas.org^$all
 ||otfur.craneandcanopy.com^$all
@@ -440550,11 +440563,9 @@
 ||outbound-240.aoscmt.com^$all
 ||outbound-241.aoscmt.com^$all
 ||outbound-242.aoscmt.com^$all
-||outbound-243.aoscmt.com^$all
 ||outbound-244.aoscmt.com^$all
 ||outbound-245.aoscmt.com^$all
 ||outfitter01.wt-eu02.net^$all
-||outreach.jccc.edu^$all
 ||outspot2-sg.feednews.com^$all
 ||outspot-ams.feednews.com^$all
 ||outspot-ams.op-mobile.opera.com^$all
@@ -440568,7 +440579,6 @@
 ||p543.inquirer.com^$all
 ||p769.wgal.com^$all
 ||p83kn6q988n2.customer.permutive.app^$all
-||p8dn7fp1liosd47cq1r3sb455.litix.io^$all
 ||pafms.ocbc.com^$all
 ||pafpro.artlist.io^$all
 ||page.bsigroup.com^$all
@@ -440602,7 +440612,6 @@
 ||partners.saatva.com^$all
 ||partnerstack.lusha.com^$all
 ||partners.taxdome.com^$all
-||partners.triplegaffiliates.com^$all
 ||partnersuccessmetrics.cisco.com^$all
 ||paydirekt-de01.wt-eu02.net^$all
 ||pb-hofmann-es.eulerian.net^$all
@@ -440614,15 +440623,15 @@
 ||pbs-cache.at.cbsi.com^$all
 ||pcdstm.petbarn.com.au^$all
 ||p.chalkie.ai^$all
-||pci.browser-intake-datadoghq.com^$all
 ||pcuud.replacements.com^$all
 ||pd.fishisdata.com^$all
 ||pdmsmrt.buick.com^$all
 ||pdmsmrt.cadillaccanada.ca^$all
-||pdmsmrt.cadillac.com^$all
 ||pdmsmrt.chevrolet.ca^$all
+||pdmsmrt.chevrolet.com^$all
 ||pdmsmrt.gmccanada.ca^$all
 ||pdmsmrt.gmc.com^$all
+||pdp1.pdpaola.com^$all
 ||pdr.eve.sonyentertainmentnetwork.com^$all
 ||pds-app-cn-beijing.cn-beijing.log.aliyuncs.com^$all
 ||peahn.modlily.com^$all
@@ -440640,7 +440649,6 @@
 ||permutive.gq.com^$all
 ||permutive.gq-magazine.co.uk^$all
 ||permutive.newyorker.com^$all
-||permutive.pitchfork.com^$all
 ||permutive.tatler.com^$all
 ||permutive.teenvogue.com^$all
 ||permutive.vanityfair.com^$all
@@ -440691,7 +440699,6 @@
 ||pg.everydayme.com.ph^$all
 ||pg.everydayme.hu^$all
 ||pg.everydayme.pl^$all
-||pg.fi.pampers.com^$all
 ||pg.for-me-online.de^$all
 ||pg.fr.pampers.com^$all
 ||pg.gillette.com.tr^$all
@@ -440717,6 +440724,7 @@
 ||pg.pampers.com.hr^$all
 ||pg.pampers.com.ng^$all
 ||pg.pampers.com.vn^$all
+||pg.pampers.cz^$all
 ||pg.pampers-egypt.com^$all
 ||pg.pampers.fi^$all
 ||pg.pampers.gr^$all
@@ -440770,6 +440778,7 @@
 ||pjskq.kendrascott.com^$all
 ||pk8n57.fnac.com^$all
 ||pkc5.hardrockhoteltenerife.com^$all
+||pkimbc.bestsecret.com^$all
 ||pks5.hallokanarischeinseln.com^$all
 ||pl01.owen.prolitteris.ch^$all
 ||pl02.owen.prolitteris.ch^$all
@@ -440784,6 +440793,7 @@
 ||pmngv.veronicabeard.com^$all
 ||pmrp.wordmint.com^$all
 ||pmu-rr.eulerian.net^$all
+||pndqb.scentiment.com^$all
 ||p.nowbookit.com^$all
 ||pnz5.ahojkanarskeostrovy.com^$all
 ||poeleaboismaison.eulerian.net^$all
@@ -440794,7 +440804,9 @@
 ||poolc48g9d5g.airspace-cdn.cbsivideo.com^$all
 ||poolc705h3fg.airspace-cdn.cbsivideo.com^$all
 ||poolc8gaee84.airspace-cdn.cbsivideo.com^$all
+||poolcabe1d37.airspace-cdn.cbsivideo.com^$all
 ||poolcabe1d37.airspace-f.cbsivideo.com^$all
+||poolcabe1d37.as.ns1.cbsivideo.com^$all
 ||poolcb55gdf8.airspace-cdn.cbsivideo.com^$all
 ||poolcc8bb4ch.airspace-cdn.cbsivideo.com^$all
 ||poolce56h900.airspace-cdn.cbsivideo.com^$all
@@ -440811,11 +440823,11 @@
 ||poseidon.cbssports.com^$all
 ||poseidon.prod.nativeapps.cbssports.cloud^$all
 ||postal-rprox.ticombo.com^$all
+||postat01.webtrekk.net^$all
 ||post.cybsafe.co^$all
 ||pov.spectrum.net^$all
 ||pozdl.bigfigmattress.com^$all
 ||pp-ar01.da1.us.criteo.net^$all
-||pp-ar01.fr3.eu.criteo.net^$all
 ||pp-ar01.nl3.eu.criteo.net^$all
 ||pp-ar01.us5.us.criteo.net^$all
 ||pp-ar02.da1.us.criteo.net^$all
@@ -440837,6 +440849,8 @@
 ||pphvl.negativeunderwear.com^$all
 ||ppp7.destinia.kr^$all
 ||pp.promocionesfarma.com^$all
+||pp.promofarma.com^$all
+||pp-re01.jp2.as.criteo.net^$all
 ||pp-re01.sg1.as.criteo.net^$all
 ||pp-re02.jp2.as.criteo.net^$all
 ||pp-re02.sg1.as.criteo.net^$all
@@ -440852,6 +440866,7 @@
 ||pp-ta01.jp2.as.criteo.net^$all
 ||pp-ta01.sg1.as.criteo.net^$all
 ||pp-ta02.jp2.as.criteo.net^$all
+||pp-ta02.sg1.as.criteo.net^$all
 ||pp-za01.da1.us.criteo.net^$all
 ||pp-za01.fr3.eu.criteo.net^$all
 ||pp-za01.nl3.eu.criteo.net^$all
@@ -440880,8 +440895,8 @@
 ||private.roche.com^$all
 ||prj-wuying-mobile.cn-hangzhou.log.aliyuncs.com^$all
 ||prj-wuying-mobile-sg.ap-southeast-1.log.aliyuncs.com^$all
+||prod.chatsi.app^$all
 ||prod-citadel.chaperone.lumindigitalhosting.com^$all
-||prod-coastal.chaperone.lumindigitalhosting.com^$all
 ||produban.tt.omtrdc.net^$all
 ||product.opera-api.com^$all
 ||productpilot01.webtrekk.net^$all
@@ -440893,22 +440908,27 @@
 ||proj-xtrace-3d408a16b0f9bb39e477e8c4c494514e-cn-hangzhou.cn-hangzhou.log.aliyuncs.com^$all
 ||proj-xtrace-7e235817c9b9381c22d8b743908d469f-cn-beijing.cn-beijing.log.aliyuncs.com^$all
 ||proj-xtrace-84d7146baaf784d9e81ce1e54c4b6966-cn-hangzhou.cn-hangzhou.log.aliyuncs.com^$all
+||proj-xtrace-928a6a1d5044f4578a3fff517929c4e-cn-hangzhou.cn-hangzhou.log.aliyuncs.com^$all
 ||prolabs.actonservice.com^$all
 ||promo.skf.com^$all
 ||promos.trustedtours.com^$all
 ||prope04b7009.airspace-cdn.cbsivideo.com^$all
 ||prope0a9a23a.airspace-cdn.cbsivideo.com^$all
+||prope0ccb7b8.as.ns1.cbsivideo.com^$all
 ||prope1gd94gh.airspace-cdn.cbsivideo.com^$all
 ||prope22dad44.airspace-cdn.cbsivideo.com^$all
+||prope2ed757f.as.ns1.cbsivideo.com^$all
 ||prope34d46hh.airspace-cdn.cbsivideo.com^$all
+||prope3dc3a3a.airspace-cdn.cbsivideo.com^$all
 ||prope3hfabd1.airspace-cdn.cbsivideo.com^$all
+||prope3hfabd1.as.ns1.cbsivideo.com^$all
 ||prope425599b.airspace-cdn.cbsivideo.com^$all
 ||prope4528e7b.airspace-cdn.cbsivideo.com^$all
 ||prope4aef62b.airspace-cdn.cbsivideo.com^$all
+||prope4dgbgc6.as.ns1.cbsivideo.com^$all
 ||prope4ff9ca9.airspace-cdn.cbsivideo.com^$all
 ||prope51dad9g.airspace-cdn.cbsivideo.com^$all
 ||prope540c5hc.airspace-cdn.cbsivideo.com^$all
-||prope540c5hc.as.ns1.cbsivideo.com^$all
 ||prope66bd35h.airspace-cdn.cbsivideo.com^$all
 ||prope6b7582a.airspace-cdn.cbsivideo.com^$all
 ||prope6b7582a.as.ns1.cbsivideo.com^$all
@@ -440918,17 +440938,19 @@
 ||prope7c6cfa7.airspace-cdn.cbsivideo.com^$all
 ||prope7fa4bga.airspace-cdn.cbsivideo.com^$all
 ||prope8326fdd.airspace-cdn.cbsivideo.com^$all
-||prope8326fdd.as.ns1.cbsivideo.com^$all
 ||prope83hff7h.airspace-cdn.cbsivideo.com^$all
 ||prope89e5796.airspace-cdn.cbsivideo.com^$all
 ||prope8a9gch5.airspace-cdn.cbsivideo.com^$all
 ||prope8d9a721.airspace-cdn.cbsivideo.com^$all
+||prope92f627g.airspace-cdn.cbsivideo.com^$all
 ||prope92f627g.as.ns1.cbsivideo.com^$all
 ||prope9820451.airspace-cdn.cbsivideo.com^$all
 ||prope9820451.as.ns1.cbsivideo.com^$all
+||prope9c34h36.as.ns1.cbsivideo.com^$all
 ||prope9c4c6dg.airspace-cdn.cbsivideo.com^$all
 ||prope9cbe707.airspace-cdn.cbsivideo.com^$all
 ||prope9cbe707.as.ns1.cbsivideo.com^$all
+||propea664d07.airspace-cdn.cbsivideo.com^$all
 ||propea66a59a.airspace-cdn.cbsivideo.com^$all
 ||propeac87ggc.airspace-cdn.cbsivideo.com^$all
 ||propeac9aece.airspace-cdn.cbsivideo.com^$all
@@ -440936,27 +440958,34 @@
 ||propeb5g548e.airspace-cdn.cbsivideo.com^$all
 ||propebd0a8cc.airspace-cdn.cbsivideo.com^$all
 ||propebe5deb2.airspace-cdn.cbsivideo.com^$all
+||propebe5deb2.as.ns1.cbsivideo.com^$all
 ||propebh81d9h.airspace-cdn.cbsivideo.com^$all
 ||propebh81d9h.as.ns1.cbsivideo.com^$all
 ||propecc90deb.airspace-cdn.cbsivideo.com^$all
 ||propechdaac9.airspace-cdn.cbsivideo.com^$all
+||propechdaac9.as.ns1.cbsivideo.com^$all
+||proped7cc3g9.as.ns1.cbsivideo.com^$all
 ||proped99a74e.airspace-cdn.cbsivideo.com^$all
-||proped99a74e.as.ns1.cbsivideo.com^$all
+||propede7652e.as.ns1.cbsivideo.com^$all
 ||propee2cac0h.airspace-cdn.cbsivideo.com^$all
 ||propee33f9c2.airspace-cdn.cbsivideo.com^$all
 ||propee33f9c2-samsung.vtg.paramount.tech^$all
 ||propee3658c2.airspace-cdn.cbsivideo.com^$all
-||propee52d57h.airspace-cdn.cbsivideo.com^$all
+||propee3658c2.as.ns1.cbsivideo.com^$all
+||propee52d57h.as.ns1.cbsivideo.com^$all
 ||propee58h8h3.airspace-cdn.cbsivideo.com^$all
 ||propee7hd8c6.airspace-cdn.cbsivideo.com^$all
 ||propee88gagh.airspace-cdn.cbsivideo.com^$all
 ||propeeg34a90.airspace-cdn.cbsivideo.com^$all
 ||propeeg34a90.as.ns1.cbsivideo.com^$all
+||propeeg8021b.as.ns1.cbsivideo.com^$all
+||propef179e30.airspace-cdn.cbsivideo.com^$all
 ||propef179e30.as.ns1.cbsivideo.com^$all
 ||propefe9ga3a.airspace-f.cbsivideo.com^$all
 ||propeffbb28g.airspace-cdn.cbsivideo.com^$all
 ||propeffbb28g.as.ns1.cbsivideo.com^$all
 ||propeg8ac13e.airspace-cdn.cbsivideo.com^$all
+||propegbdc6a6.as.ns1.cbsivideo.com^$all
 ||propegee6b85.airspace-cdn.cbsivideo.com^$all
 ||propeh0b7afd.airspace-cdn.cbsivideo.com^$all
 ||propeh0b7afd.as.ns1.cbsivideo.com^$all
@@ -440976,6 +441005,7 @@
 ||prx6.destinia.ch^$all
 ||p.s.360.cn^$all
 ||psaqr.rebag.com^$all
+||psbiaf.converse.com^$all
 ||psiseminars.actonsoftware.com^$all
 ||psnen.resilia.shop^$all
 ||p-so-ama-dce-141z.eastus2-1.handler.control.monitor.azure.com^$all
@@ -440990,6 +441020,7 @@
 ||pub14054053604224.s.adx.opera.com^$all
 ||pub14325680870272.s.adx.opera.com^$all
 ||pub14325868780224.s.adx.opera.com^$all
+||pub14352861568640.s.adx.opera.com^$all
 ||pub14353181891968.s.adx.opera.com^$all
 ||pub14364415472896.s.adx.opera.com^$all
 ||pub14697364338304.b-us.rtbscale.com^$all
@@ -441006,6 +441037,7 @@
 ||pulsar.ebay.fr^$all
 ||pulsar.ebay.ie^$all
 ||pulsar.ebay.it^$all
+||puma01.webtrekk.net^$all
 ||purchasingpower.tt.omtrdc.net^$all
 ||pure1.b2b-mail.net^$all
 ||pure2.b2b-mail.net^$all
@@ -441028,7 +441060,6 @@
 ||q777.sfchronicle.com^$all
 ||q8llt6ceiveu67hld4qjqn19c.litix.io^$all
 ||qaeka.bluenile.com^$all
-||qal0.destinia.gr^$all
 ||qatarcentral-0.in.ai.monitor.azure.com^$all
 ||qatarcentral-0.in.applicationinsights.azure.com^$all
 ||qbrth.ezcontacts.com^$all
@@ -441080,6 +441111,7 @@
 ||r2.ea.eulerian.fr^$all
 ||r2.ea.eulerian.net^$all
 ||r2kt3s7m.mercury.com^$all
+||r451.jamanetwork.com^$all
 ||r4wgmm9q.skillshare.com^$all
 ||r541.houstonchronicle.com^$all
 ||r5ovdkei484nkv476ga0nbnhh.litix.io^$all
@@ -441104,7 +441136,6 @@
 ||rba-screen.healthsafe-id.com^$all
 ||rbbxml4z.babylist.com^$all
 ||rbhc75jn.mixbook.com^$all
-||rbhm1ssc.travismathew.com^$all
 ||rbj3smbh.lg.com^$all
 ||rbm5jy38.kalahariresorts.com^$all
 ||rb.nutrafol.com^$all
@@ -441148,6 +441179,7 @@
 ||refer.cinemark.com^$all
 ||refer.crocs.com^$all
 ||refer.discover.com^$all
+||refer.dna.ancestry.com^$all
 ||refer.frontgate.com^$all
 ||refer.lanebryant.com^$all
 ||refer.lmcu.org^$all
@@ -441244,10 +441276,9 @@
 ||returnpath.pgaofamericagolf.com^$all
 ||returnpath.thepgaofamerica.com^$all
 ||revoltmedia.demdex.net^$all
-||rew3dhgd.avg.com^$all
 ||rf0k5s4e.ferryhopper.com^$all
-||rh5i.tradingsat.com^$all
 ||rhus.tt.omtrdc.net^$all
+||rhvlk.trinaturk.com^$all
 ||ribbf.511tactical.com^$all
 ||ricohusa.demdex.net^$all
 ||ricohusa.tt.omtrdc.net^$all
@@ -441260,6 +441291,7 @@
 ||rlcar.thrivemarket.com^$all
 ||rldcr.madeincookware.com^$all
 ||rle58594.helixsleep.com^$all
+||rlftd.staples.com^$all
 ||rlodt7hp.legalzoom.com^$all
 ||r.macrosfirst.com^$all
 ||r.marqii.com^$all
@@ -441270,7 +441302,6 @@
 ||rmt.homedepot.com.mx^$all
 ||rm-v.criteo.com^$all
 ||rm-v.da1.us.criteo.com^$all
-||rm-v.nl3.eu.criteo.com^$all
 ||rm-v.us5.us.criteo.com^$all
 ||rmztc.bostonscally.com^$all
 ||rn62czox.performancegolf.com^$all
@@ -441285,6 +441316,7 @@
 ||rp.circleback.ai^$all
 ||rpkrt.getcasely.com^$all
 ||rpt.kidsfootlocker.com^$all
+||rqbdyk.evo.com^$all
 ||rqnn.funjet.com^$all
 ||rregvw1t.allegiantair.com^$all
 ||rs8mplnf.liquid-iv.com^$all
@@ -441294,12 +441326,12 @@
 ||rt8cfew9.thuma.co^$all
 ||rtb.da1.us.criteo.com^$all
 ||rtb.fr3.eu.criteo.com^$all
-||rtb.jp2.as.criteo.com^$all
 ||rtb.nl3.eu.criteo.com^$all
 ||rtb.sg1.as.criteo.com^$all
 ||rtb.us5.us.criteo.com^$all
 ||r.teclazo.com^$all
 ||r.ticketsonsale.com^$all
+||rtl.vgwort-de.2cnt.net^$all
 ||rt.newswire.ca^$all
 ||rt.ns1p.net^$all
 ||rts1.eulerian.com^$all
@@ -441309,11 +441341,13 @@
 ||rt.services.visualstudio.com^$all
 ||r.typesafe.ai^$all
 ||ru0jkms3.quill.com^$all
+||rudderapi.1mg.com^$all
 ||rup5.destinia.ru^$all
 ||ru.tracker-api.my.com^$all
 ||rv5zhgv2.norton.com^$all
 ||rvvnicjx82ly.customer.permutive.app^$all
 ||rvz9.destinia.co.ro^$all
+||rwfewgz5.nationalparks.org^$all
 ||rwmv4x7h.simplepractice.com^$all
 ||rxuy8w3m.warbyparker.com^$all
 ||ryfw5nvu.avast.com^$all
@@ -441325,6 +441359,7 @@
 ||s1097967772.hs.eloqua.com^$all
 ||s1107300821.hs.eloqua.com^$all
 ||s113755760.hs.eloqua.com^$all
+||s1145.hs.eloqua.com^$all
 ||s1168626303.hs.eloqua.com^$all
 ||s1194310.hs.eloqua.com^$all
 ||s1209148949.hs.eloqua.com^$all
@@ -441349,6 +441384,7 @@
 ||s1550576449.hs.eloqua.com^$all
 ||s1555122525.hs.eloqua.com^$all
 ||s1575097598.hs.eloqua.com^$all
+||s1583749854.hs.eloqua.com^$all
 ||s161752090.hs.eloqua.com^$all
 ||s1632284857.hs.eloqua.com^$all
 ||s1701211846.hs.eloqua.com^$all
@@ -441372,7 +441408,6 @@
 ||s211.mcall.com^$all
 ||s220745253.hs.eloqua.com^$all
 ||s2376.hs.eloqua.com^$all
-||s2781377.hs.eloqua.com^$all
 ||s279295639.hs.eloqua.com^$all
 ||s279652.hs.eloqua.com^$all
 ||s290512336.hs.eloqua.com^$all
@@ -441438,6 +441473,7 @@
 ||saam.gumtree.com.au^$all
 ||saa.paramountplus.com^$all
 ||saa.pluto.tv^$all
+||saas-fe-monitor.cn-shanghai.log.aliyuncs.com^$all
 ||saa.tescomobile.com^$all
 ||s.aced.lacunads.com^$all
 ||sacra3hadh4b.airspace-cdn.cbsivideo.com^$all
@@ -441447,6 +441483,7 @@
 ||sadobe.falabella.com^$all
 ||sadobemarketing.boden.com^$all
 ||sadobemetrics.la-z-boy.com^$all
+||s.ads.getrtb.com^$all
 ||s-adx.geo2.op-mobile.opera.com^$all
 ||s.adx.opera.com^$all
 ||s-adx.op-mobile.opera.com^$all
@@ -441515,19 +441552,15 @@
 ||scjlpq.navitime.co.jp^$all
 ||sc.metrics-shell.com^$all
 ||scmetrics.shell.com^$all
-||sc.natwest.com^$all
 ||scnd.landsend.com^$all
 ||scode.randomhouse.com^$all
 ||scoyo.com.102.122.2o7.net^$all
-||sc.rbs.co.uk^$all
-||sc-report.tantanapp.com^$all
 ||scsmetrics.vodafone.it^$all
 ||sdacg.paulevansny.com^$all
 ||sdata.connection.com^$all
 ||sdata.wiley.com^$all
 ||sdc.aware.com.au^$all
 ||sdfif.birkenstock.com^$all
-||sdk1xyajs.data.kuiniuca.com^$all
 ||sdk-api-rf.apptracer.ru^$all
 ||sdk-logstore.cn-beijing.log.aliyuncs.com^$all
 ||sdk.look.360.cn^$all
@@ -441567,7 +441600,6 @@
 ||secure.enterpriseintelligence-24.com^$all
 ||secure.enterprisingoperation-7.com^$all
 ||secure-eu-cert.nmrodam.com^$all
-||secure-eu.nmrodam.com^$all
 ||secure-eu-uat.nmrodam.com^$all
 ||secure-fr.nmrodam.com^$all
 ||secure-fr.vtwenty.com^$all
@@ -441588,6 +441620,7 @@
 ||secure.intelligentdatawisdom.com^$all
 ||secure.intuition-agile-7.com^$all
 ||secure.intuitive-intuition.com^$all
+||secure-ire.nmrodam.com^$all
 ||secure-it.nmrodam.com^$all
 ||secure-it.vtwenty.com^$all
 ||secure-jio.imrworldwide.com^$all
@@ -441600,6 +441633,7 @@
 ||secure.perceptionastute7.com^$all
 ||secure.perceptive-innovation-ingenuity.com^$all
 ||secure.perk0mean.com^$all
+||secure.rock5rice.com^$all
 ||secure-sdk.nmrodam.com^$all
 ||secure-sdk.vtwenty.com^$all
 ||secure.smart-business-365.com^$all
@@ -441615,7 +441649,6 @@
 ||securetags.esri.com^$all
 ||secure.target.ihg.com^$all
 ||securetarget.nedbank.co.za^$all
-||secure.tent0mown.com^$all
 ||secure-th.nmrodam.com^$all
 ||secure.toll6kerb.com^$all
 ||securetracking.eaton.com^$all
@@ -441637,6 +441670,7 @@
 ||sedge.aeropostale.com^$all
 ||sedge.brooksbrothers.com^$all
 ||sedge.jcpenney.com^$all
+||sedge.luckybrand.com^$all
 ||sedge.nfl.com^$all
 ||s.edge.svr-algorix.com^$all
 ||seevibes-com.eulerian.net^$all
@@ -441720,6 +441754,7 @@
 ||shortest-route.com^$all
 ||shortform.pplus.paramount.tech^$all
 ||shortform.vtg.paramount.tech^$all
+||shorts.boston25news.com^$all
 ||shrm.demdex.net^$all
 ||s.h.seedtag.com^$all
 ||s.h.shigtrack.com^$all
@@ -441803,13 +441838,13 @@
 ||smetrics.bankofmelbourne.com.au^$all
 ||smetrics.bbb.org^$all
 ||smetrics.bbva.com.ar^$all
+||smetrics.bbva.com.co^$all
 ||smetrics.bbva.es^$all
 ||smetrics.bbva.mx^$all
 ||smetrics.bbvanet.com.mx^$all
 ||smetrics.bbva.pe^$all
 ||smetrics.bcbsm.com^$all
 ||smetrics.bcbsnc.com^$all
-||smetrics.beatsbydre.com^$all
 ||smetrics.belk.com^$all
 ||smetrics.beneplace.com^$all
 ||smetrics.bjs.com^$all
@@ -441821,6 +441856,7 @@
 ||smetrics.boostmobile.com^$all
 ||smetrics.britishgas.co.uk^$all
 ||smetrics.bt.com^$all
+||smetrics.bupa.com.au^$all
 ||smetrics.cadenaser.com^$all
 ||smetrics.caesars.com^$all
 ||smetrics.calvinklein.ca^$all
@@ -441837,6 +441873,7 @@
 ||smetrics.centerpointenergy.com^$all
 ||smetrics.cfainstitute.org^$all
 ||smetrics.chicos.com^$all
+||smetrics.christies.com^$all
 ||smetrics.chrysler.com^$all
 ||smetric.schwab.com^$all
 ||smetric.schwabinstitutional.com^$all
@@ -441846,11 +441883,13 @@
 ||smetrics.cisco.com^$all
 ||smetrics.cit.com^$all
 ||smetrics.citibank.com.sg^$all
+||smetrics.citizensbank.com^$all
 ||smetrics.claris.com^$all
 ||smetrics.clearly.ca^$all
 ||smetrics.cnb.com^$all
 ||smetrics.coca-cola.com^$all
 ||smetrics.comenity.net^$all
+||smetrics.comms.westpac.co.nz^$all
 ||smetrics.converse.com^$all
 ||smetrics.correos.es^$all
 ||smetrics.costco.com^$all
@@ -441858,6 +441897,7 @@
 ||smetrics.cox.com^$all
 ||smetrics.cpsenergy.com^$all
 ||smetrics.crocs.com^$all
+||smetrics.croma.com^$all
 ||smetrics.csu.edu.au^$all
 ||smetrics.ctshirts.com^$all
 ||smetrics.currys.co.uk^$all
@@ -441865,7 +441905,6 @@
 ||smetrics.delta.com^$all
 ||smetrics.deutschepost.de^$all
 ||smetrics.dhl.de^$all
-||smetrics.digicert.com^$all
 ||smetrics.directauto.com^$all
 ||smetrics.discounttire.com^$all
 ||smetrics.discover.com^$all
@@ -441886,7 +441925,6 @@
 ||smetrics.equitable.com^$all
 ||smetrics.etihad.com^$all
 ||smetrics.evernorth.com^$all
-||smetrics.eversource.com^$all
 ||smetrics.evicore.com^$all
 ||smetrics.express-scripts.com^$all
 ||smetrics.ey.com^$all
@@ -441900,7 +441938,6 @@
 ||smetrics.filemaker.com^$all
 ||smetrics.firstcitizens.com^$all
 ||smetrics.fnac.com^$all
-||smetrics.ford.com^$all
 ||smetrics.foxbusiness.com^$all
 ||smetrics.fpl.com^$all
 ||smetrics.frontier.com^$all
@@ -441908,6 +441945,7 @@
 ||smetrics.gcimetrics.com^$all
 ||smetrics.global.nba.com^$all
 ||smetrics.globalnews.ca^$all
+||smetrics.gmfinancial.com^$all
 ||smetrics.goibibo.com^$all
 ||smetrics.goindigo.in^$all
 ||smetrics.golfgalaxy.com^$all
@@ -441925,9 +441963,9 @@
 ||smetrics.healthpartners.com^$all
 ||smetrics.heathrow.com^$all
 ||smetrics.help.disneyplus.com^$all
-||smetrics.help.hulu.com^$all
 ||smetrics.herbalife.com^$all
 ||smetrics.holafly.com^$all
+||smetrics.hollandamerica.com^$all
 ||smetrics.hollisterco.com^$all
 ||smetrics.hpe.com^$all
 ||smetrics.hrblock.com^$all
@@ -441941,13 +441979,11 @@
 ||smetrics.illinois.gov^$all
 ||smetrics.inova.org^$all
 ||smetrics.insight.com^$all
-||smetrics.intervalworld.com^$all
 ||smetrics.ireport.com^$all
 ||smetrics.jackson.com^$all
 ||smetrics.jared.com^$all
 ||smetrics.jcb.co.jp^$all
 ||smetrics.jcpenney.com^$all
-||smetrics.jeep.com^$all
 ||smetrics.jjill.com^$all
 ||smetrics.kaercher.com^$all
 ||smetrics.kaiserpermanente.org^$all
@@ -441970,7 +442006,6 @@
 ||smetrics.manheim.com^$all
 ||smetrics.marcus.com^$all
 ||smetrics.markandgraham.com^$all
-||smetrics.marketing.philips-hue.com^$all
 ||smetrics.marksandspencer.com^$all
 ||smetrics.marlboro.com^$all
 ||smetrics.marriott.com^$all
@@ -441978,7 +442013,6 @@
 ||smetrics.marshalls.com^$all
 ||smetrics.mastercard.com^$all
 ||smetrics.mathworks.com^$all
-||smetrics.mattressfirm.com^$all
 ||smetrics.maurices.com^$all
 ||smetrics.maxicoffee.com^$all
 ||smetrics.maxicoffee.de^$all
@@ -441989,9 +442023,9 @@
 ||smetrics.memberdeals.com^$all
 ||smetrics.mercola.com^$all
 ||smetrics.mercy.net^$all
-||smetrics.metrobyt-mobile.com^$all
 ||smetrics.mgmresorts.com^$all
 ||smetrics.michaelkors.com^$all
+||smetrics.michaelkors.global^$all
 ||smetrics.mikasa.com^$all
 ||smetrics.miles-and-more.com^$all
 ||smetrics.modernhealthcare.com^$all
@@ -442001,25 +442035,23 @@
 ||smetrics.morganstanley.com^$all
 ||smetrics.msccruises.co.za^$all
 ||smetrics.murata.com^$all
+||smetrics.myhealthtoolkit.com^$all
 ||smetrics.myvue.com^$all
 ||smetrics.nab.com.au^$all
 ||smetrics.napaonline.com^$all
-||smetrics.napaprolink.com^$all
 ||smetrics.nascar.com^$all
 ||smetrics.nasdaq.com^$all
-||smetrics.nationalgeneral.com^$all
 ||smetrics.nationaltrust.org.uk^$all
 ||smetrics.nationwide.co.uk^$all
 ||smetrics.newark.com^$all
 ||smetrics.nfl.com^$all
 ||smetrics.ni.com^$all
 ||smetrics.nisbets.co.uk^$all
-||smetrics.nvidia.com^$all
 ||smetrics.oakley.com^$all
 ||smetrics.oerproject.com^$all
-||smetrics.officeworks.com.au^$all
 ||smetrics.onlinebersama.com^$all
 ||smetrics.optimum.com^$all
+||smetrics.optimum.net^$all
 ||smetrics.optum.com^$all
 ||smetrics.pacsun.com^$all
 ||smetrics.pandora.net^$all
@@ -442048,7 +442080,6 @@
 ||smetrics.qvcuk.com^$all
 ||smetrics.rac.co.uk^$all
 ||smetrics.rackroomshoes.com^$all
-||smetrics.racv.com.au^$all
 ||smetrics.ralphlauren.ch^$all
 ||smetrics.ralphlauren.com^$all
 ||smetrics.ralphlauren.com.my^$all
@@ -442059,12 +442090,12 @@
 ||smetrics.rate.com^$all
 ||smetrics.ray-ban.com^$all
 ||smetrics.rcsmetrics.it^$all
-||smetrics.realcommercial.com.au^$all
 ||smetrics.realestate.com.au^$all
 ||smetrics.redcrossblood.org^$all
 ||smetrics.redcross.org^$all
 ||smetrics.reedbusiness.net^$all
 ||smetrics.regions.com^$all
+||smetrics.rejuvenation.com^$all
 ||smetrics.rockwellautomation.com^$all
 ||smetrics.rolex.com^$all
 ||smetrics.roomandboard.com^$all
@@ -442073,11 +442104,13 @@
 ||smetrics.samedelman.com^$all
 ||smetrics.samsung.com^$all
 ||smetrics.santander.co.uk^$all
+||smetrics.sap.com^$all
 ||smetrics.sbisec.co.jp^$all
 ||smetrics.sbs.com.au^$all
 ||smetrics.sc.com^$all
 ||smetrics.sce.com^$all
 ||smetrics.science.org^$all
+||smetrics.sdcvisit.com^$all
 ||smetrics.seguro.mediaset.es^$all
 ||smetrics.sephora.com^$all
 ||smetrics.sfr.fr^$all
@@ -442100,6 +442133,7 @@
 ||smetrics.staplesadvantage.com^$all
 ||smetrics.staples.com^$all
 ||smetrics.statefarm.com^$all
+||smetrics.statestreet.com^$all
 ||smetrics.statnews.com^$all
 ||smetrics.stgeorge.com.au^$all
 ||smetrics.suncorpbank.com.au^$all
@@ -442130,10 +442164,10 @@
 ||smetrics.t-mobile.com^$all
 ||smetrics.tnt.tv^$all
 ||smetrics.tommybahama.com^$all
-||smetrics.tommy.com^$all
 ||smetrics.totalwine.com^$all
 ||smetrics.tractorsupply.com^$all
 ||smetrics.transitions.com^$all
+||smetrics.ttiinc.com^$all
 ||smetrics.tudorwatch.com^$all
 ||smetricstur.www.svenskaspel.se^$all
 ||smetrics.tv2.dk^$all
@@ -442144,7 +442178,6 @@
 ||smetrics.ups.com^$all
 ||smetrics.usbank.com^$all
 ||smetrics.usopen.org^$all
-||smetrics.vanguard.com^$all
 ||smetrics.velocityfrequentflyer.com^$all
 ||smetrics.virginatlantic.com^$all
 ||smetrics.virginaustralia.com^$all
@@ -442179,8 +442212,8 @@
 ||smodus.nike.com^$all
 ||smon.congress.gov^$all
 ||smon.loc.gov^$all
-||sm.stjude.org^$all
 ||smtccv.loveholidays.com^$all
+||smtc.qantas.com^$all
 ||smtp.abbotsford.bluehornet.com^$all
 ||smtp.abbse.bluehornet.com^$all
 ||smtp.abemamaatoll.bluehornet.com^$all
@@ -442194,7 +442227,6 @@
 ||smtp.afutara.bluehornet.com^$all
 ||smtp.agadir.bluehornet.com^$all
 ||smtp.agartala.bluehornet.com^$all
-||smtp.agrinion.bluehornet.com^$all
 ||smtp.aguaclara.bluehornet.com^$all
 ||smtp.aguadilla.bluehornet.com^$all
 ||smtp.aizawl.bluehornet.com^$all
@@ -442221,8 +442253,6 @@
 ||smtp.altoona.bluehornet.com^$all
 ||smtp.altus.bluehornet.com^$all
 ||smtp.amalfi.bluehornet.com^$all
-||smtp.amamiisland.bluehornet.com^$all
-||smtp.amasya.bluehornet.com^$all
 ||smtp.ambriz.bluehornet.com^$all
 ||smtp.amtiman.bluehornet.com^$all
 ||smtp.anadyr.bluehornet.com^$all
@@ -442233,8 +442263,8 @@
 ||smtp.ankeny.bluehornet.com^$all
 ||smtp.annaba.bluehornet.com^$all
 ||smtp.annai.bluehornet.com^$all
-||smtp.annecy.bluehornet.com^$all
 ||smtp.anqing.bluehornet.com^$all
+||smtp.antalya.bluehornet.com^$all
 ||smtp.antimachia.bluehornet.com^$all
 ||smtp.antsiranana.bluehornet.com^$all
 ||smtp.anyang.bluehornet.com^$all
@@ -442303,14 +442333,12 @@
 ||smtp.banjaluka.bluehornet.com^$all
 ||smtp.banjarmasin.bluehornet.com^$all
 ||smtp.banning.bluehornet.com^$all
-||smtp.bannu.bluehornet.com^$all
 ||smtp.baraboo.bluehornet.com^$all
 ||smtp.baracoa.bluehornet.com^$all
 ||smtp.baramita.bluehornet.com^$all
 ||smtp.barcaldine.bluehornet.com^$all
 ||smtp.barcelona.bluehornet.com^$all
 ||smtp.bardera.bluehornet.com^$all
-||smtp.bardstown.bluehornet.com^$all
 ||smtp.bardufoss.bluehornet.com^$all
 ||smtp.barharbor.bluehornet.com^$all
 ||smtp.bari.bluehornet.com^$all
@@ -442321,6 +442349,7 @@
 ||smtp.barnwell.bluehornet.com^$all
 ||smtp.barquisimeto.bluehornet.com^$all
 ||smtp.barra.bluehornet.com^$all
+||smtp.barradelcolorado.bluehornet.com^$all
 ||smtp.barrancabermeja.bluehornet.com^$all
 ||smtp.barranquilla.bluehornet.com^$all
 ||smtp.barretos.bluehornet.com^$all
@@ -442357,6 +442386,7 @@
 ||smtp.beavercreek.bluehornet.com^$all
 ||smtp.beaverisland.bluehornet.com^$all
 ||smtp.beckley.bluehornet.com^$all
+||smtp.bedford.bluehornet.com^$all
 ||smtp.beersheba.bluehornet.com^$all
 ||smtp.beica.bluehornet.com^$all
 ||smtp.beira.bluehornet.com^$all
@@ -442377,7 +442407,6 @@
 ||smtp.bennettsville.bluehornet.com^$all
 ||smtp.bennington.bluehornet.com^$all
 ||smtp.benson.bluehornet.com^$all
-||smtp.bentonharbor.bluehornet.com^$all
 ||smtp.berbera.bluehornet.com^$all
 ||smtp.berberati.bluehornet.com^$all
 ||smtp.bergen.bluehornet.com^$all
@@ -442387,6 +442416,7 @@
 ||smtp.bethel.bluehornet.com^$all
 ||smtp.bettles.bluehornet.com^$all
 ||smtp.betweenbaltimore.bluehornet.com^$all
+||smtp.beverly.bluehornet.com^$all
 ||smtp.bhairawa.bluehornet.com^$all
 ||smtp.bhatinda.bluehornet.com^$all
 ||smtp.bhopal.bluehornet.com^$all
@@ -442416,7 +442446,6 @@
 ||smtp.blanding.bluehornet.com^$all
 ||smtp.blantyre.bluehornet.com^$all
 ||smtp.blenheim.bluehornet.com^$all
-||smtp.blockisland.bluehornet.com^$all
 ||smtp.bloemfontein.bluehornet.com^$all
 ||smtp.bloomington.bluehornet.com^$all
 ||smtp.bluebell.bluehornet.com^$all
@@ -442522,7 +442551,6 @@
 ||smtp.calvi.bluehornet.com^$all
 ||smtp.cambridge.bluehornet.com^$all
 ||smtp.camden.bluehornet.com^$all
-||smtp.cameron.bluehornet.com^$all
 ||smtp.camilla.bluehornet.com^$all
 ||smtp.campbeltown.bluehornet.com^$all
 ||smtp.campdouglas.bluehornet.com^$all
@@ -442558,7 +442586,6 @@
 ||smtp.carrillo.bluehornet.com^$all
 ||smtp.carrizosprings.bluehornet.com^$all
 ||smtp.carroll.bluehornet.com^$all
-||smtp.carrollton.bluehornet.com^$all
 ||smtp.cartagena.bluehornet.com^$all
 ||smtp.cartago.bluehornet.com^$all
 ||smtp.caruaru.bluehornet.com^$all
@@ -442568,7 +442595,6 @@
 ||smtp.casper.bluehornet.com^$all
 ||smtp.castres.bluehornet.com^$all
 ||smtp.catalonia.bluehornet.com^$all
-||smtp.catania.bluehornet.com^$all
 ||smtp.catlake.bluehornet.com^$all
 ||smtp.caxiasdosul.bluehornet.com^$all
 ||smtp.cayecaulker.bluehornet.com^$all
@@ -442653,7 +442679,6 @@
 ||smtp.clearfield.bluehornet.com^$all
 ||smtp.clearwater.bluehornet.com^$all
 ||smtp.clemson.bluehornet.com^$all
-||smtp.cleveland.bluehornet.com^$all
 ||smtp.clinton.bluehornet.com^$all
 ||smtp.clintonville.bluehornet.com^$all
 ||smtp.cloncurry.bluehornet.com^$all
@@ -442687,7 +442712,6 @@
 ||smtp.cordele.bluehornet.com^$all
 ||smtp.cordova.bluehornet.com^$all
 ||smtp.corfu.bluehornet.com^$all
-||smtp.corinth.bluehornet.com^$all
 ||smtp.corning.bluehornet.com^$all
 ||smtp.corpuschristi.bluehornet.com^$all
 ||smtp.corrientes.bluehornet.com^$all
@@ -442792,6 +442816,7 @@
 ||smtp.dickson.bluehornet.com^$all
 ||smtp.dijon.bluehornet.com^$all
 ||smtp.dikson.bluehornet.com^$all
+||smtp.dili.bluehornet.com^$all
 ||smtp.dillingham.bluehornet.com^$all
 ||smtp.dillon.bluehornet.com^$all
 ||smtp.dimapur.bluehornet.com^$all
@@ -442818,7 +442843,6 @@
 ||smtp.doylestown.bluehornet.com^$all
 ||smtp.drakebay.bluehornet.com^$all
 ||smtp.dresden.bluehornet.com^$all
-||smtp.drietabbetje.bluehornet.com^$all
 ||smtp.dryden.bluehornet.com^$all
 ||smtp.dubai.bluehornet.com^$all
 ||smtp.dubbo.bluehornet.com^$all
@@ -442840,6 +442864,7 @@
 ||smtp.dwight.bluehornet.com^$all
 ||smtp.dzaoudzi.bluehornet.com^$all
 ||smtp.eagle.bluehornet.com^$all
+||smtp.eaglelake.bluehornet.com^$all
 ||smtp.eagleriver.bluehornet.com^$all
 ||smtp.easterisland.bluehornet.com^$all
 ||smtp.eastfarmingdale.bluehornet.com^$all
@@ -442852,11 +442877,9 @@
 ||smtp.eastport.bluehornet.com^$all
 ||smtp.eastridingofyorkshire.bluehornet.com^$all
 ||smtp.eastsound.bluehornet.com^$all
-||smtp.eauclaire.bluehornet.com^$all
 ||smtp.ebolowa.bluehornet.com^$all
 ||smtp.echuca.bluehornet.com^$all
 ||smtp.edenton.bluehornet.com^$all
-||smtp.edgewoodarsenal.bluehornet.com^$all
 ||smtp.edinburgh.bluehornet.com^$all
 ||smtp.edwardriver.bluehornet.com^$all
 ||smtp.edwards.bluehornet.com^$all
@@ -442869,7 +442892,6 @@
 ||smtp.ekibastuz.bluehornet.com^$all
 ||smtp.elarish.bluehornet.com^$all
 ||smtp.elazig.bluehornet.com^$all
-||smtp.elba.bluehornet.com^$all
 ||smtp.elbagre.bluehornet.com^$all
 ||smtp.elborma.bluehornet.com^$all
 ||smtp.elcalafate.bluehornet.com^$all
@@ -442939,7 +442961,6 @@
 ||smtp.fargo.bluehornet.com^$all
 ||smtp.faribault.bluehornet.com^$all
 ||smtp.farmington.bluehornet.com^$all
-||smtp.farmville.bluehornet.com^$all
 ||smtp.farnborough.bluehornet.com^$all
 ||smtp.faro.bluehornet.com^$all
 ||smtp.fayetteville.bluehornet.com^$all
@@ -442967,7 +442988,6 @@
 ||smtp.fogo.bluehornet.com^$all
 ||smtp.foley.bluehornet.com^$all
 ||smtp.fonddulac.bluehornet.com^$all
-||smtp.fontvieille.bluehornet.com^$all
 ||smtp.forestcity.bluehornet.com^$all
 ||smtp.formosa.bluehornet.com^$all
 ||smtp.forrestcity.bluehornet.com^$all
@@ -442975,6 +442995,7 @@
 ||smtp.fortbelvoir.bluehornet.com^$all
 ||smtp.fortbenning.bluehornet.com^$all
 ||smtp.fortbliss.bluehornet.com^$all
+||smtp.fortbragg.bluehornet.com^$all
 ||smtp.fortbridger.bluehornet.com^$all
 ||smtp.fortcarson.bluehornet.com^$all
 ||smtp.fortchipewyan.bluehornet.com^$all
@@ -443007,6 +443028,7 @@
 ||smtp.frankfurt.bluehornet.com^$all
 ||smtp.franklin.bluehornet.com^$all
 ||smtp.frederick.bluehornet.com^$all
+||smtp.fredericksburg.bluehornet.com^$all
 ||smtp.freeland.bluehornet.com^$all
 ||smtp.freeport.bluehornet.com^$all
 ||smtp.fremont.bluehornet.com^$all
@@ -443036,7 +443058,6 @@
 ||smtp.galle.bluehornet.com^$all
 ||smtp.galliano.bluehornet.com^$all
 ||smtp.gallipolis.bluehornet.com^$all
-||smtp.gallup.bluehornet.com^$all
 ||smtp.galoya.bluehornet.com^$all
 ||smtp.galveston.bluehornet.com^$all
 ||smtp.gambell.bluehornet.com^$all
@@ -443049,8 +443070,6 @@
 ||smtp.gaya.bluehornet.com^$all
 ||smtp.gaylord.bluehornet.com^$all
 ||smtp.gaziantep.bluehornet.com^$all
-||smtp.gdansk.bluehornet.com^$all
-||smtp.geilenkirchen.bluehornet.com^$all
 ||smtp.geilo.bluehornet.com^$all
 ||smtp.geneva.bluehornet.com^$all
 ||smtp.genoa.bluehornet.com^$all
@@ -443059,6 +443078,7 @@
 ||smtp.gilabend.bluehornet.com^$all
 ||smtp.gillam.bluehornet.com^$all
 ||smtp.gillette.bluehornet.com^$all
+||smtp.gilmer.bluehornet.com^$all
 ||smtp.gisborne.bluehornet.com^$all
 ||smtp.gladwin.bluehornet.com^$all
 ||smtp.glasgow.bluehornet.com^$all
@@ -443234,7 +443254,6 @@
 ||smtp.houma.bluehornet.com^$all
 ||smtp.houston.bluehornet.com^$all
 ||smtp.hovden.bluehornet.com^$all
-||smtp.hualien.bluehornet.com^$all
 ||smtp.hubli.bluehornet.com^$all
 ||smtp.hugo.bluehornet.com^$all
 ||smtp.hugoton.bluehornet.com^$all
@@ -443302,7 +443321,6 @@
 ||smtp.jammu.bluehornet.com^$all
 ||smtp.jamshedpur.bluehornet.com^$all
 ||smtp.janesville.bluehornet.com^$all
-||smtp.jauja.bluehornet.com^$all
 ||smtp.jayapura.bluehornet.com^$all
 ||smtp.jeddah.bluehornet.com^$all
 ||smtp.jefferson.bluehornet.com^$all
@@ -443316,7 +443334,6 @@
 ||smtp.jijiga.bluehornet.com^$all
 ||smtp.jilin.bluehornet.com^$all
 ||smtp.jimma.bluehornet.com^$all
-||smtp.jinjiang.bluehornet.com^$all
 ||smtp.jipijapa.bluehornet.com^$all
 ||smtp.jiujiang.bluehornet.com^$all
 ||smtp.joaopessoa.bluehornet.com^$all
@@ -443326,7 +443343,6 @@
 ||smtp.johorbahru.bluehornet.com^$all
 ||smtp.joliet.bluehornet.com^$all
 ||smtp.jomsom.bluehornet.com^$all
-||smtp.jonesboro.bluehornet.com^$all
 ||smtp.joplin.bluehornet.com^$all
 ||smtp.jordan.bluehornet.com^$all
 ||smtp.jorhat.bluehornet.com^$all
@@ -443395,7 +443411,6 @@
 ||smtp.kerikeri.bluehornet.com^$all
 ||smtp.kermanshah.bluehornet.com^$all
 ||smtp.kerrville.bluehornet.com^$all
-||smtp.keshod.bluehornet.com^$all
 ||smtp.ketchikan.bluehornet.com^$all
 ||smtp.kewanee.bluehornet.com^$all
 ||smtp.keywest.bluehornet.com^$all
@@ -443405,6 +443420,7 @@
 ||smtp.khowai.bluehornet.com^$all
 ||smtp.khwahan.bluehornet.com^$all
 ||smtp.kiana.bluehornet.com^$all
+||smtp.kiev.bluehornet.com^$all
 ||smtp.kilimanjaro.bluehornet.com^$all
 ||smtp.killdevilhills.bluehornet.com^$all
 ||smtp.killeen.bluehornet.com^$all
@@ -443417,6 +443433,7 @@
 ||smtp.kingsville.bluehornet.com^$all
 ||smtp.kinston.bluehornet.com^$all
 ||smtp.kipnuk.bluehornet.com^$all
+||smtp.kirkenes.bluehornet.com^$all
 ||smtp.kirksville.bluehornet.com^$all
 ||smtp.kirkwall.bluehornet.com^$all
 ||smtp.kirovograd.bluehornet.com^$all
@@ -443439,7 +443456,6 @@
 ||smtp.kotabharu.bluehornet.com^$all
 ||smtp.kotakinabalu.bluehornet.com^$all
 ||smtp.koyuk.bluehornet.com^$all
-||smtp.kozani.bluehornet.com^$all
 ||smtp.krasnodar.bluehornet.com^$all
 ||smtp.krasnoyarsk.bluehornet.com^$all
 ||smtp.krefeld.bluehornet.com^$all
@@ -443536,10 +443552,10 @@
 ||smtp.linden.bluehornet.com^$all
 ||smtp.linz.bluehornet.com^$all
 ||smtp.lismore.bluehornet.com^$all
+||smtp.litchfield.bluehornet.com^$all
 ||smtp.littlefalls.bluehornet.com^$all
 ||smtp.littlefield.bluehornet.com^$all
 ||smtp.littlerock.bluehornet.com^$all
-||smtp.livermore.bluehornet.com^$all
 ||smtp.liverpool.bluehornet.com^$all
 ||smtp.livingston.bluehornet.com^$all
 ||smtp.livingstone.bluehornet.com^$all
@@ -443555,6 +443571,7 @@
 ||smtp.lordsburg.bluehornet.com^$all
 ||smtp.loreto.bluehornet.com^$all
 ||smtp.lorient.bluehornet.com^$all
+||smtp.losalamitos.bluehornet.com^$all
 ||smtp.losalamos.bluehornet.com^$all
 ||smtp.losangeles.bluehornet.com^$all
 ||smtp.losbanos.bluehornet.com^$all
@@ -443588,6 +443605,7 @@
 ||smtp.maastricht.bluehornet.com^$all
 ||smtp.machias.bluehornet.com^$all
 ||smtp.mackay.bluehornet.com^$all
+||smtp.mackinacisland.bluehornet.com^$all
 ||smtp.macomb.bluehornet.com^$all
 ||smtp.macon.bluehornet.com^$all
 ||smtp.madera.bluehornet.com^$all
@@ -443625,7 +443643,6 @@
 ||smtp.mansfield.bluehornet.com^$all
 ||smtp.manston.bluehornet.com^$all
 ||smtp.manteo.bluehornet.com^$all
-||smtp.maplelake.bluehornet.com^$all
 ||smtp.mapleton.bluehornet.com^$all
 ||smtp.maracaibo.bluehornet.com^$all
 ||smtp.marana.bluehornet.com^$all
@@ -443728,7 +443745,6 @@
 ||smtp.mineralpoint.bluehornet.com^$all
 ||smtp.mineralwells.bluehornet.com^$all
 ||smtp.minneapolis.bluehornet.com^$all
-||smtp.minot.bluehornet.com^$all
 ||smtp.missoula.bluehornet.com^$all
 ||smtp.mitchell.bluehornet.com^$all
 ||smtp.mitzperamon.bluehornet.com^$all
@@ -443789,6 +443805,7 @@
 ||smtp.mountsterling.bluehornet.com^$all
 ||smtp.mountvernon.bluehornet.com^$all
 ||smtp.mudgee.bluehornet.com^$all
+||smtp.mueda.bluehornet.com^$all
 ||smtp.mugla.bluehornet.com^$all
 ||smtp.mulhouse.bluehornet.com^$all
 ||smtp.mullen.bluehornet.com^$all
@@ -443820,7 +443837,6 @@
 ||smtp.napier.bluehornet.com^$all
 ||smtp.naples.bluehornet.com^$all
 ||smtp.narvik.bluehornet.com^$all
-||smtp.nashua.bluehornet.com^$all
 ||smtp.natal.bluehornet.com^$all
 ||smtp.natchez.bluehornet.com^$all
 ||smtp.natchitoches.bluehornet.com^$all
@@ -443874,7 +443890,6 @@
 ||smtp.norderney.bluehornet.com^$all
 ||smtp.nordkapp.bluehornet.com^$all
 ||smtp.norfolk.bluehornet.com^$all
-||smtp.norfolkisland.bluehornet.com^$all
 ||smtp.norilsk.bluehornet.com^$all
 ||smtp.northbend.bluehornet.com^$all
 ||smtp.northmyrtlebeach.bluehornet.com^$all
@@ -443900,7 +443915,6 @@
 ||smtp.oconto.bluehornet.com^$all
 ||smtp.odenton.bluehornet.com^$all
 ||smtp.ogden.bluehornet.com^$all
-||smtp.olathe.bluehornet.com^$all
 ||smtp.oldcrow.bluehornet.com^$all
 ||smtp.oldtown.bluehornet.com^$all
 ||smtp.olivebranch.bluehornet.com^$all
@@ -443993,9 +444007,11 @@
 ||smtp.puertocabezas.bluehornet.com^$all
 ||smtp.puertodelrosario.bluehornet.com^$all
 ||smtp.pukatawagan.bluehornet.com^$all
+||smtp.pulaski.bluehornet.com^$all
 ||smtp.puntaislita.bluehornet.com^$all
 ||smtp.puvirnituq.bluehornet.com^$all
 ||smtp.qalainaw.bluehornet.com^$all
+||smtp.qingdao.bluehornet.com^$all
 ||smtp.qiryatshemona.bluehornet.com^$all
 ||smtp.qishn.bluehornet.com^$all
 ||smtp.quantico.bluehornet.com^$all
@@ -444020,6 +444036,7 @@
 ||smtp.rensselaer.bluehornet.com^$all
 ||smtp.rexburg.bluehornet.com^$all
 ||smtp.riodejaneiro.bluehornet.com^$all
+||smtp.riverton.bluehornet.com^$all
 ||smtp.roanokerapids.bluehornet.com^$all
 ||smtp.robinson.bluehornet.com^$all
 ||smtp.robstown.bluehornet.com^$all
@@ -444096,6 +444113,7 @@
 ||smtp.sanpedrosula.bluehornet.com^$all
 ||smtp.sansalvadordejujuy.bluehornet.com^$all
 ||smtp.santaana.bluehornet.com^$all
+||smtp.santabarbara.bluehornet.com^$all
 ||smtp.santacruz.bluehornet.com^$all
 ||smtp.santamaria.bluehornet.com^$all
 ||smtp.santamonica.bluehornet.com^$all
@@ -444114,7 +444132,6 @@
 ||smtp.saratoga.bluehornet.com^$all
 ||smtp.saratov.bluehornet.com^$all
 ||smtp.sardehband.bluehornet.com^$all
-||smtp.sardinia.bluehornet.com^$all
 ||smtp.sarh.bluehornet.com^$all
 ||smtp.sari.bluehornet.com^$all
 ||smtp.saskatoon.bluehornet.com^$all
@@ -444159,7 +444176,6 @@
 ||smtp.shelby.bluehornet.com^$all
 ||smtp.shelbyville.bluehornet.com^$all
 ||smtp.sheldon.bluehornet.com^$all
-||smtp.shelllake.bluehornet.com^$all
 ||smtp.shelton.bluehornet.com^$all
 ||smtp.shemya.bluehornet.com^$all
 ||smtp.shenandoah.bluehornet.com^$all
@@ -444177,7 +444193,6 @@
 ||smtp.sibiu.bluehornet.com^$all
 ||smtp.sibley.bluehornet.com^$all
 ||smtp.sibulan.bluehornet.com^$all
-||smtp.sidney.bluehornet.com^$all
 ||smtp.siirt.bluehornet.com^$all
 ||smtp.sikeston.bluehornet.com^$all
 ||smtp.silchar.bluehornet.com^$all
@@ -444190,6 +444205,7 @@
 ||smtp.sion.bluehornet.com^$all
 ||smtp.siouxcenter.bluehornet.com^$all
 ||smtp.siouxcity.bluehornet.com^$all
+||smtp.siouxfalls.bluehornet.com^$all
 ||smtp.siren.bluehornet.com^$all
 ||smtp.sitka.bluehornet.com^$all
 ||smtp.siuna.bluehornet.com^$all
@@ -444204,22 +444220,24 @@
 ||smtp.smyrna.bluehornet.com^$all
 ||smtp.snyder.bluehornet.com^$all
 ||smtp.socorro.bluehornet.com^$all
+||smtp.sogndal.bluehornet.com^$all
 ||smtp.soldotna.bluehornet.com^$all
 ||smtp.somerset.bluehornet.com^$all
 ||smtp.somerville.bluehornet.com^$all
 ||smtp.sonora.bluehornet.com^$all
-||smtp.soroti.bluehornet.com^$all
 ||smtp.southbend.bluehornet.com^$all
 ||smtp.southhaven.bluehornet.com^$all
 ||smtp.spangdahlem.bluehornet.com^$all
 ||smtp.sparrevohn.bluehornet.com^$all
 ||smtp.sparta.bluehornet.com^$all
+||smtp.spartanburg.bluehornet.com^$all
 ||smtp.spearfish.bluehornet.com^$all
 ||smtp.spencer.bluehornet.com^$all
 ||smtp.split.bluehornet.com^$all
 ||smtp.spokane.bluehornet.com^$all
 ||smtp.springdale.bluehornet.com^$all
 ||smtp.springhill.bluehornet.com^$all
+||smtp.springpoint.bluehornet.com^$all
 ||smtp.stanton.bluehornet.com^$all
 ||smtp.staples.bluehornet.com^$all
 ||smtp.starkville.bluehornet.com^$all
@@ -444232,7 +444250,6 @@
 ||smtp.stephenville.bluehornet.com^$all
 ||smtp.sterling.bluehornet.com^$all
 ||smtp.stevenspoint.bluehornet.com^$all
-||smtp.stillwater.bluehornet.com^$all
 ||smtp.stockton.bluehornet.com^$all
 ||smtp.stoelmanseiland.bluehornet.com^$all
 ||smtp.stord.bluehornet.com^$all
@@ -444304,7 +444321,6 @@
 ||smtp.texarkana.bluehornet.com^$all
 ||smtp.tezpur.bluehornet.com^$all
 ||smtp.thedalles.bluehornet.com^$all
-||smtp.thermopolis.bluehornet.com^$all
 ||smtp.thessaloniki.bluehornet.com^$all
 ||smtp.thompson.bluehornet.com^$all
 ||smtp.thomson.bluehornet.com^$all
@@ -444319,8 +444335,8 @@
 ||smtp.tomsriver.bluehornet.com^$all
 ||smtp.tonopah.bluehornet.com^$all
 ||smtp.tortuguero.bluehornet.com^$all
-||smtp.toulouse.bluehornet.com^$all
 ||smtp.tralee.bluehornet.com^$all
+||smtp.traversecity.bluehornet.com^$all
 ||smtp.trujillo.bluehornet.com^$all
 ||smtp.tucumcari.bluehornet.com^$all
 ||smtp.tulsa.bluehornet.com^$all
@@ -444375,6 +444391,7 @@
 ||smtp.webstercity.bluehornet.com^$all
 ||smtp.weeze.bluehornet.com^$all
 ||smtp.wells.bluehornet.com^$all
+||smtp.wellsville.bluehornet.com^$all
 ||smtp.wenatchee.bluehornet.com^$all
 ||smtp.wendover.bluehornet.com^$all
 ||smtp.westbend.bluehornet.com^$all
@@ -444406,7 +444423,6 @@
 ||smtp.williston.bluehornet.com^$all
 ||smtp.willmar.bluehornet.com^$all
 ||smtp.willoughby.bluehornet.com^$all
-||smtp.willows.bluehornet.com^$all
 ||smtp.wilmington.bluehornet.com^$all
 ||smtp.winamac.bluehornet.com^$all
 ||smtp.windom.bluehornet.com^$all
@@ -444463,7 +444479,6 @@
 ||som.hotwire.com^$all
 ||somni.accenture.com^$all
 ||somni.alaskaair.com^$all
-||somni.australia.com^$all
 ||somni.bluecrossma.com^$all
 ||somni.bluecrossma.org^$all
 ||somni.carecredit.com^$all
@@ -444533,6 +444548,7 @@
 ||sportscheck01.wt-eu02.net^$all
 ||sportscheckde01.wt-eu02.net^$all
 ||sports.play.cbsi.video^$all
+||sp.pistonheads.com^$all
 ||springer.vgwort-de.2cnt.net^$all
 ||s.qs.groundtruth.com^$all
 ||src.ebay-us.com^$all
@@ -444549,6 +444565,7 @@
 ||s.sbt.smartyads.com^$all
 ||ssc.cvent.com^$all
 ||ssc.disneylandparis.com^$all
+||ssc.hl.co.uk^$all
 ||ssc.muji.net^$all
 ||ssc.voanews.com^$all
 ||sshhfy.ray-ban.com^$all
@@ -444557,6 +444574,7 @@
 ||ssjfm.cadenlane.com^$all
 ||sskm01.webtrekk.net^$all
 ||ssl.affiliate.logitravel.com^$all
+||ssl-econa.vgwort-de.2cnt.net^$all
 ||ssl-golem.vgwort-de.2cnt.net^$all
 ||ssl-handelsblatt.vgwort-de.2cnt.net^$all
 ||ssl-heise.vgwort-de.2cnt.net^$all
@@ -444575,6 +444593,7 @@
 ||ssl-t-online.vgwort-de.2cnt.net^$all
 ||ssl-vg03.vgwort-de.2cnt.net^$all
 ||ssl-welt.vgwort-de.2cnt.net^$all
+||ssmjs.rimowa.com^$all
 ||ssp-ads.da1.us.criteo.com^$all
 ||ssp-ads.fr3.eu.criteo.com^$all
 ||ssp-ads.jp2.as.criteo.com^$all
@@ -444602,7 +444621,6 @@
 ||sstats.scholastic.com^$all
 ||sstats.vizergy.com^$all
 ||s.statuv.metaxads.com^$all
-||sst.nab.com.au^$all
 ||s.supintel.chocolateplatform.com^$all
 ||s.support.amdlvr.net^$all
 ||s.sv15.admanmedia.com^$all
@@ -444620,20 +444638,21 @@
 ||starget.plumbenefits.com^$all
 ||starget.ticketsatwork.com^$all
 ||starget.uhc.com^$all
-||starget.westjet.com^$all
 ||starget.workingadvantage.com^$all
 ||start.ecornell.cornell.edu^$all
 ||startrekk.flaconi.de^$all
 ||stateofil.tt.omtrdc.net^$all
 ||stat.funshion.com^$all
-||staticassets-creator-design.criteo.net^$all
+||static.avads.net^$all
 ||static-cdn.audiencetrk.com^$all
+||static-cdn.purcartz.com^$all
 ||statistika.thankbox.com^$all
 ||stat.radar.imgsmail.ru^$all
 ||stats.4travel.jp^$all
 ||stats.adobe.com^$all
 ||stats.agl.com.au^$all
 ||stats.americafirst.com^$all
+||stats.avast.com^$all
 ||stats.avcdn.net^$all
 ||stats.cruisingpower.com^$all
 ||stats.dell.com^$all
@@ -444648,9 +444667,9 @@
 ||stats.safeway.com^$all
 ||stats-sg.ganymede.eu^$all
 ||stats.skywork.ai^$all
+||stat-ssl.bushikaku.net^$all
 ||stat-ssl.kakaku.com^$all
 ||stat-ssl.tabelog.com^$all
-||stat-ssl.xn--pckua2a7gp15o89zb.com^$all
 ||stats-ssl.mdanderson.org^$all
 ||stat.tech.euronews.com^$all
 ||statuv.metaxads.com^$all
@@ -444662,7 +444681,7 @@
 ||s.thestar.com^$all
 ||sticketsmetrics.masters.com^$all
 ||st.mazdausa.com^$all
-||stmetrics.bbva.es^$all
+||stmetrics.bbva.com.ar^$all
 ||stmetrics.bbva.mx^$all
 ||stms.53.com^$all
 ||st.newyorklife.com^$all
@@ -444684,7 +444703,6 @@
 ||stt.tab.com.au^$all
 ||subscribers.luxurylink.com^$all
 ||success.vertigis.com^$all
-||sucmetrics.unicreditgroup.eu^$all
 ||sucmetrics.unicredit.it^$all
 ||suite.webtrekk.com^$all
 ||sunbeltrentals.tt.omtrdc.net^$all
@@ -444701,7 +444719,6 @@
 ||svc.zebra.com^$all
 ||svhil.landsend.com^$all
 ||s.vsu.richaudience.com^$all
-||sw88.fxnetworks.com^$all
 ||sw88.nationalgeographic.com^$all
 ||sw88.shopdisney.asia^$all
 ||swa.eonline.com^$all
@@ -444715,6 +444732,7 @@
 ||swebmetrics.ok.gov^$all
 ||swebmetrics.oklahoma.gov^$all
 ||swebmetrics.zebra.com^$all
+||swebreports.nature.org^$all
 ||swebstats.americanbar.org^$all
 ||swebstats.imf.org^$all
 ||sweb.ulta.com^$all
@@ -444731,7 +444749,6 @@
 ||sxjfhh.usatoday.com^$all
 ||sxmxpm.nectarsleep.com^$all
 ||sxps.groupeonet.com^$all
-||syd.amblique.ai^$all
 ||synchronybank-us.ck123.io^$all
 ||sz.vgwort-de.2cnt.net^$all
 ||t133.sun-sentinel.com^$all
@@ -444751,6 +444768,8 @@
 ||ta.charlestyrwhitt.com^$all
 ||tafequeensland.tt.omtrdc.net^$all
 ||tagdelivery.mayoclinic.org^$all
+||tagesspiegel.vgwort-de.2cnt.net^$all
+||tagman.britishairways.com^$all
 ||tagm.tchibo.at^$all
 ||tag.prospectdesk.ai^$all
 ||tag-responder.wtc.wt-safetag.com^$all
@@ -444765,6 +444784,7 @@
 ||tags.natwest.com^$all
 ||tags.nwolb.com^$all
 ||tags.nypost.com^$all
+||tags.pagesix.com^$all
 ||tags.rbs.co.uk^$all
 ||tags.realtor.com^$all
 ||tags.ulsterbankanytimebanking.co.uk^$all
@@ -444798,7 +444818,6 @@
 ||target.marlboro.com^$all
 ||target.microchip.com^$all
 ||target.microsoft.com^$all
-||target.myhealthtoolkit.com^$all
 ||target.nejm.org^$all
 ||target.newark.com^$all
 ||target.ni.com^$all
@@ -444896,12 +444915,10 @@
 ||tippcom01.webtrekk.net^$all
 ||titanium.servicios.com.ec^$all
 ||tj6rwcrjf7vt.customer.permutive.app^$all
-||tjzvuo.youcom.com.br^$all
 ||tk.abt.com^$all
 ||tk.airfrance.fr^$all
 ||tkelq.genesys.com^$all
 ||tk.lacoste.com^$all
-||tklto.drinkag1.com^$all
 ||tk.qobuz.com^$all
 ||tk.rimowa.com^$all
 ||tkvxdj.cars.com^$all
@@ -444950,7 +444967,6 @@
 ||tmximg.draftkings.com^$all
 ||tmx.prod.efsllc.com^$all
 ||tmx.tdbank.com^$all
-||tmx.td.com^$all
 ||tmx.uptodate.com^$all
 ||tniujy.natura.com.br^$all
 ||t-odx.geo2.op-mobile.opera.com^$all
@@ -444969,11 +444985,13 @@
 ||tp.geo2.op-mobile.opera.com^$all
 ||tph.tuftinglove.com^$all
 ||tp.multiview.com^$all
+||tp.oa.opera.com^$all
 ||tp.otto.de^$all
 ||tp-otto-de.oghub.io^$all
 ||t.pricelabs.co^$all
 ||t-pubgy.hypers.com.cn^$all
 ||track-apac.bidmachine.io^$all
+||track.creatensend.com^$all
 ||track-eu-a.bidmachine.io^$all
 ||trackingaa.hitachienergy.com^$all
 ||tracking.adp.com^$all
@@ -445016,7 +445034,6 @@
 ||trinityconsultants.actonservice.com^$all
 ||tripiumllc.demdex.net^$all
 ||trk2.avalara.com^$all
-||trk.avalara.com^$all
 ||trk.bc.aloyoga.com^$all
 ||trk.bc.qvcemail.com^$all
 ||trk.email.dxl.com^$all
@@ -445064,8 +445081,6 @@
 ||u578.wlwt.com^$all
 ||u927.sfgate.com^$all
 ||u999.wcvb.com^$all
-||uaenorth-0.in.ai.monitor.azure.com^$all
-||uaenorth-0.in.applicationinsights.azure.com^$all
 ||uatpamperstestdomain.pg.com^$all
 ||ubhur.rothys.com^$all
 ||ucg4.hejkanarieoarna.com^$all
@@ -445091,12 +445106,10 @@
 ||ukwest-0.in.ai.monitor.azure.com^$all
 ||ukwest-0.in.applicationinsights.azure.com^$all
 ||ulj2m26mv65ff06mjk2g9umq4.litix.io^$all
-||ulogs.umengcloud.com^$all
 ||ulogs.umengcloud.com.gds.alibabadns.com^$all
 ||ulogs.umeng.com^$all
 ||ulogs.umeng.com.gds.alibabadns.com^$all
 ||ume0.ekosport.co.uk^$all
-||umengacs.m.taobao.com^$all
 ||umengjmacs.m.taobao.com^$all
 ||umh0.teamekosport.com^$all
 ||umini.shujupie.com^$all
@@ -445111,7 +445124,6 @@
 ||universityofcalifornia-irvine.demdex.net^$all
 ||universityofchicagomedical.demdex.net^$all
 ||uni.wwwstat.rz.uni-leipzig.de^$all
-||up-coop.eulerian.net^$all
 ||update.sandiego.org^$all
 ||update.serverbid.com^$all
 ||upz1.destinia.lt^$all
@@ -445127,14 +445139,13 @@
 ||use1.s2s.t13.io^$all
 ||us-east-1.consumer.pulse.perfmetrics.netflix.com^$all
 ||usfoods.tt.omtrdc.net^$all
+||usjjt.belfurniture.com^$all
 ||usls-uaa.locknewslab.com^$all
 ||us-plz-as19750.anchors.atlas.ripe.net^$all
 ||us-qas-as19750.anchors.atlas.ripe.net^$all
 ||ussco-dev.actonservice.com^$all
 ||ut.actonsoftware.com^$all
 ||utoken.umeng.com^$all
-||utow.umeng.com^$all
-||utow.umeng.com.gds.alibabadns.com^$all
 ||ut.pricezen.com^$all
 ||uue2.destinia.ir^$all
 ||uvzrtq.livingspaces.com^$all
@@ -445163,7 +445174,6 @@
 ||vbv01.wt-eu02.net^$all
 ||vch.eulerian.net^$all
 ||vch.voyage-prive.ch^$all
-||vctn0qeffvtl72iep576g5b5t.litix.io^$all
 ||vcvnl.fashionnova.com^$all
 ||vde1.voyage-prive.de^$all
 ||vdkhv.lacoste.com^$all
@@ -445182,6 +445192,7 @@
 ||veqvek.ctvnews.ca^$all
 ||verify.metlife.com^$all
 ||versionone.com.102.122.2o7.net^$all
+||verticalvideo.businessinsider.com^$all
 ||vfo.voyage-prive.co.uk^$all
 ||vfq2nsli1v76fglgdl9puq0cd.litix.io^$all
 ||vg01.vgwort-de.2cnt.net^$all
@@ -445195,13 +445206,13 @@
 ||v.goldman.com^$all
 ||vgo.vegaoopro.com^$all
 ||via-mta.b2b-mail.net^$all
-||vicampo01.webtrekk.net^$all
 ||video-api.cbssports.com^$all
 ||video-api-ipv4.cbssports.com^$all
 ||video-api-ipv4.prod.video.cbssports.cloud^$all
 ||video-api.prod.video.cbssports.cloud^$all
 ||videocloud-sh.cn-shanghai.log.aliyuncs.com^$all
 ||video-edge-47127a.sjc05.hls.live-video.net^$all
+||video.parade.com^$all
 ||videor01.wt-eu02.net^$all
 ||vietnamairlines.demdex.net^$all
 ||vietnamairlines.tt.omtrdc.net^$all
@@ -445212,6 +445223,7 @@
 ||vip-jardin.eulerian.net^$all
 ||virginmobile.eulerian.net^$all
 ||visilab-ch.eulerian.net^$all
+||visit.asb.co.nz^$all
 ||visitqatar.tt.omtrdc.net^$all
 ||vivabox-fr.eulerian.net^$all
 ||vj7m7lhd76bsnuno132fmbdtd.litix.io^$all
@@ -445231,6 +445243,7 @@
 ||vodacomdls.demdex.net^$all
 ||vodafoneqa.tt.omtrdc.net^$all
 ||vodccfe4d72.airspace-cdn.cbsivideo.com^$all
+||vod-gcs-cedexis.cbsaavideo.com^$all
 ||vod-newplayer.cn-hangzhou.dualstack.log.aliyuncs.com^$all
 ||vod-newplayer.cn-hangzhou.log.aliyuncs.com^$all
 ||vod-newplayer-sg.ap-southeast-1.log.aliyuncs.com^$all
@@ -445271,6 +445284,7 @@
 ||vps.eulerian.fr^$all
 ||vqbidy.benetton.com^$all
 ||vqbod.modgents.com^$all
+||vquuq.theardant.com^$all
 ||vrimh.wearfigs.com^$all
 ||vrzmfy.fool.com^$all
 ||vsc01.eulerian.net^$all
@@ -445326,6 +445340,7 @@
 ||wa.sherwin-williams.com^$all
 ||was.vodafone.de^$all
 ||watchfinderuk.tt.omtrdc.net^$all
+||watch.the-express.com^$all
 ||waz.vgwort-de.2cnt.net^$all
 ||wcyjcl.goodyear.com^$all
 ||wdcflashco.tt.omtrdc.net^$all
@@ -445410,6 +445425,7 @@
 ||worldbank.tt.omtrdc.net^$all
 ||worldmtcs.nhk.jp^$all
 ||wph2.destinia.us^$all
+||w-profiling.cibc.com^$all
 ||w-profiling.simplii.com^$all
 ||wqs4.destinia.pt^$all
 ||wsdqbq0dsscv.customer.permutive.app^$all
@@ -445421,7 +445437,6 @@
 ||wup-23811e0f.us.v2.we-stats.com^$all
 ||wup-3fbbe2c8.us.v2.we-stats.com^$all
 ||wup-532e636f.us.v2.we-stats.com^$all
-||wup-6b877863.ind.v2.we-stats.com^$all
 ||wup-6bb5a42d.eu.v2.we-stats.com^$all
 ||wup-87514371.eu.v2.we-stats.com^$all
 ||wup-ac77ffef.us.v2.we-stats.com^$all
@@ -445453,8 +445468,6 @@
 ||www2.dip-net.co.jp^$all
 ||www2.enterprise.grab.com^$all
 ||www2.enxoo.com^$all
-||www2.ep.com^$all
-||www2.freshbooks.com^$all
 ||www2.futurefitmanifesto.org^$all
 ||www2.icertis.com^$all
 ||www2.ichkannkochen.de^$all
@@ -445466,6 +445479,7 @@
 ||www2.neuraflash.com^$all
 ||www2.openstax.org^$all
 ||www2.postgrados.udp.cl^$all
+||www2.pscucommunications.com^$all
 ||www2.salary.com^$all
 ||www2.sparx.co.jp^$all
 ||www2.watershedci.com^$all
@@ -445524,7 +445538,6 @@
 ||www.email.paramim.com.pt^$all
 ||www.email.pepsico.ru^$all
 ||www.email.procterandgamble.com^$all
-||www.email.supersavvyme.com^$all
 ||www.email.ua.pampers.com^$all
 ||www.email.uk.pampers.com^$all
 ||www.email.victoria50.de^$all
@@ -445586,8 +445599,6 @@
 ||www.newsletter.epithimies.gr^$all
 ||www.newsletter.pg.com^$all
 ||www.newsletter.tide.com^$all
-||www.news-pg.pl^$all
-||www.newsschoolspecialty.com^$all
 ||www.nieuwsbrief.lekkerinhetleven.nl^$all
 ||www.operationcompany-innovation.com^$all
 ||www.oppuz.com^$all
@@ -445675,6 +445686,7 @@
 ||www.test.loyalty.qantas.com^$all
 ||www.thelotter-affiliates.com^$all
 ||www.tieszhu.com^$all
+||www.tjk-njk.com^$all
 ||www.tryzens-analytics.com^$all
 ||www.uatpamperstestdomain.pg.com^$all
 ||www.ukmail.olay.com^$all
@@ -445686,6 +445698,7 @@
 ||xcom01.wt-eu02.net^$all
 ||xconsole-open.cn-shanghai.log.aliyuncs.com^$all
 ||xdbchs.bradfordexchange.com^$all
+||x-eq.eulerian.net^$all
 ||xes1wno4yygf.customer.permutive.app^$all
 ||x.eulerian.com^$all
 ||x.eulerian.eu^$all
@@ -445703,6 +445716,7 @@
 ||xqtcur.kirklands.com^$all
 ||xray.mail.ru^$all
 ||xscmzs.tenki.jp^$all
+||xsqo.kavehome.com^$all
 ||xukekk.oshkosh.com^$all
 ||x-world.eulerian.net^$all
 ||xxxlmoebelhaeuserde02.wt-eu02.net^$all
@@ -445728,6 +445742,7 @@
 ||younited-credit.eulerian.net^$all
 ||youronlinechoiceseu01.wt-eu02.net^$all
 ||ypowpo.actonservice.com^$all
+||ysaaks.mobiauto.com.br^$all
 ||ysl3.destinia.ec^$all
 ||ysl-parfums.eulerian.net^$all
 ||ytouvy.arezzo.com.br^$all
@@ -445760,6 +445775,7 @@
 ||zeit.vgwort-de.2cnt.net^$all
 ||zevenet.webtrekk.com^$all
 ||zew01.webtrekk.net^$all
+||zfuur.truewerk.com^$all
 ||zgi5.omneseducation.com^$all
 ||zgmaq.galls.com^$all
 ||zgmsc.dyson.com^$all
@@ -445768,7 +445784,7 @@
 ||zicf.inven.co.kr^$all
 ||ziegert01.webtrekk.net^$all
 ||zinim.leftonfriday.com^$all
-||zjfiz.betseyjohnson.com^$all
+||z.klubi.com.br^$all
 ||zkzfa.47brand.com^$all
 ||zm5d.lexpress.fr^$all
 ||znomn.ehplabs.com.au^$all
@@ -449039,7 +449055,6 @@
 ||tv.ads.spotx.tv^$all
 ||hse24.tvtelemetrie.de^$all
 ||hse-ctv.com^$all
-||ichnaea.netflix.com^$all
 ||api.distribution.hulu.com^$all
 ||api-gps-em.hismarttv.com^$all
 ||auth-em.hismarttv.com^$all

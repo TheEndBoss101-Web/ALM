@@ -966,6 +966,7 @@
 ||ccgateway.net^$all
 ||ccscserver.com^$all
 ||cdn-net.com^$all
+||cdnaffs.com^$all
 ||cdnlibjs.com^$all
 ||cdnmaster.com^$all
 ||cdnopw.com^$all
@@ -2144,7 +2145,6 @@
 ||pages05.net^$all
 ||pagesense.io^$all
 ||pageview.click^$all
-||pandect.es^$all
 ||parametre.online^$all
 ||parklogic.com^$all
 ||parrable.com^$all
@@ -5689,6 +5689,7 @@
 ||tag.getamigo.io^$all
 ||tag.imagino.com^$all
 ||tag.lexer.io^$all
+||tag.lifmo.ai^$all
 ||tag.mtrcs.samba.tv^$all
 ||tag.myplay.com^$all
 ||tag.pearldiver.io^$all

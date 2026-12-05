@@ -966,6 +966,7 @@
 0.0.0.0 ccgateway.net
 0.0.0.0 ccscserver.com
 0.0.0.0 cdn-net.com
+0.0.0.0 cdnaffs.com
 0.0.0.0 cdnlibjs.com
 0.0.0.0 cdnmaster.com
 0.0.0.0 cdnopw.com
@@ -2144,7 +2145,6 @@
 0.0.0.0 pages05.net
 0.0.0.0 pagesense.io
 0.0.0.0 pageview.click
-0.0.0.0 pandect.es
 0.0.0.0 parametre.online
 0.0.0.0 parklogic.com
 0.0.0.0 parrable.com
@@ -5689,6 +5689,7 @@
 0.0.0.0 tag.getamigo.io
 0.0.0.0 tag.imagino.com
 0.0.0.0 tag.lexer.io
+0.0.0.0 tag.lifmo.ai
 0.0.0.0 tag.mtrcs.samba.tv
 0.0.0.0 tag.myplay.com
 0.0.0.0 tag.pearldiver.io

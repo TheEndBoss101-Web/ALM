@@ -411,6 +411,7 @@
 ||re-ads.com^$all
 ||realtimely.io^$all
 ||reportic.app^$all
+||resjscdn.com^$all
 ||rezync.com^$all
 ||rfpx1.com^$all
 ||rkdms.com^$all
@@ -599,7 +600,6 @@
 ||aaxdetect.com^$all
 ||ablecdp.com^$all
 ||ablsrv.com^$all
-||ablyft.com^$all
 ||abmr.net^$all
 ||absmartly.io^$all
 ||absolstats.co.za^$all
@@ -4662,6 +4662,7 @@
 ||ck.connatix.com^$all
 ||clevertap-prod.com^$all
 ||click.appinthestore.com^$all
+||click.linkadx.com^$all
 ||clicks.dealer.com^$all
 ||clicks.tyuwq.com^$all
 ||clickthru.lefbc.com^$all
@@ -5135,6 +5136,7 @@
 ||loader-cdn.azureedge.net^$all
 ||loader.mantis-intelligence.com^$all
 ||log-pq.shopfully.cloud^$all
+||log.ablyft.com^$all
 ||log.aimtell.com^$all
 ||log.aliyuncs.com^$all
 ||log.cookieyes.com^$all
@@ -5488,6 +5490,7 @@
 ||secure.merchantadvantage.com^$all
 ||seg.sharethis.com^$all
 ||segments.adap.tv^$all
+||server.fuse.analytics-engine.com^$all
 ||session.bugsnag.kindle.amazon.dev^$all
 ||session.timecommerce.net^$all
 ||sessions.embeddables.com^$all
@@ -7244,6 +7247,7 @@
 ||dd.nytimes.com^$all
 ||dd.reuters.com^$all
 ||dd.viator.com^$all
+||dd.vinted.lt^$all
 ||ddome-tag.blablacar.com^$all
 ||deliveroo.com^$all
 ||discover-metrics.cloud.seek.com.au^$all
@@ -7411,6 +7415,7 @@
 ||jumbo.zomato.com^$all
 ||jzq915.playmobil.com^$all
 ||k.qwant.com^$all
+||k7v3q2.vinted.com^$all
 ||kape.dataplane.rudderstack.com^$all
 ||kinesis.us-east-1.analytics.edmentum.com^$all
 ||kqefj.clearstem.com^$all
@@ -7437,6 +7442,7 @@
 ||logger007.cam4.com^$all
 ||logging.api.intuit.com^$all
 ||loglady.kiwi.com^$all
+||logs-ingress.svc.vinted.com^$all
 ||logs.hotstar.com^$all
 ||logs.naukri.com^$all
 ||logs.netflix.com^$all
@@ -7462,6 +7468,7 @@
 ||megatron.igraal.com^$all
 ||metis.truecaller.com^$all
 ||metrics-a.wbx2.com^$all
+||metrics-ingress-web.svc.vinted.com^$all
 ||metrics.audius.co^$all
 ||metrics.bangbros.com^$all
 ||metrics.camsoda.com^$all
@@ -7478,6 +7485,7 @@
 ||metrics.syf.com^$all
 ||metrics.ted.com^$all
 ||metrics.th.gl^$all
+||metrics.vinted.lt^$all
 ||metricsishare.rediff.com^$all
 ||mi.grubhub.com^$all
 ||midas.chase.com^$all

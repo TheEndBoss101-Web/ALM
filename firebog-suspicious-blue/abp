@@ -90329,6 +90329,9 @@
 ||uppromote.com^$all
 ||pixel.uppromote.com^$all
 ||monitor.uppromote.com^$all
+||www.monitor.uppromote.com^$all
+||track.monitor.uppromote.com^$all
+||monitor2.uppromote.com^$all
 ||aff-api-test.uppromote.com^$all
 ||ps-test.uppromote.com^$all
 ||af-sc.uppromote.com^$all
@@ -91142,3 +91145,9 @@
 ||click.images.pexels.com^$all
 ||analyticsg.pexels.com^$all
 ||ad.pexels.com^$all
+||www.ai.pushowl.com^$all
+||ai.pushowl.com^$all
+||zuckerberg.pushowl.com^$all
+||analytics.pushowl.com^$all
+||cdn.pushowl.com^$all
+||analyticsp1l.pushowl.com^$all

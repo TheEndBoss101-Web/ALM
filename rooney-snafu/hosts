@@ -75182,6 +75182,9 @@
 0.0.0.0 uppromote.com
 0.0.0.0 pixel.uppromote.com
 0.0.0.0 monitor.uppromote.com
+0.0.0.0 www.monitor.uppromote.com
+0.0.0.0 track.monitor.uppromote.com
+0.0.0.0 monitor2.uppromote.com
 0.0.0.0 aff-api-test.uppromote.com
 0.0.0.0 ps-test.uppromote.com
 0.0.0.0 af-sc.uppromote.com
@@ -75995,3 +75998,9 @@
 0.0.0.0 click.images.pexels.com
 0.0.0.0 analyticsg.pexels.com
 0.0.0.0 ad.pexels.com
+0.0.0.0 www.ai.pushowl.com
+0.0.0.0 ai.pushowl.com
+0.0.0.0 zuckerberg.pushowl.com
+0.0.0.0 analytics.pushowl.com
+0.0.0.0 cdn.pushowl.com
+0.0.0.0 analyticsp1l.pushowl.com

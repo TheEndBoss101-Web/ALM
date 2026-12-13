@@ -628,6 +628,7 @@
 ||addfreestats.com^$all
 ||addwish.com^$all
 ||adelixir.com^$all
+||adeptmind.ai^$all
 ||adfenix.com^$all
 ||adfox.ru^$all
 ||adgreed.com^$all
@@ -757,7 +758,6 @@
 ||apicit.net^$all
 ||apollofind.com^$all
 ||apolloprogram.io^$all
-||app.dub.co^$all
 ||appboycdn.com^$all
 ||appcast.io^$all
 ||appdynamics.com^$all
@@ -2608,7 +2608,6 @@
 ||splitbee.io^$all
 ||splittag.com^$all
 ||splyt.com^$all
-||sponsored.com^$all
 ||sprig.com^$all
 ||spring.de^$all
 ||springmetrics.com^$all
@@ -5088,6 +5087,7 @@
 ||jennifersoft.com^$all
 ||jill.fc.yahoo.com^$all
 ||jly24aw29n5m-a.akamaihd.net^$all
+||js.px-cloud.net^$all
 ||js.verisoul.ai^$all
 ||jsdelivr.net^$all
 ||jtracking-gate.lulusoft.com^$all
@@ -44664,6 +44664,7 @@
 ||log.recommend.nicovideo.jp^$all
 ||logcollector.note.com^$all
 ||logql.yahoo.co.jp^$all
+||matomeantena.com^$all
 ||measure.ameblo.jp^$all
 ||nhk.or.jp^$all
 ||pvtag.yahoo.co.jp^$all

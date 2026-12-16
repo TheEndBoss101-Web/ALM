@@ -1355,7 +1355,6 @@
 ||ads.blogherads.com^$all
 ||personalization.bloomberg.com^$all
 ||tracking.bloomberg.com^$all
-||cdn.bluebillywig.com^$all
 ||stats.bluebillywig.com^$all
 ||vms.bluebillywig.com^$all
 ||bluecava.com^$all
@@ -6087,7 +6086,6 @@
 ||app-7101fcd60945d6ec.mobileapi.usebutton.com^$all
 ||cdn.usefathom.com^$all
 ||geocode.usefomo.com^$all
-||www.usefomo.com^$all
 ||segment.api.useinsider.com^$all
 ||api.userleap.com^$all
 ||cdn4.userzoom.com^$all

@@ -79,6 +79,7 @@
 0.0.0.0 startup.mobile.yandex.net
 0.0.0.0 startup.mobile.webvisor.com
 0.0.0.0 startup-mobile.ap.yandex-net.ru
+0.0.0.0 promo.psvgamestudio.com
 0.0.0.0 otidapi.com
 0.0.0.0 advertising.amazon.dev
 0.0.0.0 asttoxa.ru
@@ -950,6 +951,10 @@
 0.0.0.0 spielen.de
 0.0.0.0 m.facebook.com
 0.0.0.0 sp.manga.nicovideo.jp
+0.0.0.0 s.minkabu.jp
+0.0.0.0 spread-sports.jp
+0.0.0.0 matomeantena.com
+0.0.0.0 gamewith.net
 0.0.0.0 123telugu.com
 0.0.0.0 milfnut-com.nproxy.org
 0.0.0.0 ilan.gov.tr
@@ -1558,7 +1563,6 @@
 0.0.0.0 buhitter.com
 0.0.0.0 j-cast.com
 0.0.0.0 news4vip.livedoor.biz
-0.0.0.0 spread-sports.jp
 0.0.0.0 sportskeeda.com
 0.0.0.0 lastampa.it
 0.0.0.0 webtekno.com
@@ -1951,7 +1955,6 @@
 0.0.0.0 umamusume.net
 0.0.0.0 echofm.online
 0.0.0.0 filmvandaag.nl
-0.0.0.0 s.minkabu.jp
 0.0.0.0 fontech.startitup.sk
 0.0.0.0 sp.macour.jp
 0.0.0.0 jomo-news.co.jp

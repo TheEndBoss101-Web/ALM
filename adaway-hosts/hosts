@@ -1355,7 +1355,6 @@
 127.0.0.1 ads.blogherads.com
 127.0.0.1 personalization.bloomberg.com
 127.0.0.1 tracking.bloomberg.com
-127.0.0.1 cdn.bluebillywig.com
 127.0.0.1 stats.bluebillywig.com
 127.0.0.1 vms.bluebillywig.com
 127.0.0.1 bluecava.com
@@ -6087,7 +6086,6 @@
 127.0.0.1 app-7101fcd60945d6ec.mobileapi.usebutton.com
 127.0.0.1 cdn.usefathom.com
 127.0.0.1 geocode.usefomo.com
-127.0.0.1 www.usefomo.com
 127.0.0.1 segment.api.useinsider.com
 127.0.0.1 api.userleap.com
 127.0.0.1 cdn4.userzoom.com

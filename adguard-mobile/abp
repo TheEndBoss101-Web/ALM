@@ -79,6 +79,7 @@
 ||startup.mobile.yandex.net^$all
 ||startup.mobile.webvisor.com^$all
 ||startup-mobile.ap.yandex-net.ru^$all
+||promo.psvgamestudio.com^$all
 ||otidapi.com^$all
 ||advertising.amazon.dev^$all
 ||asttoxa.ru^$all
@@ -950,6 +951,10 @@
 ||spielen.de^$all
 ||m.facebook.com^$all
 ||sp.manga.nicovideo.jp^$all
+||s.minkabu.jp^$all
+||spread-sports.jp^$all
+||matomeantena.com^$all
+||gamewith.net^$all
 ||123telugu.com^$all
 ||milfnut-com.nproxy.org^$all
 ||ilan.gov.tr^$all
@@ -1558,7 +1563,6 @@
 ||buhitter.com^$all
 ||j-cast.com^$all
 ||news4vip.livedoor.biz^$all
-||spread-sports.jp^$all
 ||sportskeeda.com^$all
 ||lastampa.it^$all
 ||webtekno.com^$all
@@ -1951,7 +1955,6 @@
 ||umamusume.net^$all
 ||echofm.online^$all
 ||filmvandaag.nl^$all
-||s.minkabu.jp^$all
 ||fontech.startitup.sk^$all
 ||sp.macour.jp^$all
 ||jomo-news.co.jp^$all

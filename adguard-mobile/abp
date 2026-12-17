@@ -79,6 +79,8 @@
 ||startup.mobile.yandex.net^$all
 ||startup.mobile.webvisor.com^$all
 ||startup-mobile.ap.yandex-net.ru^$all
+||meta.rtb.hurelax.com^$all
+||api.haobird.site^$all
 ||promo.psvgamestudio.com^$all
 ||otidapi.com^$all
 ||advertising.amazon.dev^$all
@@ -951,6 +953,10 @@
 ||spielen.de^$all
 ||m.facebook.com^$all
 ||sp.manga.nicovideo.jp^$all
+||t-j.ru^$all
+||libero.it^$all
+||usatoday.com^$all
+||ciberseguridad.blog^$all
 ||goxfile.net^$all
 ||daily.co.jp^$all
 ||kentei.ne.jp^$all
@@ -1215,7 +1221,6 @@
 ||motortrend.com^$all
 ||just-auto.com^$all
 ||autoevolution.com^$all
-||bo3.gg^$all
 ||speedcafe.com^$all
 ||dosgamesarchive.com^$all
 ||moskvichmag.ru^$all
@@ -3607,7 +3612,6 @@
 ||fashionsnap.com^$all
 ||eromanga-sora.com^$all
 ||nikvesti.com^$all
-||usatoday.com^$all
 ||hmv.co.jp^$all
 ||medicalnote.jp^$all
 ||develop.tools^$all

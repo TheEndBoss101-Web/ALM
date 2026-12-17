@@ -79,6 +79,8 @@
 0.0.0.0 startup.mobile.yandex.net
 0.0.0.0 startup.mobile.webvisor.com
 0.0.0.0 startup-mobile.ap.yandex-net.ru
+0.0.0.0 meta.rtb.hurelax.com
+0.0.0.0 api.haobird.site
 0.0.0.0 promo.psvgamestudio.com
 0.0.0.0 otidapi.com
 0.0.0.0 advertising.amazon.dev
@@ -951,6 +953,10 @@
 0.0.0.0 spielen.de
 0.0.0.0 m.facebook.com
 0.0.0.0 sp.manga.nicovideo.jp
+0.0.0.0 t-j.ru
+0.0.0.0 libero.it
+0.0.0.0 usatoday.com
+0.0.0.0 ciberseguridad.blog
 0.0.0.0 goxfile.net
 0.0.0.0 daily.co.jp
 0.0.0.0 kentei.ne.jp
@@ -1215,7 +1221,6 @@
 0.0.0.0 motortrend.com
 0.0.0.0 just-auto.com
 0.0.0.0 autoevolution.com
-0.0.0.0 bo3.gg
 0.0.0.0 speedcafe.com
 0.0.0.0 dosgamesarchive.com
 0.0.0.0 moskvichmag.ru
@@ -3607,7 +3612,6 @@
 0.0.0.0 fashionsnap.com
 0.0.0.0 eromanga-sora.com
 0.0.0.0 nikvesti.com
-0.0.0.0 usatoday.com
 0.0.0.0 hmv.co.jp
 0.0.0.0 medicalnote.jp
 0.0.0.0 develop.tools

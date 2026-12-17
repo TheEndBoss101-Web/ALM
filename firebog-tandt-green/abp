@@ -4417,6 +4417,7 @@
 ||analytics.groupe-seb.com^$all
 ||analytics.growthphysics.com^$all
 ||analytics.gtflixtv.com^$all
+||analytics.iatitools.com^$all
 ||analytics.iraiser.eu^$all
 ||analytics.jazel.net^$all
 ||analytics.jst.ai^$all
@@ -5006,6 +5007,7 @@
 ||gleam.io^$all
 ||globale-analytics-sdk.global-e.com^$all
 ||gml-grp.com^$all
+||gmn.gloo.com^$all
 ||go.activengage.com^$all
 ||go.techtarget.com^$all
 ||go.toutapp.com^$all
@@ -7391,6 +7393,7 @@
 ||helios.g2a.com^$all
 ||hlogger.heraldcorp.com^$all
 ||htrace.wetvinfo.com^$all
+||hub2.eldorado.gg^$all
 ||i.pokernews.com^$all
 ||iam-rum-intake.datadoghq.com^$all
 ||iguazu.doordash.com^$all

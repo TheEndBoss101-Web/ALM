@@ -7103,6 +7103,7 @@
 ||analytics.tempy.email^$all
 ||analytics.tomato.gg^$all
 ||analytics.tradedoubler.com^$all
+||analytics.twitter.com^$all
 ||analytics.vedantu.com^$all
 ||analytics.vgtimes.com^$all
 ||analytics.vinovo.si^$all
@@ -7502,6 +7503,7 @@
 ||metrics.syf.com^$all
 ||metrics.ted.com^$all
 ||metrics.th.gl^$all
+||metrics.tresorit.com^$all
 ||metrics.vinted.lt^$all
 ||metricsishare.rediff.com^$all
 ||mi.grubhub.com^$all

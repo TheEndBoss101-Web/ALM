@@ -1429,6 +1429,7 @@
 ||m.anycast.adnxs.com^$all
 ||mediation.adnxs.com^$all
 ||mobile.anycast.adnxs.com^$all
+||msft-ssp.adnxs.com^$all
 ||p.adnxs.com^$all
 ||prebid.adnxs.com^$all
 ||rb.adnxs.com^$all
@@ -2044,20 +2045,9 @@
 ||tracker.fyber.com^$all
 ||update.postimp-ofw.fyber.com^$all
 ||video.fyber.com^$all
-||as.cdn5.onthe.io^$all
 ||cdn.onthe.io^$all
-||cdn5.onthe.io^$all
-||do.onthe.io^$all
-||eu.cdn5.onthe.io^$all
-||fb.onthe.io^$all
 ||i.onthe.io^$all
-||na.cdn5.onthe.io^$all
-||onthe.io^$all
-||ru.cdn5.onthe.io^$all
-||tapi.onthe.io^$all
 ||tt.onthe.io^$all
-||ttt.onthe.io^$all
-||ws.onthe.io^$all
 ||avd.innity.net^$all
 ||cdn.innity.net^$all
 ||cdn.media.innity.net^$all
@@ -6447,12 +6437,16 @@
 ||bidvertiser.com^$all
 ||secure.bidvertiser.com^$all
 ||www.bidvertiser.com^$all
+||adexchange.connatix.com^$all
+||adserver.connatix.com^$all
 ||assets.connatix.com^$all
+||cdm.connatix.com^$all
 ||ck.connatix.com^$all
 ||cks.connatix.com^$all
 ||ins.connatix.com^$all
 ||lit.connatix.com^$all
 ||pl.connatix.com^$all
+||prebid-server.connatix.com^$all
 ||16x9.myfastcdn.com^$all
 ||1x1.myfastcdn.com^$all
 ||3x2.myfastcdn.com^$all
@@ -9620,6 +9614,8 @@
 ||cdn12359286.ahacdn.me^$all
 ||cdn18685953.ahacdn.me^$all
 ||cdn19641441.ahacdn.me^$all
+||cdn22904910.ahacdn.me^$all
+||cdn26121759.ahacdn.me^$all
 ||cdn28786515.ahacdn.me^$all
 ||cdn38871181.ahacdn.me^$all
 ||cdn40657009.ahacdn.me^$all
@@ -9627,8 +9623,10 @@
 ||cdn45602216.ahacdn.me^$all
 ||cdn45892007.ahacdn.me^$all
 ||cdn46501877.ahacdn.me^$all
+||cdn54405831.ahacdn.me^$all
 ||cdn61962044.ahacdn.me^$all
 ||cdn62004373.ahacdn.me^$all
+||cdn62542989.ahacdn.me^$all
 ||cdn65182383.ahacdn.me^$all
 ||cdn72891311.ahacdn.me^$all
 ||cdn81910013.ahacdn.me^$all
@@ -10676,10 +10674,12 @@
 ||deviatetracking.com^$all
 ||v7.deviatetracking.com^$all
 ||www.deviatetracking.com^$all
-||events.gfe.nvidia.com^$all
 ||gx-target-experiments-frontend-api.gx.nvidia.com^$all
 ||prod.otel.kaizen.nvidia.com^$all
+||events.gfe.nvidia.com^$all
 ||telemetry.gfe.nvidia.com^$all
+||telemetry.data.nvidia.com^$all
+||events.telemetry.data.nvidia.com^$all
 ||promo.psvgamestudio.com^$all
 ||psvpromo.psvgamestudio.com^$all
 ||trackdesk.com^$all
@@ -11092,6 +11092,10 @@
 ||pbxai.com^$all
 ||cdn.pbxai.com^$all
 ||floor.pbxai.com^$all
+||events.split.io^$all
+||telemetry.split.io^$all
+||p7cloud.net^$all
+||silo66.p7cloud.net^$all
 ||adtimaserver.vn^$all
 ||api.adtimaserver.vn^$all
 ||log.adtimaserver.vn^$all
@@ -14037,6 +14041,7 @@
 ||bewilderedblade.com^$all
 ||bfwzpynoz.com^$all
 ||bg4nxu2u5t.com^$all
+||bgtwknxqlpp.com^$all
 ||bharalhallahs.com^$all
 ||bhcumsc.com^$all
 ||bhjkpnfsgejvo.com^$all
@@ -14155,6 +14160,7 @@
 ||bronzecedarleaf.com^$all
 ||browsecoherentunrefined.com^$all
 ||browser-update.org^$all
+||brtggxecmgxexa.com^$all
 ||bruisebaseball.com^$all
 ||brutishlylifevoicing.com^$all
 ||brygella.com^$all
@@ -14435,6 +14441,7 @@
 ||concert.io^$all
 ||concertads-configs.vox-cdn.com^$all
 ||config.safedk.com^$all
+||conjecturalair-shiponce.com^$all
 ||conjunctionrepresentativepowerless.com^$all
 ||connection1safety.com^$all
 ||connextra.com^$all
@@ -14603,6 +14610,7 @@
 ||d3rjndf2qggsna.cloudfront.net^$all
 ||d3u598arehftfk.cloudfront.net^$all
 ||d3v3bqdndm4erx.cloudfront.net^$all
+||dabzkorak.in^$all
 ||dadgah.org^$all
 ||dads.wedobest.com.cn^$all
 ||dadsimz.com^$all
@@ -14979,6 +14987,7 @@
 ||flowgo.com^$all
 ||fluencypierre.com^$all
 ||flyingsquirellsmooch.com^$all
+||fmituzwu.de^$all
 ||fnbauniukvi.com^$all
 ||fnzocmpkp.com^$all
 ||fo.nattierfalsest.rest^$all
@@ -15265,6 +15274,7 @@
 ||hppvkbfcuq.com^$all
 ||hpzplstvlj.com^$all
 ||hqhxfrcxxky.com^$all
+||hqoobutlpmuai.com^$all
 ||htlbid.com^$all
 ||httpool.com^$all
 ||hue2n.com^$all
@@ -15370,6 +15380,7 @@
 ||influencedsuited.com^$all
 ||infopicked.com^$all
 ||information.com^$all
+||infoxnet.org^$all
 ||ingameads.gameloft.com^$all
 ||inkfeedmausoleum.com^$all
 ||inklinkor.com^$all
@@ -15553,6 +15564,7 @@
 ||kontera.com^$all
 ||korgiejoinyou.com^$all
 ||kostprice.com^$all
+||kqulinyfwbkyef.com^$all
 ||kqzyfj.com^$all
 ||krisydark.com^$all
 ||krjxhvyyzp.com^$all
@@ -15675,6 +15687,7 @@
 ||lwxoothcoq.com^$all
 ||lyssapebble.com^$all
 ||lytics.io^$all
+||lz.korunaunbrand.com^$all
 ||lziawdwi.in^$all
 ||lzjl.com^$all
 ||lzoazzruvkze.com^$all
@@ -16138,6 +16151,7 @@
 ||onlinerewardcenter.com^$all
 ||onmanectrictor.com^$all
 ||onmawmojth.com^$all
+||onmgaqjtedci.in^$all
 ||onmobile.com^$all
 ||onstunkyr.com^$all
 ||onwardperishvaluables.com^$all
@@ -16226,6 +16240,7 @@
 ||pagiwp.com^$all
 ||palaceunlituntouched.com^$all
 ||palaroleg.guru^$all
+||palatablebunch.com^$all
 ||paleleaf.com^$all
 ||pallet.fm^$all
 ||panclndhgcpktf.com^$all
@@ -16496,6 +16511,7 @@
 ||pushpong.net^$all
 ||pushqwer.com^$all
 ||pushsar.com^$all
+||pushub.net^$all
 ||pusishegre.com^$all
 ||puwpush.com^$all
 ||pvclouds.com^$all
@@ -17117,6 +17133,7 @@
 ||tb.baimgfroggd.site^$all
 ||tcads.net^$all
 ||tcugibodvow.in^$all
+||td.antsyunboned.com^$all
 ||tealeaf.com^$all
 ||tealium.com^$all
 ||tealiumiq.com^$all
@@ -17637,6 +17654,7 @@
 ||wucdrynukof.in^$all
 ||wuzbhjpvsf.com^$all
 ||wvhba6470p.com^$all
+||ww.ozotypealisp.com^$all
 ||wwpvpbktgoets.space^$all
 ||www-banner.chat.ru^$all
 ||www.520click.com^$all
@@ -18096,7 +18114,6 @@
 ||events.ocdn.eu^$all
 ||events.redditmedia.com^$all
 ||events.shoplytics.com^$all
-||events.split.io^$all
 ||events.statsigapi.net^$all
 ||everestjs.net^$all
 ||eviltracker.net^$all

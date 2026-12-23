@@ -79,6 +79,7 @@
 ||startup.mobile.yandex.net^$all
 ||startup.mobile.webvisor.com^$all
 ||startup-mobile.ap.yandex-net.ru^$all
+||ads-sams.roocdn.com^$all
 ||ontontors.com^$all
 ||pavirobe.run^$all
 ||nvskydaro.run^$all
@@ -962,6 +963,8 @@
 ||spielen.de^$all
 ||m.facebook.com^$all
 ||sp.manga.nicovideo.jp^$all
+||krem.com^$all
+||famitsu.com^$all
 ||kenbiya.com^$all
 ||greatandhra.com^$all
 ||pixiv.net^$all
@@ -994,7 +997,6 @@
 ||xnxx-ru.com^$all
 ||nv.ua^$all
 ||u.gg^$all
-||famitsu.com^$all
 ||dnsrobot.net^$all
 ||gayxnow.com^$all
 ||umassathletics.com^$all
@@ -1436,7 +1438,6 @@
 ||m9.news^$all
 ||bbcgoodfood.com^$all
 ||nanoreview.net^$all
-||krem.com^$all
 ||goodav17.com^$all
 ||vice.com^$all
 ||idou.me^$all

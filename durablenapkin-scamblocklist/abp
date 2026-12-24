@@ -1301,6 +1301,7 @@
 ||nip57.com^$all
 ||www.nip57.com^$all
 ||nip6.com^$all
+||www.nip6.com^$all
 ||nip7.com^$all
 ||www.nip7.com^$all
 ||nip8.com^$all
@@ -1940,7 +1941,6 @@
 ||store.vider-pl.pl^$all
 ||vider.cc^$all
 ||www.vider.cc^$all
-||store.vider.cc^$all
 ||vider.com.pl^$all
 ||www.vider.com.pl^$all
 ||vider.info.pl^$all
@@ -2144,4 +2144,6 @@
 ||zolrqw.palatlaldate.com^$all
 ||www.zolrqw.palatlaldate.com^$all
 ||store.zolrqw.palatlaldate.com^$all
+||byestar.com^$all
+||www.byestar.com^$all
 ||0.0.0.0^$all

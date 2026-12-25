@@ -1639,6 +1639,7 @@
 ||inphonic.com^$all
 ||inpwrd.com^$all
 ||inside-graph.com^$all
+||insightech.com^$all
 ||insightera.com^$all
 ||insightgrit.com^$all
 ||insitemetrics.com^$all
@@ -3987,6 +3988,7 @@
 ||tgknt.com^$all
 ||thesmilingpencils.com^$all
 ||track.robee.tech^$all
+||tracker-ec-force.com^$all
 ||trackfeed.com^$all
 ||uncn.jp^$all
 ||valis-cpx.jp^$all
@@ -4524,6 +4526,7 @@
 ||api.autopilothq.com^$all
 ||api.country.is^$all
 ||api.croct.io^$all
+||api.data.pt.mcclatchy.com^$all
 ||api.june.so^$all
 ||api.reo.dev^$all
 ||api.trackship.shipengine.com^$all
@@ -5170,6 +5173,7 @@
 ||logs.spilgames.com^$all
 ||longtailvideo.com^$all
 ||loomia.com^$all
+||ls.dycdn.net^$all
 ||lsimg.net^$all
 ||ltwebstatic.com^$all
 ||lucid.mjhassoc.com^$all
@@ -6062,6 +6066,7 @@
 ||trackersimulator.org^$all
 ||d10lpsik1i8c69.cloudfront.net^$all
 ||d11bdev7tcn7wh.cloudfront.net^$all
+||d142xaskhyz56v.cloudfront.net^$all
 ||d169bbxks24g2u.cloudfront.net^$all
 ||d16fk4ms6rqz1v.cloudfront.net^$all
 ||d16hi2v1mh7lg7.cloudfront.net^$all
@@ -7455,6 +7460,8 @@
 ||log.hypebeast.com^$all
 ||log.klook.com^$all
 ||log.quora.com^$all
+||log.shortbread.analytics.console.aws.a2z.com^$all
+||log.shortbread.console.api.aws^$all
 ||log.snapdeal.com^$all
 ||log.strawpoll.com^$all
 ||log.webnovel.com^$all
@@ -7617,6 +7624,7 @@
 ||prodregistryv2.org^$all
 ||prop.astonvillanews.co.uk^$all
 ||proxima.midjourney.com^$all
+||ps.log.rw^$all
 ||pt.blubrry.com^$all
 ||pulsar.ebay.com^$all
 ||pulse.delta.com^$all
@@ -7845,6 +7853,8 @@
 ||tms.hft.greenchef.com^$all
 ||tms.hft.hellofresh.com^$all
 ||tongji-res.meizu.com^$all
+||tools.shortbread.analytics.console.aws.a2z.com^$all
+||tools.shortbread.panorama.console.api.aws^$all
 ||top.wn.com^$all
 ||touch.myntra.com^$all
 ||tr.api.fanbyte.com^$all
@@ -44685,6 +44695,7 @@
 ||log.recommend.nicovideo.jp^$all
 ||logcollector.note.com^$all
 ||logql.yahoo.co.jp^$all
+||m-tag.tver.jp^$all
 ||matomeantena.com^$all
 ||measure.ameblo.jp^$all
 ||nhk.or.jp^$all

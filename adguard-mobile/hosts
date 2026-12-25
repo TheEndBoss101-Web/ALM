@@ -79,6 +79,24 @@
 0.0.0.0 startup.mobile.yandex.net
 0.0.0.0 startup.mobile.webvisor.com
 0.0.0.0 startup-mobile.ap.yandex-net.ru
+0.0.0.0 acobt.tech
+0.0.0.0 adeeply.ru
+0.0.0.0 cizaa.tech
+0.0.0.0 companinons.site
+0.0.0.0 cpmmax.site
+0.0.0.0 d10sbd116h2zht.cloudfront.net
+0.0.0.0 deepads.ru
+0.0.0.0 hely.tech
+0.0.0.0 miskyc.tech
+0.0.0.0 okvmm.tech
+0.0.0.0 onegg.site
+0.0.0.0 pckqac.tech
+0.0.0.0 successwe.site
+0.0.0.0 topnotchs.tech
+0.0.0.0 trk.appleads.ru
+0.0.0.0 zoly.tech
+0.0.0.0 zxphiz.tech
+0.0.0.0 service-ads-api.tver.jp
 0.0.0.0 ads-sams.roocdn.com
 0.0.0.0 ontontors.com
 0.0.0.0 pavirobe.run
@@ -167,9 +185,6 @@
 0.0.0.0 tbiwtech.com
 0.0.0.0 impbid.com
 0.0.0.0 bidsms.com
-0.0.0.0 zxphiz.tech
-0.0.0.0 zoly.tech
-0.0.0.0 adeeply.ru
 0.0.0.0 datafinder-beacon.starii-rover.com
 0.0.0.0 ads-bridge.pixocial.com
 0.0.0.0 freewheel-jitt.sanoma.fi
@@ -913,6 +928,9 @@
 0.0.0.0 yllix.com
 0.0.0.0 youmi.net
 0.0.0.0 zedo.com
+0.0.0.0 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+0.0.0.0 ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
+0.0.0.0 ad-host-backup-america.oss-us-west-1.aliyuncs.com
 0.0.0.0 n152adserv.com
 0.0.0.0 smilered.com
 0.0.0.0 filmymeet.cc
@@ -963,6 +981,8 @@
 0.0.0.0 spielen.de
 0.0.0.0 m.facebook.com
 0.0.0.0 sp.manga.nicovideo.jp
+0.0.0.0 avito.ru
+0.0.0.0 rambler.ru
 0.0.0.0 krem.com
 0.0.0.0 famitsu.com
 0.0.0.0 kenbiya.com
@@ -1503,7 +1523,6 @@
 0.0.0.0 silive.com
 0.0.0.0 akyazihaber.com
 0.0.0.0 hyperts.net
-0.0.0.0 avito.ru
 0.0.0.0 phinphanatic.com
 0.0.0.0 trendyol.com
 0.0.0.0 kayserigundem.com.tr
@@ -3698,7 +3717,6 @@
 0.0.0.0 dzen.ru
 0.0.0.0 m.dzen.ru
 0.0.0.0 weather.rambler.ru
-0.0.0.0 rambler.ru
 0.0.0.0 news.rambler.ru
 0.0.0.0 nova.rambler.ru
 0.0.0.0 vp.rambler.ru
@@ -3732,6 +3750,7 @@
 0.0.0.0 https-filtering-check.adtidy.org
 0.0.0.0 graph.facebook.com
 0.0.0.0 app.adjust.com
+0.0.0.0 storage.yandexcloud.net
 0.0.0.0 adimage.bwton.com
 0.0.0.0 adwangmail.com
 0.0.0.0 bid.buluken.com
@@ -3743,7 +3762,6 @@
 0.0.0.0 m.mradx.net
 0.0.0.0 adsdk.yandex.ru
 0.0.0.0 youtube.com
-0.0.0.0 storage.yandexcloud.net
 0.0.0.0 apps.sascdn.com
 0.0.0.0 ced-ns.sascdn.com
 0.0.0.0 api.plyair.com

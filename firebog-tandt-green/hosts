@@ -1639,6 +1639,7 @@
 0.0.0.0 inphonic.com
 0.0.0.0 inpwrd.com
 0.0.0.0 inside-graph.com
+0.0.0.0 insightech.com
 0.0.0.0 insightera.com
 0.0.0.0 insightgrit.com
 0.0.0.0 insitemetrics.com
@@ -3987,6 +3988,7 @@
 0.0.0.0 tgknt.com
 0.0.0.0 thesmilingpencils.com
 0.0.0.0 track.robee.tech
+0.0.0.0 tracker-ec-force.com
 0.0.0.0 trackfeed.com
 0.0.0.0 uncn.jp
 0.0.0.0 valis-cpx.jp
@@ -4524,6 +4526,7 @@
 0.0.0.0 api.autopilothq.com
 0.0.0.0 api.country.is
 0.0.0.0 api.croct.io
+0.0.0.0 api.data.pt.mcclatchy.com
 0.0.0.0 api.june.so
 0.0.0.0 api.reo.dev
 0.0.0.0 api.trackship.shipengine.com
@@ -5170,6 +5173,7 @@
 0.0.0.0 logs.spilgames.com
 0.0.0.0 longtailvideo.com
 0.0.0.0 loomia.com
+0.0.0.0 ls.dycdn.net
 0.0.0.0 lsimg.net
 0.0.0.0 ltwebstatic.com
 0.0.0.0 lucid.mjhassoc.com
@@ -6062,6 +6066,7 @@
 0.0.0.0 trackersimulator.org
 0.0.0.0 d10lpsik1i8c69.cloudfront.net
 0.0.0.0 d11bdev7tcn7wh.cloudfront.net
+0.0.0.0 d142xaskhyz56v.cloudfront.net
 0.0.0.0 d169bbxks24g2u.cloudfront.net
 0.0.0.0 d16fk4ms6rqz1v.cloudfront.net
 0.0.0.0 d16hi2v1mh7lg7.cloudfront.net
@@ -7455,6 +7460,8 @@
 0.0.0.0 log.hypebeast.com
 0.0.0.0 log.klook.com
 0.0.0.0 log.quora.com
+0.0.0.0 log.shortbread.analytics.console.aws.a2z.com
+0.0.0.0 log.shortbread.console.api.aws
 0.0.0.0 log.snapdeal.com
 0.0.0.0 log.strawpoll.com
 0.0.0.0 log.webnovel.com
@@ -7617,6 +7624,7 @@
 0.0.0.0 prodregistryv2.org
 0.0.0.0 prop.astonvillanews.co.uk
 0.0.0.0 proxima.midjourney.com
+0.0.0.0 ps.log.rw
 0.0.0.0 pt.blubrry.com
 0.0.0.0 pulsar.ebay.com
 0.0.0.0 pulse.delta.com
@@ -7845,6 +7853,8 @@
 0.0.0.0 tms.hft.greenchef.com
 0.0.0.0 tms.hft.hellofresh.com
 0.0.0.0 tongji-res.meizu.com
+0.0.0.0 tools.shortbread.analytics.console.aws.a2z.com
+0.0.0.0 tools.shortbread.panorama.console.api.aws
 0.0.0.0 top.wn.com
 0.0.0.0 touch.myntra.com
 0.0.0.0 tr.api.fanbyte.com
@@ -44685,6 +44695,7 @@
 0.0.0.0 log.recommend.nicovideo.jp
 0.0.0.0 logcollector.note.com
 0.0.0.0 logql.yahoo.co.jp
+0.0.0.0 m-tag.tver.jp
 0.0.0.0 matomeantena.com
 0.0.0.0 measure.ameblo.jp
 0.0.0.0 nhk.or.jp

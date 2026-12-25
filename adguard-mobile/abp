@@ -79,6 +79,24 @@
 ||startup.mobile.yandex.net^$all
 ||startup.mobile.webvisor.com^$all
 ||startup-mobile.ap.yandex-net.ru^$all
+||acobt.tech^$all
+||adeeply.ru^$all
+||cizaa.tech^$all
+||companinons.site^$all
+||cpmmax.site^$all
+||d10sbd116h2zht.cloudfront.net^$all
+||deepads.ru^$all
+||hely.tech^$all
+||miskyc.tech^$all
+||okvmm.tech^$all
+||onegg.site^$all
+||pckqac.tech^$all
+||successwe.site^$all
+||topnotchs.tech^$all
+||trk.appleads.ru^$all
+||zoly.tech^$all
+||zxphiz.tech^$all
+||service-ads-api.tver.jp^$all
 ||ads-sams.roocdn.com^$all
 ||ontontors.com^$all
 ||pavirobe.run^$all
@@ -167,9 +185,6 @@
 ||tbiwtech.com^$all
 ||impbid.com^$all
 ||bidsms.com^$all
-||zxphiz.tech^$all
-||zoly.tech^$all
-||adeeply.ru^$all
 ||datafinder-beacon.starii-rover.com^$all
 ||ads-bridge.pixocial.com^$all
 ||freewheel-jitt.sanoma.fi^$all
@@ -913,6 +928,9 @@
 ||yllix.com^$all
 ||youmi.net^$all
 ||zedo.com^$all
+||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^$all
+||ad-host-backup-europe.oss-eu-central-1.aliyuncs.com^$all
+||ad-host-backup-america.oss-us-west-1.aliyuncs.com^$all
 ||n152adserv.com^$all
 ||smilered.com^$all
 ||filmymeet.cc^$all
@@ -963,6 +981,8 @@
 ||spielen.de^$all
 ||m.facebook.com^$all
 ||sp.manga.nicovideo.jp^$all
+||avito.ru^$all
+||rambler.ru^$all
 ||krem.com^$all
 ||famitsu.com^$all
 ||kenbiya.com^$all
@@ -1503,7 +1523,6 @@
 ||silive.com^$all
 ||akyazihaber.com^$all
 ||hyperts.net^$all
-||avito.ru^$all
 ||phinphanatic.com^$all
 ||trendyol.com^$all
 ||kayserigundem.com.tr^$all
@@ -3698,7 +3717,6 @@
 ||dzen.ru^$all
 ||m.dzen.ru^$all
 ||weather.rambler.ru^$all
-||rambler.ru^$all
 ||news.rambler.ru^$all
 ||nova.rambler.ru^$all
 ||vp.rambler.ru^$all
@@ -3732,6 +3750,7 @@
 ||https-filtering-check.adtidy.org^$all
 ||graph.facebook.com^$all
 ||app.adjust.com^$all
+||storage.yandexcloud.net^$all
 ||adimage.bwton.com^$all
 ||adwangmail.com^$all
 ||bid.buluken.com^$all
@@ -3743,7 +3762,6 @@
 ||m.mradx.net^$all
 ||adsdk.yandex.ru^$all
 ||youtube.com^$all
-||storage.yandexcloud.net^$all
 ||apps.sascdn.com^$all
 ||ced-ns.sascdn.com^$all
 ||api.plyair.com^$all

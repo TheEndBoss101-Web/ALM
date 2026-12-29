@@ -79,6 +79,11 @@
 0.0.0.0 startup.mobile.yandex.net
 0.0.0.0 startup.mobile.webvisor.com
 0.0.0.0 startup-mobile.ap.yandex-net.ru
+0.0.0.0 rtbai.com
+0.0.0.0 taxssp.com
+0.0.0.0 adx.frumdle.com
+0.0.0.0 ssp.taxsdk.com
+0.0.0.0 ssp.taxsdkgo.com
 0.0.0.0 acobt.tech
 0.0.0.0 adeeply.ru
 0.0.0.0 cizaa.tech
@@ -981,6 +986,7 @@
 0.0.0.0 spielen.de
 0.0.0.0 m.facebook.com
 0.0.0.0 sp.manga.nicovideo.jp
+0.0.0.0 macrobusiness.com.au
 0.0.0.0 avito.ru
 0.0.0.0 rambler.ru
 0.0.0.0 krem.com
@@ -3749,6 +3755,8 @@
 0.0.0.0 https-filtering-check.adtidy.org
 0.0.0.0 graph.facebook.com
 0.0.0.0 app.adjust.com
+0.0.0.0 aa.unioneeu.com
+0.0.0.0 se.mnbvcxzas.com
 0.0.0.0 storage.yandexcloud.net
 0.0.0.0 adimage.bwton.com
 0.0.0.0 adwangmail.com

@@ -79,6 +79,11 @@
 ||startup.mobile.yandex.net^$all
 ||startup.mobile.webvisor.com^$all
 ||startup-mobile.ap.yandex-net.ru^$all
+||rtbai.com^$all
+||taxssp.com^$all
+||adx.frumdle.com^$all
+||ssp.taxsdk.com^$all
+||ssp.taxsdkgo.com^$all
 ||acobt.tech^$all
 ||adeeply.ru^$all
 ||cizaa.tech^$all
@@ -981,6 +986,7 @@
 ||spielen.de^$all
 ||m.facebook.com^$all
 ||sp.manga.nicovideo.jp^$all
+||macrobusiness.com.au^$all
 ||avito.ru^$all
 ||rambler.ru^$all
 ||krem.com^$all
@@ -3749,6 +3755,8 @@
 ||https-filtering-check.adtidy.org^$all
 ||graph.facebook.com^$all
 ||app.adjust.com^$all
+||aa.unioneeu.com^$all
+||se.mnbvcxzas.com^$all
 ||storage.yandexcloud.net^$all
 ||adimage.bwton.com^$all
 ||adwangmail.com^$all

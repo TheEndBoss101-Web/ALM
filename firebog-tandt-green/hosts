@@ -4565,6 +4565,7 @@
 0.0.0.0 az693360.vo.msecnd.net
 0.0.0.0 azureedge.net
 0.0.0.0 azurewebsites.net
+0.0.0.0 b-0.hexagon-cdn.com
 0.0.0.0 b.bedop.com
 0.0.0.0 b7tp47v2nb3x-a.akamaihd.net
 0.0.0.0 banner.appsflyersdk.com
@@ -5407,6 +5408,7 @@
 0.0.0.0 processor.asccommunications.com
 0.0.0.0 prod.ew.srp.navigacloud.com
 0.0.0.0 prod.fennec.atp.fox
+0.0.0.0 prod.pyxis.atp.fox
 0.0.0.0 prod.tahoe-analytics.publishers.advertising.a2z.com
 0.0.0.0 propsid.b-cdn.net
 0.0.0.0 proxy.dzeio.com
@@ -5640,6 +5642,7 @@
 0.0.0.0 stg-data-collector.playbuzz.com
 0.0.0.0 stormgate.production.raptive.com
 0.0.0.0 stream-log.dditscdn.com
+0.0.0.0 stream.sociofyme.com
 0.0.0.0 streams.cablecar.sph.com.sg
 0.0.0.0 sts.eccmp.com
 0.0.0.0 sunlightmetrics.b-cdn.net
@@ -6131,6 +6134,7 @@
 0.0.0.0 d2oh4tlt9mrke9.cloudfront.net
 0.0.0.0 d2pozfvrp52dk4.cloudfront.net
 0.0.0.0 d2pt12ct4kmq21.cloudfront.net
+0.0.0.0 d2q7q67367cbre.cloudfront.net
 0.0.0.0 d2r1yp2w7bby2u.cloudfront.net
 0.0.0.0 d2rnkf2kqy5m6h.cloudfront.net
 0.0.0.0 d2t77mnxyo7adj.cloudfront.net
@@ -7134,6 +7138,7 @@
 0.0.0.0 aptoide-mmp.aptoide.com
 0.0.0.0 arc.msn.com
 0.0.0.0 asanalytics.booking.com
+0.0.0.0 assets.experticity.com
 0.0.0.0 athena.archive.org
 0.0.0.0 ats.alot.com
 0.0.0.0 aurum.tirto.id
@@ -7176,6 +7181,7 @@
 0.0.0.0 cdapi.collegedunia.com
 0.0.0.0 cdid.trip.com
 0.0.0.0 cdn.eaec.fpfis.tech.ec.europa.eu
+0.0.0.0 cdn2.pantheon.io
 0.0.0.0 cdp.howtotrade.com
 0.0.0.0 chloro.trip.com
 0.0.0.0 chronicle.medal.tv
@@ -7686,12 +7692,14 @@
 0.0.0.0 s-cdn.anthropic.com
 0.0.0.0 s.gofile.io
 0.0.0.0 s.infogram.com
+0.0.0.0 s.mozzartbet.com
 0.0.0.0 s.sintra.ai
 0.0.0.0 s.wayfair.com
 0.0.0.0 s4vrsde.www.arturia.com
 0.0.0.0 sa.uswitch.com
 0.0.0.0 saa.insideedition.com
 0.0.0.0 sapi.tremendous.com
+0.0.0.0 sbc.digitalocean.com
 0.0.0.0 scholar.google.com
 0.0.0.0 search.anonymous.ads.brave.com
 0.0.0.0 segapi.whop.com
@@ -44340,6 +44348,7 @@
 0.0.0.0 rts.ch
 0.0.0.0 s5.charliehebdo.fr
 0.0.0.0 serv.letudiant.fr
+0.0.0.0 sst.gocar.be
 0.0.0.0 sstm.sport2000.fr
 0.0.0.0 stats.sexemodel.com
 0.0.0.0 stt.wawacity.onl

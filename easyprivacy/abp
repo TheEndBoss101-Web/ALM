@@ -4565,6 +4565,7 @@
 ||az693360.vo.msecnd.net^$all
 ||azureedge.net^$all
 ||azurewebsites.net^$all
+||b-0.hexagon-cdn.com^$all
 ||b.bedop.com^$all
 ||b7tp47v2nb3x-a.akamaihd.net^$all
 ||banner.appsflyersdk.com^$all
@@ -5407,6 +5408,7 @@
 ||processor.asccommunications.com^$all
 ||prod.ew.srp.navigacloud.com^$all
 ||prod.fennec.atp.fox^$all
+||prod.pyxis.atp.fox^$all
 ||prod.tahoe-analytics.publishers.advertising.a2z.com^$all
 ||propsid.b-cdn.net^$all
 ||proxy.dzeio.com^$all
@@ -5640,6 +5642,7 @@
 ||stg-data-collector.playbuzz.com^$all
 ||stormgate.production.raptive.com^$all
 ||stream-log.dditscdn.com^$all
+||stream.sociofyme.com^$all
 ||streams.cablecar.sph.com.sg^$all
 ||sts.eccmp.com^$all
 ||sunlightmetrics.b-cdn.net^$all
@@ -6131,6 +6134,7 @@
 ||d2oh4tlt9mrke9.cloudfront.net^$all
 ||d2pozfvrp52dk4.cloudfront.net^$all
 ||d2pt12ct4kmq21.cloudfront.net^$all
+||d2q7q67367cbre.cloudfront.net^$all
 ||d2r1yp2w7bby2u.cloudfront.net^$all
 ||d2rnkf2kqy5m6h.cloudfront.net^$all
 ||d2t77mnxyo7adj.cloudfront.net^$all
@@ -7134,6 +7138,7 @@
 ||aptoide-mmp.aptoide.com^$all
 ||arc.msn.com^$all
 ||asanalytics.booking.com^$all
+||assets.experticity.com^$all
 ||athena.archive.org^$all
 ||ats.alot.com^$all
 ||aurum.tirto.id^$all
@@ -7176,6 +7181,7 @@
 ||cdapi.collegedunia.com^$all
 ||cdid.trip.com^$all
 ||cdn.eaec.fpfis.tech.ec.europa.eu^$all
+||cdn2.pantheon.io^$all
 ||cdp.howtotrade.com^$all
 ||chloro.trip.com^$all
 ||chronicle.medal.tv^$all
@@ -7686,12 +7692,14 @@
 ||s-cdn.anthropic.com^$all
 ||s.gofile.io^$all
 ||s.infogram.com^$all
+||s.mozzartbet.com^$all
 ||s.sintra.ai^$all
 ||s.wayfair.com^$all
 ||s4vrsde.www.arturia.com^$all
 ||sa.uswitch.com^$all
 ||saa.insideedition.com^$all
 ||sapi.tremendous.com^$all
+||sbc.digitalocean.com^$all
 ||scholar.google.com^$all
 ||search.anonymous.ads.brave.com^$all
 ||segapi.whop.com^$all
@@ -44340,6 +44348,7 @@
 ||rts.ch^$all
 ||s5.charliehebdo.fr^$all
 ||serv.letudiant.fr^$all
+||sst.gocar.be^$all
 ||sstm.sport2000.fr^$all
 ||stats.sexemodel.com^$all
 ||stt.wawacity.onl^$all

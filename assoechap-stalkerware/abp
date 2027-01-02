@@ -75,6 +75,7 @@
 ||api.lifecircle.app^$all
 ||api.mobilebackup.biz^$all
 ||api.mobilespy.at^$all
+||api.monimaster.com^$all
 ||api.mycellspy.com^$all
 ||api.ogymogy.com^$all
 ||api.seniorsafetyapp.com^$all
@@ -104,6 +105,7 @@
 ||app.api.spyzie.wondershare.cn^$all
 ||app.appspy.net^$all
 ||app.foreverspy.com^$all
+||app.refog.com^$all
 ||app.snoopza.com^$all
 ||app.xdspy.app^$all
 ||app.xyspy.com^$all
@@ -345,6 +347,7 @@
 ||m.lifecircle.app^$all
 ||maglook.eu^$all
 ||maxxspy.com^$all
+||mbws.monimaster.com^$all
 ||mcloud-api.thd.cc^$all
 ||media-sync-a.copy9.com^$all
 ||media-sync-a.exactspy.com^$all
@@ -474,6 +477,8 @@
 ||olurdaolurdediler.shop^$all
 ||onespy-in-196211.firebaseio.com^$all
 ||onlinefundb.com^$all
+||ovh1.refog.com^$all
+||ovh3.hw.cab^$all
 ||package.mrec24.com^$all
 ||package2.mrec24.com^$all
 ||panel.spy24.net^$all
